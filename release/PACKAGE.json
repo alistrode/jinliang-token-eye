@@ -1,0 +1,40 @@
+{
+    "name":  "JinliangTokenEye",
+    "display_name":  "津梁token经济眼",
+    "version":  "1.0.0",
+    "platform":  "win10",
+    "arch":  "x64",
+    "entrypoint":  "start.cmd",
+    "runtime":  {
+                    "language":  "Node.js",
+                    "version":  "24.22.3",
+                    "mode":  "bundled",
+                    "path":  "runtime/node.exe"
+                },
+    "package":  {
+                    "file":  "JinliangTokenEye-1.0.0-win10-x64.zip",
+                    "size_bytes":  62674537,
+                    "sha256":  "e1f7d39f646578e46bcd502ca69a5f535da5b588293ec637ddfeee6cf7b9f34a"
+                },
+    "source":  {
+                   "commit":  "ee2aad89e8ab2f12362010f2641b5d6255ecf3af",
+                   "path":  "src/",
+                   "file_count":  103,
+                   "files_sha256":  "bb59f574a802877101f8381f2fa1f8bfc5dba02de8821cbf2ae2e6f5cb0c5a49",
+                   "files_sha256_algorithm":  "SHA-256 over sorted lines \u0027\u003crelative_path\u003e:\u003cfile_sha256\u003e\\n\u0027 for packaged non-runtime files"
+               },
+    "contains_credentials":  false,
+    "includes":  [
+                     "src（server、前端、公开数据与调研快照、测试、文档、start.cmd）",
+                     "runtime/node.exe（Node.js 24 运行时）"
+                 ],
+    "excludes":  [
+                     "node_modules、个人绝对路径、桌面快捷方式、本地定时任务配置",
+                     "日志、本机代理/证书、密钥与私密状态"
+                 ],
+    "built_at_utc":  "2026-12-17T14:47:13Z",
+    "product":  "local web token economy observatory",
+    "third_party_dependencies":  [
+
+                                 ]
+}
