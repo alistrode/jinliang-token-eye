@@ -1,0 +1,20 @@
+{
+  "name": "jinliang-token-eye",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "津梁token经济眼 — 中国 AI API 中转行业的宏观数据观测站",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:lab": "node rate-lab-server.mjs",
+    "refresh": "node scripts/refresh.mjs",
+    "refresh:lab": "node scripts/refresh-relay-lab.mjs",
+    "audit:gemini": "node scripts/gemini-upstream-audit.mjs",
+    "test": "node scripts/test.mjs && node scripts/test-relay-lab.mjs && node scripts/test-intel-radar.mjs",
+    "test:lab": "node scripts/test-relay-lab.mjs",
+    "test:intel": "node scripts/test-intel-radar.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

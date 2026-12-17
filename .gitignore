@@ -1,0 +1,9 @@
+node_modules/
+src/node_modules/
+src/.backup-*/
+.chrome-*/
+src/.chrome-*/
+*.log
+*.lnk
+.DS_Store
+Thumbs.db

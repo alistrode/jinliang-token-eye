@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>津梁token经济眼</title>
+    <meta
+      name="description"
+      content="津梁token经济眼：监测中国 AI API 中转与词元经济的宏观数据。上游指数、巨头账本、词元潮汐、中转图谱、利润与就业，多源交叉验证。"
+    />
+    <meta name="theme-color" content="#f0f5f7" />
+    <meta property="og:title" content="津梁token经济眼" />
+    <meta
+      property="og:description"
+      content="渡口之上，观词元之潮。一个以统计学与金融学为骨、以文学与美学为皮的宏观观测台。"
+    />
+    <link rel="icon" href="/icons/worldtree/token-eye.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="/icons/worldtree/token-eye-256.png" type="image/png" sizes="256x256" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/site-theme.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#top" aria-label="津梁token经济眼 首页">
+          <img class="brand-logo" src="/brand/logo.svg" width="36" height="36" alt="" />
+          <span class="brand-words">
+            <span class="brand-cn">津梁</span>
+            <span class="brand-sub">token经济眼</span>
+          </span>
+        </a>
+        <nav class="chapter-nav" aria-label="章节导航">
+          <a href="#upstream">上游</a>
+          <a href="#balance-sheet">账本</a>
+          <a href="#tokens">词元</a>
+          <a href="#relay">中转</a>
+          <a href="#margin">利润</a>
+          <a href="#labor">就业</a>
+          <a href="/relay-lab.html">倍率台</a>
+          <a href="/intel-radar.html">情报台</a>
+          <a href="#method">方法</a>
+        </nav>
+        <div class="top-actions">
+          <span class="live-badge" id="liveBadge"><i></i><span id="liveText">已核对</span></span>
+          <button class="button button-ghost" id="refreshBtn" type="button" title="重新拉取公开数据源">
+            取新数据
+          </button>
+          <button class="button button-square" id="themeBtn" type="button" aria-label="切换昼读与夜读">
+            夜
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-gridlines" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="hero-meta">
+              <span>VOL. 01</span>
+              <span>丙午年冬</span>
+              <span>中国 AI 中转产业</span>
+            </div>
+            <h1 class="hero-title" aria-label="津梁token经济眼">
+              <span class="hero-title-cn">津梁</span>
+              <span class="hero-title-sub"><em>token</em><span>经济眼</span></span>
+            </h1>
+            <p class="hero-tagline">津梁之上，观词元之潮。</p>
+            <blockquote class="hero-epigraph">
+              <p>“观水有术，必观其澜。”</p>
+              <cite>《孟子·尽心上》</cite>
+            </blockquote>
+            <p class="hero-lede" id="heroLede">
+              正在打捞本期数据与文本……
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#upstream">展卷</a>
+              <a class="text-link" href="#method">先读方法</a>
+            </div>
+          </div>
+
+          <aside class="hero-aside">
+            <div class="editor-note">
+              <p class="eyebrow">卷首 · 本期提要</p>
+              <div class="takeaways" id="heroTakeaways">
+                <p class="loading-line">数据正在过河。</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="container">
+          <div class="hero-stats" id="heroStats" aria-label="本期关键数字"></div>
+          <div class="hero-footer-meta">
+            <span>市场截至 <b id="marketAsOf">—</b></span>
+            <span>目录截至 <b id="relayAsOf">—</b></span>
+            <span>快照于 <b id="generatedAt">—</b></span>
+          </div>
+        </div>
+
+        <div class="hero-waves" aria-hidden="true">
+          <svg viewBox="0 0 1440 300" preserveAspectRatio="none">
+            <path
+              class="wave wave-1"
+              d="M0,148 C180,200 310,94 520,116 C710,136 860,226 1060,196 C1220,172 1350,110 1440,126 L1440,300 L0,300 Z"
+            />
+            <path
+              class="wave wave-2"
+              d="M0,182 C170,230 350,140 540,150 C750,161 900,242 1120,212 C1280,189 1370,148 1440,166 L1440,300 L0,300 Z"
+            />
+            <path
+              class="wave wave-3"
+              d="M0,222 C210,260 370,194 600,202 C820,210 980,264 1180,240 C1300,226 1390,206 1440,220 L1440,300 L0,300 Z"
+            />
+          </svg>
+        </div>
+      </section>
+
+      <section class="chapter" id="upstream">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">壹</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">I · THE UPSTREAM</p>
+              <h2>上游之水</h2>
+              <p class="chapter-intro">
+                上游有两道闸：一道是风险资产的价格，一道是资金的贴现率。纳指100 与 AI
+                纳指在此并流；QQQ 的成交、波动与非流动性，被折成一枚自建的“水位”读数。水位高，意味着市场更紧，而不是更贵。
+              </p>
+            </div>
+          </header>
+
+          <div class="grid-12">
+            <article class="card span-8 chart-card">
+              <div class="card-head">
+                <div>
+                  <p class="eyebrow">NASDAQ 100 &amp; NQINTEL</p>
+                  <h3>纳指与“AI 纳指”</h3>
+                </div>
+                <div class="segmented" id="indexPeriods" role="group" aria-label="指数时间区间">
+                  <button type="button" data-period="1y" class="is-active">1 年</button>
+                  <button type="button" data-period="3y">3 年</button>
+                  <button type="button" data-period="5y">5 年</button>
+                </div>
+              </div>
+              <div class="chart-wrap" id="indexChart" aria-label="纳指100与AI纳指归一化走势"></div>
+              <div class="chart-legend" id="indexLegend"></div>
+              <p class="chart-note">以区间首点为 100 归一。NQINTEL 为纳斯达克 CTA 人工智能指数（价格回报）；历史来自 Nasdaq 官方指数接口。</p>
+            </article>
+
+            <aside class="card span-4 gauge-card">
+              <div class="card-head">
+                <div>
+                  <p class="eyebrow">UPSTREAM LIQUIDITY</p>
+                  <h3>津梁上游水位</h3>
+                </div>
+              </div>
+              <div id="liquidityGauge"></div>
+              <div class="gauge-components" id="liquidityComponents"></div>
+              <p class="chart-note" id="liquidityNote"></p>
+            </aside>
+          </div>
+
+          <div class="kpi-grid kpi-grid-4" id="marketKpis"></div>
+
+          <article class="card market-risk-card" id="marketRiskCard"></article>
+
+          <div class="grid-12">
+            <article class="card span-7" id="factorCard"></article>
+            <article class="card span-5" id="ratesCard"></article>
+          </div>
+
+          <p class="source-foot" id="marketSources"></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="balance-sheet">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">贰</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">II · THE LEDGERS</p>
+              <h2>巨头账本</h2>
+              <p class="chapter-intro">
+                资本开支先记在现金流出里，利润要等潮水退去才看清。翻开八家公司的最新一份 10&#8209;K，看它们把多少收入投向算力，又借了多少债。这里量的是样本，不是整个 AI 产业。
+              </p>
+            </div>
+          </header>
+
+          <div class="kpi-grid kpi-grid-6" id="companyKpis"></div>
+
+          <article class="card concentration-card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">SAMPLE CONCENTRATION</p>
+                <h3>少数资产负债表上的投资与收入</h3>
+              </div>
+              <span class="badge badge-scope">样本内</span>
+            </div>
+            <div id="concentrationBar"></div>
+          </article>
+
+          <div class="company-layout">
+            <div class="company-list" id="companyList" role="tablist" aria-label="公司账本"></div>
+            <article class="card company-detail" id="companyDetail" aria-live="polite"></article>
+          </div>
+
+          <p class="source-foot" id="companySources"></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="tokens">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">叁</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">III · THE TOKEN TIDE</p>
+              <h2>词元潮汐</h2>
+              <p class="chapter-intro">
+                从 2024 年初的 1,000 亿，到 2026 年 6 月的 500 万亿，曲线在两年多里跃过 5,000
+                倍。词元不是收入，标价也不是账单；但它们仍是这场潮水最直接的语言。
+              </p>
+            </div>
+          </header>
+
+          <div class="grid-12">
+            <article class="card span-8 chart-card">
+              <div class="card-head">
+                <div>
+                  <p class="eyebrow">DAILY TOKEN CALLS · LOG SCALE</p>
+                  <h3>全国日均词元调用量</h3>
+                </div>
+                <div class="inline-figure" id="tokenLatest"></div>
+              </div>
+              <div class="chart-wrap" id="tokenChart" aria-label="全国日均词元调用量，对数刻度"></div>
+              <div class="chart-legend" id="tokenLegend"></div>
+              <p class="chart-note">点位来自国家数据局、光明日报与中国信通院公开报告。“超”与“约”保留了原文的不确定性。</p>
+            </article>
+
+            <div class="span-4 stack">
+              <article class="card">
+                <p class="eyebrow">GROWTH, NOT REVENUE</p>
+                <h3>增长的刻度</h3>
+                <div id="tokenGrowth" class="stat-list"></div>
+              </article>
+              <article class="card" id="tokenAnnual"></article>
+            </div>
+          </div>
+
+          <div class="price-rulers" id="priceRulers"></div>
+          <p class="definition-note" id="priceNote"></p>
+          <p class="source-foot" id="tokenSources"></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="relay">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">肆</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">IV · THE RELAY ATLAS</p>
+              <h2>中转图谱</h2>
+              <p class="chapter-intro">
+                目录能看到名字，却看不见所有河流。785、155、87 是三张不同的网，打捞同一片水域。它们之间的差值不是误差，而是口径；而它们给出的同向变化，才是读数的开始。
+              </p>
+            </div>
+          </header>
+
+          <div class="kpi-grid kpi-grid-4" id="relayKpis"></div>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">SCOPE LADDER</p>
+                <h3>可见度阶梯</h3>
+              </div>
+              <span class="badge badge-scope">口径不同，不可相加</span>
+            </div>
+            <div class="ladder" id="relayLadder"></div>
+          </article>
+
+          <div class="grid-12">
+            <article class="card span-6" id="multiplierCard"></article>
+            <article class="card span-6" id="securityCard"></article>
+          </div>
+
+          <div class="grid-12">
+            <article class="card span-7" id="aitrustCard"></article>
+            <article class="card span-5" id="relayMarginTeaser"></article>
+          </div>
+
+          <p class="definition-note" id="relayNote"></p>
+          <p class="source-foot" id="relaySources"></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="margin">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">伍</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">V · MARGIN &amp; THROUGHPUT</p>
+              <h2>利润与吞吐</h2>
+              <p class="chapter-intro">
+                一个月五百万的流水，五成的毛利。听起来像金矿。把 0.12× 的样本中位倍率与 50%
+                的个案毛利放在同一张纸上，却更像是一场对上游渠道的套利——或者，只是两个口径在说话。
+              </p>
+            </div>
+          </header>
+
+          <div class="grid-12">
+            <article class="card span-7" id="marginEvidence"></article>
+            <aside class="card span-5" id="marginCaveat"></aside>
+          </div>
+
+          <article class="card calculator-card" id="scenarioCard">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">SCENARIO LAB · NOT A FORECAST</p>
+                <h3>中转行业经济吞吐：情景推演</h3>
+              </div>
+              <span class="stamp">假设实验</span>
+            </div>
+            <div class="calculator-grid">
+              <div class="calculator-controls" id="scenarioControls"></div>
+              <div class="calculator-outputs" id="scenarioOutputs"></div>
+            </div>
+            <p class="footnote" id="scenarioFootnote"></p>
+          </article>
+          <p class="source-foot" id="marginSources"></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="labor">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">陆</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">VI · PEOPLE &amp; SHORES</p>
+              <h2>人与岸</h2>
+              <p class="chapter-intro">
+                技术潮水最先改变账本，最后才落在人的履历上。中国的信息业容纳着 1,506.7
+                万人；785 个被监测的中转站，即使按最宽松的情景，也只是一个很小的渡口。但小，不等于可以忽略。
+              </p>
+            </div>
+          </header>
+
+          <div class="grid-12">
+            <article class="card span-5" id="chinaLabor"></article>
+            <article class="card span-7 chart-card" id="blsCard">
+              <div class="card-head">
+                <div>
+                  <p class="eyebrow">U.S. BLS · SEASONALLY ADJUSTED</p>
+                  <h3>高频就业的水位</h3>
+                </div>
+              </div>
+              <div class="chart-wrap" id="blsChart" aria-label="美国信息业与计算机系统设计就业"></div>
+              <div class="chart-legend" id="blsLegend"></div>
+              <div id="blsStats" class="stat-strip"></div>
+            </article>
+          </div>
+
+          <article class="card" id="directJobs"></article>
+          <p class="source-foot" id="laborSources"></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="method">
+        <div class="container">
+          <header class="chapter-head">
+            <div class="chapter-num">柒</div>
+            <div class="chapter-heading">
+              <p class="eyebrow">VII · METHODS &amp; SOURCES</p>
+              <h2>方法与信</h2>
+              <p class="chapter-intro">
+                所有数字都要交代自己的来处。我们把误差放在明面，不藏在脚注里；把口径差异留在表上，而不是用一个漂亮的合计数抹平。
+              </p>
+            </div>
+          </header>
+
+          <div class="method-summary" id="methodSummary"></div>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">CROSS-VALIDATION LEDGER</p>
+                <h3>交叉验证簿</h3>
+              </div>
+            </div>
+            <div class="validation-list" id="validationList"></div>
+          </article>
+
+          <div class="grid-12">
+            <article class="card span-6">
+              <div class="card-head">
+                <div>
+                  <p class="eyebrow">METHODS</p>
+                  <h3>统计与金融方法</h3>
+                </div>
+              </div>
+              <div class="prose method-prose">
+                <h4>一、市场统计</h4>
+                <p>
+                  收益率为日频简单收益率；年化波动率 = 日收益标准差 × √252；最大回撤取区间高点到低点的最大跌幅；历史
+                  VaR(95%) 与 ES(95%) 取近一年日收益的 5% 分位及其尾部均值；Sharpe / Sortino 使用 3
+                  个月国库券收益率作无风险代理。
+                </p>
+                <h4>二、因子暴露</h4>
+                <p>
+                  采用 OLS：<span class="formula">rᵢ = α + β<sub>市场</sub> r<sub>NDX</sub> +
+                  β<sub>利率</sub> Δy₁₀ + ε</span>。Δy₁₀ 以百分点计。它只描述同期暴露，不做因果识别；VIF、稳健标准误与
+                  Newey–West 调整尚未加入，因此 t 值不被展示。
+                </p>
+                <h4>三、公司金融</h4>
+                <p>
+                  总债务取 SEC XBRL 的 <span class="formula">DebtLongtermAndShorttermCombinedAmount</span>，缺失时回退至
+                  <span class="formula">LongTermDebt</span> 或长期债务加当期债务；EBITDA = 经营利润 + 折旧摊销；自由现金流 =
+                  经营现金流 − 资本开支；HHI = Σ sᵢ² × 10000；CR4 = 前四名份额。
+                </p>
+                <h4>四、不确定性与推断边界</h4>
+                <p>
+                  稳定率使用 Wilson 95% 区间；API 倍率中位数使用 2,000 次自助抽样；年度词元累计与日均点位做量纲恒等校验；行业
+                  GMV 是带有用户假设的确定性情景，不是抽样推断。没有全量名录，因此不伪造“行业总数”；没有审计利润表，因此不伪造“行业净利率”。
+                </p>
+              </div>
+            </article>
+            <article class="card span-6">
+              <div class="card-head">
+                <div>
+                  <p class="eyebrow">LIMITS</p>
+                  <h3>边界与不足</h3>
+                </div>
+              </div>
+              <div class="prose limit-prose">
+                <ul>
+                  <li><b>观测名单不是总体。</b>785 是 Jvlang 的可达性监测名单，155 是 Folkbench 收录，87 是 LMSpeed 中转分类，100 是固定实测样本。它们不是随机抽样。</li>
+                  <li><b>目录排序不是随机。</b>Folkbench 的站序包含合作档位与运营加权；API 倍率覆盖的是公开报价的站点，低价/不透明站点可能不可见。</li>
+                  <li><b>“稳定在线”不等于“服务可用”。</b>官网可达不代表 API 调用成功、计费正确或资金安全。</li>
+                  <li><b>公司财年并不同步。</b>八家公司财年截止日不同，合并的 P/S、EV/EBITDA、HHI 仅作结构观察。</li>
+                  <li><b>职业数据不可直接对比。</b>中国用 2023 年末普查，美国用 2026 年 BLS 月度调查；行业定义、统计范围和时点都不同。</li>
+                  <li><b>词元量不等于经济量。</b>模型、上下文长度、缓存命中和多模态计价都会改变“每词元”的含义，量的增长不能直接换算为收入增长。</li>
+                  <li><b>资本开支不等于 AI 资本开支。</b>八家公司的全部资本开支与研发费用中，AI 部分未单独披露。</li>
+                  <li><b>净债务口径偏保守。</b>净债务只扣除现金及在 XBRL 中可识别为当期的短期投资；若短投未单独标记（例如 NVIDIA 2026 财年），净债务会被高估。</li>
+                  <li><b>利润率证据链不完备。</b>月流水与毛利率来自单一报道中的匿名投资人观察；它不是审计数字，也不能外推为行业平均。</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <section class="sources-section" id="sources">
+            <div class="sources-head">
+              <div>
+                <p class="eyebrow">THE SOURCE BOOK</p>
+                <h3>来源簿</h3>
+              </div>
+              <p class="sources-hint">每次刷新都会记录抓取时间；链接指向公开原始页面或接口。</p>
+            </div>
+            <div id="sourcesList"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">津梁token经济眼</p>
+          <p class="footer-line">渡口之上，观词元之潮。</p>
+        </div>
+        <p class="footer-disclaimer" id="footerDisclaimer">
+          本刊为研究性观测工具，不构成投资建议。推算与情景区间均已标注，不应当被当作行业统计事实。
+        </p>
+        <div class="footer-meta">
+          <span>丙午年冬 · 试刊号</span>
+          <a href="#top">回到卷首 ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

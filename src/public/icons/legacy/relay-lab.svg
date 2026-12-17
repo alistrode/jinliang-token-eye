@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="76%">
+      <stop offset="0" stop-color="#2C383C"/>
+      <stop offset="0.5" stop-color="#242C30"/>
+      <stop offset="1" stop-color="#1A2023"/>
+    </radialGradient>
+    <linearGradient id="rimGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8EFD0"/>
+      <stop offset="0.24" stop-color="#E9D6A2"/>
+      <stop offset="0.5" stop-color="#C59F60"/>
+      <stop offset="0.68" stop-color="#A17A3C"/>
+      <stop offset="0.84" stop-color="#E3C689"/>
+      <stop offset="1" stop-color="#B48A4C"/>
+    </linearGradient>
+    <filter id="blur8" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="blur14" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="dropLarge" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+    <filter id="dropMedium" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <filter id="dropBeads" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    
+    <radialGradient id="labHalo" cx="50%" cy="50%" r="54%">
+      <stop offset="0" stop-color="#8FB6A3" stop-opacity=".18"/>
+      <stop offset="0.55" stop-color="#42695D" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#11211E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF1CE"/>
+      <stop offset="0.16" stop-color="#EAD6A3"/>
+      <stop offset="0.38" stop-color="#CFAE71"/>
+      <stop offset="0.55" stop-color="#B28A50"/>
+      <stop offset="0.73" stop-color="#D9BC84"/>
+      <stop offset="0.9" stop-color="#B98F51"/>
+      <stop offset="1" stop-color="#96703A"/>
+    </linearGradient>
+    <linearGradient id="innerRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity=".6"/>
+      <stop offset="0.35" stop-color="#000000" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="interior" cx="50%" cy="42%" r="78%">
+      <stop offset="0" stop-color="#253B37"/>
+      <stop offset="0.55" stop-color="#192A28"/>
+      <stop offset="1" stop-color="#101C1B"/>
+    </radialGradient>
+    <linearGradient id="beamGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5E4B7"/>
+      <stop offset="0.25" stop-color="#DFC488"/>
+      <stop offset="0.58" stop-color="#BD995B"/>
+      <stop offset="0.72" stop-color="#A37D43"/>
+      <stop offset="1" stop-color="#C7A66C"/>
+    </linearGradient>
+    <radialGradient id="bead-ivory" cx="35%" cy="30%" r="76%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.4" stop-color="#F7F8F0"/>
+      <stop offset="0.72" stop-color="#DDE6DF"/>
+      <stop offset="0.92" stop-color="#B5C7C1"/>
+      <stop offset="1" stop-color="#94A8A3"/>
+    </radialGradient>
+    <radialGradient id="bead-gold" cx="35%" cy="30%" r="76%">
+      <stop offset="0" stop-color="#FFF8D7"/>
+      <stop offset="0.35" stop-color="#F3DDA4"/>
+      <stop offset="0.68" stop-color="#D4AB62"/>
+      <stop offset="0.9" stop-color="#A4783A"/>
+      <stop offset="1" stop-color="#7E5927"/>
+    </radialGradient>
+    <radialGradient id="bead-jade" cx="35%" cy="30%" r="76%">
+      <stop offset="0" stop-color="#D4F7E8"/>
+      <stop offset="0.3" stop-color="#89CDB8"/>
+      <stop offset="0.62" stop-color="#438775"/>
+      <stop offset="0.86" stop-color="#1E5447"/>
+      <stop offset="1" stop-color="#0F342C"/>
+    </radialGradient>
+    <radialGradient id="bead-red" cx="35%" cy="30%" r="76%">
+      <stop offset="0" stop-color="#FFD7C8"/>
+      <stop offset="0.3" stop-color="#F08A6D"/>
+      <stop offset="0.62" stop-color="#C2462E"/>
+      <stop offset="0.86" stop-color="#822717"/>
+      <stop offset="1" stop-color="#5C180E"/>
+    </radialGradient>
+    <linearGradient id="redInlay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D2684D"/>
+      <stop offset="0.5" stop-color="#A5412C"/>
+      <stop offset="1" stop-color="#6E2418"/>
+    </linearGradient>
+    <clipPath id="openingClip"><rect x="196" y="260" width="632" height="504" rx="26"/></clipPath>
+    <filter id="frameShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="openingBlur" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="19"/>
+    </filter>
+  
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect x="27" y="27" width="970" height="970" rx="203" fill="none" stroke="#E8DAB7" stroke-opacity=".58" stroke-width="6.5"/>
+  
+  <circle cx="512" cy="512" r="460" fill="url(#labHalo)"/>
+
+  <!-- frame body -->
+  <g filter="url(#frameShadow)">
+    <rect x="148" y="212" width="728" height="600" rx="58" fill="url(#frameGold)"/>
+  </g>
+
+  <!-- recessed wax-dark opening -->
+  <g clip-path="url(#openingClip)">
+    <rect x="196" y="260" width="632" height="504" fill="url(#interior)"/>
+    <rect x="196" y="260" width="632" height="504" fill="none" stroke="#000000" stroke-opacity=".65" stroke-width="56" filter="url(#openingBlur)"/>
+  </g>
+  <rect x="196" y="260" width="632" height="504" rx="26" fill="none" stroke="#0E1B19" stroke-width="7"/>
+  <rect x="201" y="265" width="622" height="494" rx="22" fill="none" stroke="#F7E9BF" stroke-opacity=".20" stroke-width="2.4"/>
+
+  <!-- frame joinery -->
+  <g stroke="#7B5B2B" stroke-opacity=".43" stroke-width="2.4" stroke-linecap="round">
+    <path d="M 152 216 L 203 267"/>
+    <path d="M 872 216 L 821 267"/>
+    <path d="M 152 808 L 203 757"/>
+    <path d="M 872 808 L 821 757"/>
+  </g>
+
+  <!-- rods -->
+  <g>
+    <line x1="280" y1="270" x2="280" y2="754" stroke="#000000" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+         <line x1="280" y1="270" x2="280" y2="754" stroke="#E8DEC4" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+      <line x1="396" y1="270" x2="396" y2="754" stroke="#000000" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+         <line x1="396" y1="270" x2="396" y2="754" stroke="#E8DEC4" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+      <line x1="512" y1="270" x2="512" y2="754" stroke="#000000" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+         <line x1="512" y1="270" x2="512" y2="754" stroke="#E8DEC4" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+      <line x1="628" y1="270" x2="628" y2="754" stroke="#000000" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+         <line x1="628" y1="270" x2="628" y2="754" stroke="#E8DEC4" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+      <line x1="744" y1="270" x2="744" y2="754" stroke="#000000" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+         <line x1="744" y1="270" x2="744" y2="754" stroke="#E8DEC4" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- abacus beads -->
+  <g filter="url(#dropBeads)">
+    <g class="bead">
+        <ellipse cx="280" cy="292" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="271" cy="281" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="268" cy="279" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="286" cy="307" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="280" cy="292" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="280" cy="348" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="271" cy="337" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="268" cy="335" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="286" cy="363" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="280" cy="348" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="280" cy="487" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="271" cy="476" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="268" cy="474" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="286" cy="502" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="280" cy="487" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="280" cy="543" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="271" cy="532" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="268" cy="530" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="286" cy="558" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="280" cy="543" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="280" cy="621" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="271" cy="610" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="268" cy="608" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="286" cy="636" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="280" cy="621" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="280" cy="677" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="271" cy="666" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="268" cy="664" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="286" cy="692" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="280" cy="677" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="280" cy="733" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="271" cy="722" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="268" cy="720" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="286" cy="748" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="280" cy="733" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="292" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="387" cy="281" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="384" cy="279" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="402" cy="307" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="396" cy="292" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="348" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="387" cy="337" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="384" cy="335" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="402" cy="363" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="396" cy="348" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="487" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="387" cy="476" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="384" cy="474" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="402" cy="502" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="396" cy="487" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="543" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="387" cy="532" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="384" cy="530" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="402" cy="558" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="396" cy="543" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="599" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="387" cy="588" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="384" cy="586" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="402" cy="614" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="396" cy="599" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="655" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="387" cy="644" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="384" cy="642" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="402" cy="670" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="396" cy="655" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="396" cy="733" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="387" cy="722" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="384" cy="720" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="402" cy="748" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="396" cy="733" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="292" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="503" cy="281" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="500" cy="279" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="518" cy="307" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="512" cy="292" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="401" rx="31" ry="28" fill="url(#bead-red)"/>
+        <ellipse cx="503" cy="390" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="500" cy="388" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="518" cy="416" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="512" cy="401" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="487" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="503" cy="476" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="500" cy="474" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="518" cy="502" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="512" cy="487" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="543" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="503" cy="532" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="500" cy="530" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="518" cy="558" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="512" cy="543" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="599" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="503" cy="588" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="500" cy="586" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="518" cy="614" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="512" cy="599" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="677" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="503" cy="666" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="500" cy="664" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="518" cy="692" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="512" cy="677" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="512" cy="733" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="503" cy="722" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="500" cy="720" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="518" cy="748" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="512" cy="733" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="292" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="619" cy="281" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="616" cy="279" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="634" cy="307" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="628" cy="292" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="348" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="619" cy="337" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="616" cy="335" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="634" cy="363" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="628" cy="348" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="487" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="619" cy="476" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="616" cy="474" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="634" cy="502" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="628" cy="487" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="543" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="619" cy="532" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="616" cy="530" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="634" cy="558" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="628" cy="543" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="599" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="619" cy="588" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="616" cy="586" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="634" cy="614" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="628" cy="599" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="655" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="619" cy="644" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="616" cy="642" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="634" cy="670" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="628" cy="655" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="628" cy="733" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="619" cy="722" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="616" cy="720" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="634" cy="748" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="628" cy="733" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="292" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="735" cy="281" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="732" cy="279" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="750" cy="307" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="744" cy="292" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="348" rx="31" ry="28" fill="url(#bead-gold)"/>
+        <ellipse cx="735" cy="337" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="732" cy="335" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="750" cy="363" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="744" cy="348" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="487" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="735" cy="476" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="732" cy="474" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="750" cy="502" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="744" cy="487" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="543" rx="31" ry="28" fill="url(#bead-jade)"/>
+        <ellipse cx="735" cy="532" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.34"/>
+        <ellipse cx="732" cy="530" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.6"/>
+        <ellipse cx="750" cy="558" rx="18" ry="7" fill="#000000" opacity="0.16"/>
+        <ellipse cx="744" cy="543" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="621" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="735" cy="610" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="732" cy="608" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="750" cy="636" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="744" cy="621" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="677" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="735" cy="666" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="732" cy="664" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="750" cy="692" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="744" cy="677" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+      <g class="bead">
+        <ellipse cx="744" cy="733" rx="31" ry="28" fill="url(#bead-ivory)"/>
+        <ellipse cx="735" cy="722" rx="13" ry="7.5" fill="#FFFFFF" opacity="0.7"/>
+        <ellipse cx="732" cy="720" rx="4.6" ry="2.8" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="750" cy="748" rx="18" ry="7" fill="#000000" opacity="0.08"/>
+        <ellipse cx="744" cy="733" rx="31" ry="28" fill="none" stroke="#000000" stroke-opacity=".16" stroke-width="1.8"/>
+      </g>
+  </g>
+
+  <!-- beam -->
+  <g filter="url(#dropMedium)">
+    <rect x="192" y="432" width="640" height="24" rx="8" fill="url(#beamGold)"/>
+  </g>
+  <line x1="206" y1="438.5" x2="818" y2="438.5" stroke="#FFF5D4" stroke-opacity=".68" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="206" y1="452.5" x2="818" y2="452.5" stroke="#6E4F25" stroke-opacity=".5" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- frame edges, bevel and glints -->
+  <rect x="148" y="212" width="728" height="600" rx="58" fill="none" stroke="#6F532C" stroke-opacity=".7" stroke-width="4"/>
+  <rect x="153" y="217" width="718" height="590" rx="54" fill="none" stroke="#FFF7DF" stroke-opacity=".44" stroke-width="2.2"/>
+  <path d="M 190 221 H 834" stroke="#FFFDF0" stroke-opacity=".48" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 190 803 H 834" stroke="#5E4322" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- cinnabar multiplier inlay on the top rail -->
+  <g>
+    <circle cx="512" cy="236" r="31" fill="#000000" opacity=".22" filter="url(#blur8)"/>
+    <circle cx="512" cy="236" r="24.5" fill="url(#redInlay)" stroke="url(#rimGold)" stroke-width="5"/>
+    <circle cx="512" cy="236" r="19.5" fill="none" stroke="#F5DFAD" stroke-opacity=".34" stroke-width="1.6"/>
+    <path d="M 503.5 227.5 L 520.5 244.5 M 520.5 227.5 L 503.5 244.5" stroke="#FFF1C8" stroke-width="5.2" stroke-linecap="round"/>
+  </g>
+
+</svg>

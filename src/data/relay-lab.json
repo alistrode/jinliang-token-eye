@@ -1,0 +1,4792 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-17T13:22:04.436Z",
+    "today": "2026-12-17",
+    "failures": [],
+    "officialSource": "OpenRouter 实时",
+    "defaultFxCnyPerUsd": 7.2,
+    "benchmark": {
+      "cnyPerYi": 10,
+      "source": "用户便签 12月18日.odt",
+      "note": "「GPT 大概是 10 元 / 1 亿 Token」是待核验的成本锚点，不是已核实的供应商报价。"
+    },
+    "sources": [
+      {
+        "id": "jvlang-gemini-best",
+        "title": "巨浪 AI · Gemini API 稳定低价专区",
+        "url": "https://jvlangai.com/best/gemini-api",
+        "dataUrl": "https://jvlangai.com/assets/v2/data/best/gemini-api.json",
+        "retrievedAt": "2026-12-17T13:22:04.436Z"
+      },
+      {
+        "id": "openrouter-models",
+        "title": "OpenRouter Models API（官方参考价）",
+        "url": "https://openrouter.ai/api/v1/models",
+        "retrievedAt": "2026-12-17T13:22:04.436Z"
+      }
+    ],
+    "scope": "监测对象是 Jvlang 当前筛选出的 Gemini 稳定中转站。公开标价单位为站内美元余额 / 百万 Token，未含充值比例、分组条件与模型验真；API 可用性、资金与数据安全需另行核验。"
+  },
+  "official": [
+    {
+      "id": "google/gemini-4-neon",
+      "baseId": "gemini-4-neon",
+      "vendor": "Google",
+      "label": "Gemini 4 Neon",
+      "inputUsdPerM": 3,
+      "outputUsdPerM": 15,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "baseId": "gemini-4-carbon",
+      "vendor": "Google",
+      "label": "Gemini 4 Carbon",
+      "inputUsdPerM": 4,
+      "outputUsdPerM": 20,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "baseId": "gemini-4-argon",
+      "vendor": "Google",
+      "label": "Gemini 4 Argon",
+      "inputUsdPerM": 4,
+      "outputUsdPerM": 20,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "baseId": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "label": "Gemini 4 Hydrogen",
+      "inputUsdPerM": 1.5,
+      "outputUsdPerM": 7.5,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "baseId": "gemini-3.8-flash",
+      "vendor": "Google",
+      "label": "Gemini 3.8 Flash",
+      "inputUsdPerM": 0.825,
+      "outputUsdPerM": 4.125,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "baseId": "gemini-3.7-flash",
+      "vendor": "Google",
+      "label": "Gemini 3.7 Flash",
+      "inputUsdPerM": 0.75,
+      "outputUsdPerM": 3.75,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "baseId": "gemini-3.6-flash",
+      "vendor": "Google",
+      "label": "Gemini 3.6 Flash",
+      "inputUsdPerM": 0.75,
+      "outputUsdPerM": 3.75,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.5-flash",
+      "baseId": "gemini-3.5-flash",
+      "vendor": "Google",
+      "label": "Gemini 3.5 Flash",
+      "inputUsdPerM": 1.5,
+      "outputUsdPerM": 9,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.5-flash-lite",
+      "baseId": "gemini-3.5-flash-lite",
+      "vendor": "Google",
+      "label": "Gemini 3.5 Flash Lite",
+      "inputUsdPerM": 0.3,
+      "outputUsdPerM": 2.5,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview",
+      "baseId": "gemini-3.1-pro-preview",
+      "vendor": "Google",
+      "label": "Gemini 3.1 Pro Preview",
+      "inputUsdPerM": 2,
+      "outputUsdPerM": 12,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite",
+      "baseId": "gemini-3.1-flash-lite",
+      "vendor": "Google",
+      "label": "Gemini 3.1 Flash Lite",
+      "inputUsdPerM": 0.25,
+      "outputUsdPerM": 1.5,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3-flash-preview",
+      "baseId": "gemini-3-flash-preview",
+      "vendor": "Google",
+      "label": "Gemini 3 Flash Preview",
+      "inputUsdPerM": 0.5,
+      "outputUsdPerM": 3,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-3.1-flash-image",
+      "baseId": "gemini-3.1-flash-image",
+      "vendor": "Google",
+      "label": "Gemini 3.1 Flash Image",
+      "inputUsdPerM": 0.5,
+      "outputUsdPerM": 3,
+      "contextLength": 131072
+    },
+    {
+      "id": "google/gemini-3-pro-image",
+      "baseId": "gemini-3-pro-image",
+      "vendor": "Google",
+      "label": "Gemini 3 Pro Image",
+      "inputUsdPerM": 2,
+      "outputUsdPerM": 12,
+      "contextLength": 131072
+    },
+    {
+      "id": "google/gemini-2.5-flash-lite",
+      "baseId": "gemini-2.5-flash-lite",
+      "vendor": "Google",
+      "label": "Gemini 2.5 Flash Lite",
+      "inputUsdPerM": 0.1,
+      "outputUsdPerM": 0.4,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-2.5-pro-preview",
+      "baseId": "gemini-2.5-pro-preview",
+      "vendor": "Google",
+      "label": "Gemini 2.5 Pro Preview",
+      "inputUsdPerM": 1.25,
+      "outputUsdPerM": 10,
+      "contextLength": 1048576
+    },
+    {
+      "id": "google/gemini-2.5-flash-image",
+      "baseId": "gemini-2.5-flash-image",
+      "vendor": "Google",
+      "label": "Gemini 2.5 Flash Image",
+      "inputUsdPerM": 0.3,
+      "outputUsdPerM": 2.5,
+      "contextLength": 32768
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1",
+      "baseId": "gemini-nano-banana-2.1",
+      "vendor": "Google",
+      "label": "Nano Banana 2.1",
+      "inputUsdPerM": 1.5,
+      "outputUsdPerM": 7.5,
+      "contextLength": 65536
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "baseId": "gemini-nano-banana-3",
+      "vendor": "Google",
+      "label": "Nano Banana 3",
+      "inputUsdPerM": 1.5,
+      "outputUsdPerM": 7.5,
+      "contextLength": 131072
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "baseId": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "label": "GPT-6.3 Astra",
+      "inputUsdPerM": 8,
+      "outputUsdPerM": 40,
+      "contextLength": 1050000
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "baseId": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "label": "GPT-6.2 Astra",
+      "inputUsdPerM": 8,
+      "outputUsdPerM": 40,
+      "contextLength": 1050000
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "baseId": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "label": "GPT-6.2 Sol",
+      "inputUsdPerM": 2,
+      "outputUsdPerM": 10,
+      "contextLength": 1050000
+    },
+    {
+      "id": "openai/gpt-6.1-sol",
+      "baseId": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "label": "GPT-6.1 Sol",
+      "inputUsdPerM": 2,
+      "outputUsdPerM": 10,
+      "contextLength": 1050000
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "baseId": "gpt-6.1-terra",
+      "vendor": "OpenAI",
+      "label": "GPT-6.1 Terra",
+      "inputUsdPerM": 1,
+      "outputUsdPerM": 5,
+      "contextLength": 1050000
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "baseId": "gpt-6-luna",
+      "vendor": "OpenAI",
+      "label": "GPT-6 Luna",
+      "inputUsdPerM": 0.1,
+      "outputUsdPerM": 0.5,
+      "contextLength": 1050000
+    }
+  ],
+  "summary": {
+    "stationCount": 198,
+    "geminiQuoteCount": 12942,
+    "totalQuoteCount": 77998,
+    "pricedStationCount": 183,
+    "medianReferenceInputUsd": 0.25,
+    "minReferenceInputUsd": 0.0000075,
+    "gemini4StationCount": 76,
+    "modelCoverage": [
+      {
+        "model": "gemini-3.8-flash",
+        "count": 41
+      },
+      {
+        "model": "gemini-4-neon",
+        "count": 37
+      },
+      {
+        "model": "gemini-3-flash-preview",
+        "count": 29
+      },
+      {
+        "model": "gemini-4-hydrogen",
+        "count": 23
+      },
+      {
+        "model": "gemini-4-carbon",
+        "count": 19
+      },
+      {
+        "model": "gemini-4-argon",
+        "count": 17
+      },
+      {
+        "model": "gemini-3-pro-image-preview",
+        "count": 16
+      },
+      {
+        "model": "gemini-3.1-flash-image-preview",
+        "count": 15
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "count": 15
+      },
+      {
+        "model": "gemini-3.7-flash",
+        "count": 15
+      },
+      {
+        "model": "gemini-3.6-flash",
+        "count": 14
+      },
+      {
+        "model": "gemini-2.5-flash",
+        "count": 13
+      }
+    ],
+    "identicalQuoteClusters": 11,
+    "identicalQuoteStations": 23,
+    "maxIdenticalQuoteCluster": 3
+  },
+  "stations": [
+    {
+      "rank": 1,
+      "name": "KFC V50 API",
+      "host": "kfcv50.link",
+      "slug": "kfcv50-link",
+      "detailUrl": "https://jvlangai.com/station/kfcv50-link",
+      "homeUrl": "https://kfcv50.link",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2281,
+      "totalQuoteCount": 7115,
+      "models": [
+        "gemini-2.0-flash",
+        "gemini-2.0-flash-001",
+        "gemini-2.0-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.038,
+        "output": 0.152,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 2,
+      "name": "中转货源API",
+      "host": "go.sbgpt.site",
+      "slug": "go-sbgpt-site",
+      "detailUrl": "https://jvlangai.com/station/go-sbgpt-site",
+      "homeUrl": "https://go.sbgpt.site",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 473,
+      "totalQuoteCount": 2194,
+      "models": [
+        "gemini-1.5-pro-002",
+        "gemini-2.5-flash-lite-preview-06-17-thinking",
+        "gemini-3-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 0.0225,
+        "output": 0.09,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 3,
+      "name": "数标标API",
+      "host": "api.ai-gaochao.cn",
+      "slug": "api-ai-gaochao-cn",
+      "detailUrl": "https://jvlangai.com/station/api-ai-gaochao-cn",
+      "homeUrl": "https://api.ai-gaochao.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 446,
+      "totalQuoteCount": 3786,
+      "models": [
+        "ai_studio.gemini-3-flash-preview",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-deepsearch-async"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 4,
+      "name": "AayueAI",
+      "host": "www.dayueai.fun",
+      "slug": "www-dayueai-fun",
+      "detailUrl": "https://jvlangai.com/station/www-dayueai-fun",
+      "homeUrl": "https://www.dayueai.fun",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 305,
+      "totalQuoteCount": 1951,
+      "models": [
+        "gemini-3.7-flash-high",
+        "gemini-3.7-flash-low",
+        "gemini-3-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 0.12,
+        "output": 1,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 5,
+      "name": "deepkey.top",
+      "host": "deepkey.top",
+      "slug": "deepkey-top",
+      "detailUrl": "https://jvlangai.com/station/deepkey-top",
+      "homeUrl": "https://deepkey.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 263,
+      "totalQuoteCount": 1300,
+      "models": [
+        "gemini-2.5-flash-image",
+        "gemini-3-pro-image",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 0.03,
+        "output": 0.12,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 6,
+      "name": "PomoAi",
+      "host": "us.pomoai.xyz",
+      "slug": "us-pomoai-xyz",
+      "detailUrl": "https://jvlangai.com/station/us-pomoai-xyz",
+      "homeUrl": "https://us.pomoai.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 260,
+      "totalQuoteCount": 1263,
+      "models": [
+        "gemini-3.5-flash-nothinking",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 0.04,
+        "output": 0.16,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 7,
+      "name": "NX AI",
+      "host": "nxaiapp.com",
+      "slug": "nxaiapp-com",
+      "detailUrl": "https://jvlangai.com/station/nxaiapp-com",
+      "homeUrl": "https://nxaiapp.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 259,
+      "totalQuoteCount": 1010,
+      "models": [
+        "gemini-3-pro-preview",
+        "gemini-nano-banana-3",
+        "gemini-2.5-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.105,
+        "output": 0.42,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 8,
+      "name": "Apilio",
+      "host": "api.apilio.ai",
+      "slug": "api-apilio-ai",
+      "detailUrl": "https://jvlangai.com/station/api-apilio-ai",
+      "homeUrl": "https://api.apilio.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 226,
+      "totalQuoteCount": 2796,
+      "models": [
+        "gemini-nano-banana-3-8k",
+        "gemini-nano-banana-3-2k",
+        "gemini-nano-banana-3-4k"
+      ],
+      "referencePrice": {
+        "input": 0.4,
+        "output": 1.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 9,
+      "name": "PoloAPI",
+      "host": "poloapi.top",
+      "slug": "poloapi-top",
+      "detailUrl": "https://jvlangai.com/station/poloapi-top",
+      "homeUrl": "https://poloapi.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 188,
+      "totalQuoteCount": 1088,
+      "models": [
+        "gemini-2.5-pro-c",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.5-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.2,
+        "output": 1.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 10,
+      "name": "PoloAPI",
+      "host": "xy.poloapi.com",
+      "slug": "xy-poloapi-com",
+      "detailUrl": "https://jvlangai.com/station/xy-poloapi-com",
+      "homeUrl": "https://xy.poloapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 188,
+      "totalQuoteCount": 1088,
+      "models": [
+        "gemini-2.5-pro-c",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.5-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.2,
+        "output": 1.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 11,
+      "name": "Pro API",
+      "host": "newapi.prorisehub.com",
+      "slug": "newapi-prorisehub-com",
+      "detailUrl": "https://jvlangai.com/station/newapi-prorisehub-com",
+      "homeUrl": "https://newapi.prorisehub.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 163,
+      "totalQuoteCount": 1028,
+      "models": [
+        "gemini-2.5-pro",
+        "gemini-nano-banana-2.1",
+        "gemini-3.1-flash-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.035,
+        "output": 0.14,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 12,
+      "name": "智创聚合API",
+      "host": "s.lconai.com",
+      "slug": "s-lconai-com",
+      "detailUrl": "https://jvlangai.com/station/s-lconai-com",
+      "homeUrl": "https://s.lconai.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 160,
+      "totalQuoteCount": 844,
+      "models": [
+        "gemini-3-pro-image-4k",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image"
+      ],
+      "referencePrice": {
+        "input": 0.125,
+        "output": 0.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 13,
+      "name": "美团团 API",
+      "host": "max.openai365.top",
+      "slug": "max-openai365-top",
+      "detailUrl": "https://jvlangai.com/station/max-openai365-top",
+      "homeUrl": "https://max.openai365.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 160,
+      "totalQuoteCount": 280,
+      "models": [
+        "gemini-2.5-flash-preview-nothinking",
+        "[官逆]gemini-4-neon-low",
+        "gemini-2.5-flash-image"
+      ],
+      "referencePrice": {
+        "input": 75,
+        "output": 75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 14,
+      "name": "4Z API",
+      "host": "4zapi.com",
+      "slug": "4zapi-com",
+      "detailUrl": "https://jvlangai.com/station/4zapi-com",
+      "homeUrl": "https://4zapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.03949275,
+        "output": 0.2369565,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 15,
+      "name": "黎明智汇",
+      "host": "dawnnode.com",
+      "slug": "dawnnode-com",
+      "detailUrl": "https://jvlangai.com/station/dawnnode-com",
+      "homeUrl": "https://dawnnode.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.03949275,
+        "output": 0.2369565,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 16,
+      "name": "创界 API",
+      "host": "makerend.com",
+      "slug": "makerend-com",
+      "detailUrl": "https://jvlangai.com/station/makerend-com",
+      "homeUrl": "https://makerend.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.044878125,
+        "output": 0.26926875,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 17,
+      "name": "Sucloud API",
+      "host": "sucloud.vip",
+      "slug": "sucloud-vip",
+      "detailUrl": "https://jvlangai.com/station/sucloud-vip",
+      "homeUrl": "https://sucloud.vip",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.04667325,
+        "output": 0.2800395,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 18,
+      "name": "灵境 API",
+      "host": "apistudio.vip",
+      "slug": "apistudio-vip",
+      "detailUrl": "https://jvlangai.com/station/apistudio-vip",
+      "homeUrl": "https://apistudio.vip",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.03949275,
+        "output": 0.2369565,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 19,
+      "name": "AnyAIGC聚合站",
+      "host": "anyaigc.ai",
+      "slug": "anyaigc-ai",
+      "detailUrl": "https://jvlangai.com/station/anyaigc-ai",
+      "homeUrl": "https://anyaigc.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.0502635,
+        "output": 0.301581,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 20,
+      "name": "lanbuff.app",
+      "host": "lanbuff.app",
+      "slug": "lanbuff-app",
+      "detailUrl": "https://jvlangai.com/station/lanbuff-app",
+      "homeUrl": "https://lanbuff.app",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.05385375,
+        "output": 0.3231225,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 21,
+      "name": "OpenLux",
+      "host": "api.openlux.ai",
+      "slug": "api-openlux-ai",
+      "detailUrl": "https://jvlangai.com/station/api-openlux-ai",
+      "homeUrl": "https://api.openlux.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.0359025,
+        "output": 0.215415,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 22,
+      "name": "词元API",
+      "host": "ciyuan.today",
+      "slug": "ciyuan-today",
+      "detailUrl": "https://jvlangai.com/station/ciyuan-today",
+      "homeUrl": "https://ciyuan.today",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.044878125,
+        "output": 0.26926875,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 23,
+      "name": "AntMoo API",
+      "host": "api.antmoo.cc",
+      "slug": "api-antmoo-cc",
+      "detailUrl": "https://jvlangai.com/station/api-antmoo-cc",
+      "homeUrl": "https://api.antmoo.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.043083,
+        "output": 0.258498,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 24,
+      "name": "无限API",
+      "host": "infai.cc",
+      "slug": "infai-cc",
+      "detailUrl": "https://jvlangai.com/station/infai-cc",
+      "homeUrl": "https://infai.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.04667325,
+        "output": 0.2800395,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 25,
+      "name": "西瓜皮API",
+      "host": "xiguapi.icu",
+      "slug": "xiguapi-icu",
+      "detailUrl": "https://jvlangai.com/station/xiguapi-icu",
+      "homeUrl": "https://xiguapi.icu",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 965,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.0502635,
+        "output": 0.301581,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 26,
+      "name": "WellAPI",
+      "host": "wellapi.ai",
+      "slug": "wellapi-ai",
+      "detailUrl": "https://jvlangai.com/station/wellapi-ai",
+      "homeUrl": "https://wellapi.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 964,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.071805,
+        "output": 0.43083,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 27,
+      "name": "AI无界",
+      "host": "aiwuje.com",
+      "slug": "aiwuje-com",
+      "detailUrl": "https://jvlangai.com/station/aiwuje-com",
+      "homeUrl": "https://aiwuje.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 964,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.071805,
+        "output": 0.43083,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 28,
+      "name": "Lino API",
+      "host": "linoroute.com",
+      "slug": "linoroute-com",
+      "detailUrl": "https://jvlangai.com/station/linoroute-com",
+      "homeUrl": "https://linoroute.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 964,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.0789855,
+        "output": 0.473913,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 29,
+      "name": "VideoCaptioner API",
+      "host": "api.videocaptioner.cn",
+      "slug": "api-videocaptioner-cn",
+      "detailUrl": "https://jvlangai.com/station/api-videocaptioner-cn",
+      "homeUrl": "https://api.videocaptioner.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 151,
+      "totalQuoteCount": 964,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.057444,
+        "output": 0.344664,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 30,
+      "name": "Codely",
+      "host": "codelypixverse.com",
+      "slug": "codelypixverse-com",
+      "detailUrl": "https://jvlangai.com/station/codelypixverse-com",
+      "homeUrl": "https://codelypixverse.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 144,
+      "totalQuoteCount": 770,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-4-neon-search",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 0.0576923076923,
+        "output": 0.0576923076923,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 31,
+      "name": "128api",
+      "host": "128api.cn",
+      "slug": "128api-cn",
+      "detailUrl": "https://jvlangai.com/station/128api-cn",
+      "homeUrl": "https://128api.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 134,
+      "totalQuoteCount": 221,
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-preview-05-20-thinking",
+        "gemini-3.1-flash-image"
+      ],
+      "referencePrice": {
+        "input": 2,
+        "output": 24,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 32,
+      "name": "HopeAPI",
+      "host": "api.hopeai.cc",
+      "slug": "api-hopeai-cc",
+      "detailUrl": "https://jvlangai.com/station/api-hopeai-cc",
+      "homeUrl": "https://api.hopeai.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 127,
+      "totalQuoteCount": 626,
+      "models": [
+        "gemini-3.1-flash-image-preview-4k",
+        "gemini-3-pro-thinking",
+        "gemini-3-pro-all"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 33,
+      "name": "紫脑喵",
+      "host": "newapi.aisonnet.org",
+      "slug": "newapi-aisonnet-org",
+      "detailUrl": "https://jvlangai.com/station/newapi-aisonnet-org",
+      "homeUrl": "https://newapi.aisonnet.org",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 125,
+      "totalQuoteCount": 260,
+      "models": [
+        "gemini-3-flash-preview-thinking",
+        "gemini-3.8-flash",
+        "gemini-2.5-flash-preview-09-2025-thinking"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 34,
+      "name": "紫脑喵",
+      "host": "newapi.aiopus.org",
+      "slug": "newapi-aiopus-org",
+      "detailUrl": "https://jvlangai.com/station/newapi-aiopus-org",
+      "homeUrl": "https://newapi.aiopus.org",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 125,
+      "totalQuoteCount": 260,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-nano-banana-2.1",
+        "gemini-2.5-flash-preview-09-2025"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 35,
+      "name": "HoHoApi",
+      "host": "hohoapi.com",
+      "slug": "hohoapi-com",
+      "detailUrl": "https://jvlangai.com/station/hohoapi-com",
+      "homeUrl": "https://hohoapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 116,
+      "totalQuoteCount": 912,
+      "models": [
+        "gemini-2.5-pro-search",
+        "gemini-3-flash-preview-nothinking",
+        "gemini-flash-lite-latest-search"
+      ],
+      "referencePrice": {
+        "input": 0.13,
+        "output": 0.52,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 36,
+      "name": "Yun API",
+      "host": "api.zyai.online",
+      "slug": "api-zyai-online",
+      "detailUrl": "https://jvlangai.com/station/api-zyai-online",
+      "homeUrl": "https://api.zyai.online",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 101,
+      "totalQuoteCount": 2187,
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-deepsearch-async",
+        "gemini-2.5-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.05,
+        "output": 0.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 37,
+      "name": "OmniallAI",
+      "host": "api.xgapi.top",
+      "slug": "api-xgapi-top",
+      "detailUrl": "https://jvlangai.com/station/api-xgapi-top",
+      "homeUrl": "https://api.xgapi.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 101,
+      "totalQuoteCount": 465,
+      "models": [
+        "gemini-3.1-flash-image-preview-2k",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-4-argon-low"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 38,
+      "name": "叮咚鸡",
+      "host": "api.nionio2026.xyz",
+      "slug": "api-nionio2026-xyz",
+      "detailUrl": "https://jvlangai.com/station/api-nionio2026-xyz",
+      "homeUrl": "https://api.nionio2026.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 101,
+      "totalQuoteCount": 238,
+      "models": [
+        "J-gemini-3.1-flash-lite-image",
+        "gemini-2.5-flash",
+        "抗截断/J-gemini-3.7-flash"
+      ],
+      "referencePrice": {
+        "input": 1.2,
+        "output": 10,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 39,
+      "name": "API-Paths",
+      "host": "apipaths.com",
+      "slug": "apipaths-com",
+      "detailUrl": "https://jvlangai.com/station/apipaths-com",
+      "homeUrl": "https://apipaths.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 101,
+      "totalQuoteCount": 229,
+      "models": [
+        "gemini-nano-banana-3",
+        "gemini-4-argon-medium",
+        "gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 0.069,
+        "output": 0.092,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 40,
+      "name": "pro",
+      "host": "pro.auroai.icu",
+      "slug": "pro-auroai-icu",
+      "detailUrl": "https://jvlangai.com/station/pro-auroai-icu",
+      "homeUrl": "https://pro.auroai.icu",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 100,
+      "totalQuoteCount": 178,
+      "models": [
+        "gemini-2.5-pro-c1",
+        "[enterprise]gemini-3.1-pro-preview",
+        "[AP]gemini-4-oxygen"
+      ],
+      "referencePrice": {
+        "input": 0.5625,
+        "output": 4.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 41,
+      "name": "Bot Compute Fabric",
+      "host": "xn--15q04w3tg4kio0a.com",
+      "slug": "xn--15q04w3tg4kio0a-com",
+      "detailUrl": "https://jvlangai.com/station/xn--15q04w3tg4kio0a-com",
+      "homeUrl": "https://xn--15q04w3tg4kio0a.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 99,
+      "totalQuoteCount": 834,
+      "models": [
+        "gemini-3-pro",
+        "gemini-2.5-pro-thinking",
+        "gemini-2.5-pro-thinking-*"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 42,
+      "name": "GPTNB GOAPI",
+      "host": "goapi.gptnb.ai",
+      "slug": "goapi-gptnb-ai",
+      "detailUrl": "https://jvlangai.com/station/goapi-gptnb-ai",
+      "homeUrl": "https://goapi.gptnb.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 96,
+      "totalQuoteCount": 1055,
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-image",
+        "gemini-2.5-flash-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 43,
+      "name": "Happy API",
+      "host": "cn.happyapi.org",
+      "slug": "cn-happyapi-org",
+      "detailUrl": "https://jvlangai.com/station/cn-happyapi-org",
+      "homeUrl": "https://cn.happyapi.org",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 96,
+      "totalQuoteCount": 670,
+      "models": [
+        "gemini-3-pro-ci",
+        "gemini-3.8-flash-ci",
+        "gemini-3.5-flash"
+      ],
+      "referencePrice": {
+        "input": 0.24,
+        "output": 0.96,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 44,
+      "name": "八秒聚合",
+      "host": "8s.hk",
+      "slug": "8s-hk",
+      "detailUrl": "https://jvlangai.com/station/8s-hk",
+      "homeUrl": "https://8s.hk",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 89,
+      "totalQuoteCount": 243,
+      "models": [
+        "gemini-2.0-flash-exp",
+        "gemini-2.5-flash-lite-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 45,
+      "name": "PawAPI",
+      "host": "paw.v1chat.cc",
+      "slug": "paw-v1chat-cc",
+      "detailUrl": "https://jvlangai.com/station/paw-v1chat-cc",
+      "homeUrl": "https://paw.v1chat.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 88,
+      "totalQuoteCount": 282,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-3.1-pro",
+        "gemini-2.5-pro-05-06"
+      ],
+      "referencePrice": {
+        "input": 1.5,
+        "output": 4.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 46,
+      "name": "墨信AI",
+      "host": "www.moxin.studio",
+      "slug": "www-moxin-studio",
+      "detailUrl": "https://jvlangai.com/station/www-moxin-studio",
+      "homeUrl": "https://www.moxin.studio",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 86,
+      "totalQuoteCount": 336,
+      "models": [
+        "[特价次卡]gemini-3.8-flash",
+        "[次]gemini-3-pro-image-preview",
+        "[次]gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 47,
+      "name": "AIGCBAR",
+      "host": "api.aigc.bar",
+      "slug": "api-aigc-bar",
+      "detailUrl": "https://jvlangai.com/station/api-aigc-bar",
+      "homeUrl": "https://api.aigc.bar",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 83,
+      "totalQuoteCount": 237,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-3.5-flash-lite",
+        "gemini-3.7-flash"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 48,
+      "name": "apiyi.com",
+      "host": "api.apiyi.com",
+      "slug": "api-apiyi-com",
+      "detailUrl": "https://jvlangai.com/station/api-apiyi-com",
+      "homeUrl": "https://api.apiyi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 80,
+      "totalQuoteCount": 591,
+      "models": [
+        "gemini-2.5-flash-image",
+        "gemini-2.5-flash-image-preview",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 1.24995,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 49,
+      "name": "引力AI",
+      "host": "yinli.one",
+      "slug": "yinli-one",
+      "detailUrl": "https://jvlangai.com/station/yinli-one",
+      "homeUrl": "https://yinli.one",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 77,
+      "totalQuoteCount": 545,
+      "models": [
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro-thinking-*",
+        "gemini-2.5-flash-thinking-*"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 50,
+      "name": "鈉 API | ナトリウム API",
+      "host": "naapi.cc",
+      "slug": "naapi-cc",
+      "detailUrl": "https://jvlangai.com/station/naapi-cc",
+      "homeUrl": "https://naapi.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 77,
+      "totalQuoteCount": 375,
+      "models": [
+        "[ais]gemini-4-argon",
+        "[ais]gemini-3.8-flash",
+        "[ais]gemini-3.1-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 45,
+        "output": 225,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 51,
+      "name": "便携AI聚合API",
+      "host": "api.bianxie.ai",
+      "slug": "api-bianxie-ai",
+      "detailUrl": "https://jvlangai.com/station/api-bianxie-ai",
+      "homeUrl": "https://api.bianxie.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 71,
+      "totalQuoteCount": 374,
+      "models": [
+        "gemini-3.1-flash-image-preview-token",
+        "gemini-2.0-flash-thinking-exp-1219",
+        "gemini-2.5-pro-exp-03-25-thinking"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.15,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 52,
+      "name": "147 AI",
+      "host": "api.147ai.cn",
+      "slug": "api-147ai-cn",
+      "detailUrl": "https://jvlangai.com/station/api-147ai-cn",
+      "homeUrl": "https://api.147ai.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 67,
+      "totalQuoteCount": 347,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-3.7-flash",
+        "gemini-3.1-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.45,
+        "output": 1.8,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 53,
+      "name": "加菲猫-API",
+      "host": "api.132999.xyz",
+      "slug": "api-132999-xyz",
+      "detailUrl": "https://jvlangai.com/station/api-132999-xyz",
+      "homeUrl": "https://api.132999.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 65,
+      "totalQuoteCount": 319,
+      "models": [
+        "gemini-3-pro-preview-thinking",
+        "gemini-2.5-flash-image-preview",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 0.375,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 54,
+      "name": "OpenAI-Hub",
+      "host": "api.openai-hub.net",
+      "slug": "api-openai-hub-net",
+      "detailUrl": "https://jvlangai.com/station/api-openai-hub-net",
+      "homeUrl": "https://api.openai-hub.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 65,
+      "totalQuoteCount": 282,
+      "models": [
+        "gemini-2.5-pro-exp-03-25",
+        "gemini-3.8-flash",
+        "gemini-2.5-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 55,
+      "name": "US-Modelhub",
+      "host": "us.ai.easyart.cc",
+      "slug": "us-ai-easyart-cc",
+      "detailUrl": "https://jvlangai.com/station/us-ai-easyart-cc",
+      "homeUrl": "https://us.ai.easyart.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 65,
+      "totalQuoteCount": 240,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-3.5-flash",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 56,
+      "name": "即享AI",
+      "host": "api.jixiangai.xyz",
+      "slug": "api-jixiangai-xyz",
+      "detailUrl": "https://jvlangai.com/station/api-jixiangai-xyz",
+      "homeUrl": "https://api.jixiangai.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 63,
+      "totalQuoteCount": 368,
+      "models": [
+        "[C]gemini-4-argon-thinking",
+        "[抗截断D]gemini-3.1-pro",
+        "gemini-3.1-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.375,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 57,
+      "name": "SVIP中转",
+      "host": "us1.beehears.com",
+      "slug": "us1-beehears-com",
+      "detailUrl": "https://jvlangai.com/station/us1-beehears-com",
+      "homeUrl": "https://us1.beehears.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 62,
+      "totalQuoteCount": 758,
+      "models": [
+        "gemini-4-hydrogen-low",
+        "gemini-3.1-pro-preview",
+        "gemini-4-carbon-high"
+      ],
+      "referencePrice": {
+        "input": 0.22,
+        "output": 0.88,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 58,
+      "name": "test-api",
+      "host": "test-api.apiqik.online",
+      "slug": "test-api-apiqik-online",
+      "detailUrl": "https://jvlangai.com/station/test-api-apiqik-online",
+      "homeUrl": "https://test-api.apiqik.online",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 58,
+      "totalQuoteCount": 257,
+      "models": [
+        "gemini-robotics-er-1.6-preview",
+        "gemini-3.6-flash",
+        "gemini-flash-lite-latest"
+      ],
+      "referencePrice": {
+        "input": 0.0255,
+        "output": 0.102,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 59,
+      "name": "Nb",
+      "host": "nbility.ai",
+      "slug": "nbility-ai",
+      "detailUrl": "https://jvlangai.com/station/nbility-ai",
+      "homeUrl": "https://nbility.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 58,
+      "totalQuoteCount": 183,
+      "models": [
+        "gemini-2.5-pro-all",
+        "gemini-3.7-flash",
+        "gemini-3-8-flash-high"
+      ],
+      "referencePrice": {
+        "input": 0.05,
+        "output": 0.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 60,
+      "name": "api.nekoapi.com",
+      "host": "api.nekoapi.com",
+      "slug": "api-nekoapi-com",
+      "detailUrl": "https://jvlangai.com/station/api-nekoapi-com",
+      "homeUrl": "https://api.nekoapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 57,
+      "totalQuoteCount": 132,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-pro-preview",
+        "gemini-2.5-flash"
+      ],
+      "referencePrice": {
+        "input": 0.26,
+        "output": 1.04,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 61,
+      "name": "api中转",
+      "host": "api.supxh.xin",
+      "slug": "api-supxh-xin",
+      "detailUrl": "https://jvlangai.com/station/api-supxh-xin",
+      "homeUrl": "https://api.supxh.xin",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 56,
+      "totalQuoteCount": 895,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-3.8-flash",
+        "流式抗截断/gemini-3-pro-preview-maxthinking"
+      ],
+      "referencePrice": {
+        "input": 0.18,
+        "output": 1.45,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 62,
+      "name": "CKF AI TECH 小鸡农场",
+      "host": "api.68886868.xyz",
+      "slug": "api-68886868-xyz",
+      "detailUrl": "https://jvlangai.com/station/api-68886868-xyz",
+      "homeUrl": "https://api.68886868.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 55,
+      "totalQuoteCount": 99,
+      "models": [
+        "[AIS][次][0.045] gemini-3.1-pro-preview-high",
+        "[AIS][次][0.02] gemini-3.6-flash",
+        "[供3][次][0.075][AIS][抗截断] gemini-4-hydrogen [不补]"
+      ],
+      "referencePrice": {
+        "input": 0.0875,
+        "output": 0.525,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 63,
+      "name": "Nova AI",
+      "host": "once.novai.su",
+      "slug": "once-novai-su",
+      "detailUrl": "https://jvlangai.com/station/once-novai-su",
+      "homeUrl": "https://once.novai.su",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 53,
+      "totalQuoteCount": 187,
+      "models": [
+        "[次]gemini-3.1-pro-preview-thinking",
+        "[次]gemini-3-pro-preview",
+        "[次]gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 64,
+      "name": "熊猫API",
+      "host": "api520.pro",
+      "slug": "api520-pro",
+      "detailUrl": "https://jvlangai.com/station/api520-pro",
+      "homeUrl": "https://api520.pro",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 53,
+      "totalQuoteCount": 140,
+      "models": [
+        "熊猫-B-10-gemini-3.7-flash",
+        "熊猫-A-29-gemini-4-argon-ais",
+        "熊猫-A-5-gemini-3.6-flash-高质量-特价"
+      ],
+      "referencePrice": {
+        "input": 0.0000711,
+        "output": 0.0003555,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 65,
+      "name": "ZEN-AI",
+      "host": "zen-ai.top",
+      "slug": "zen-ai-top",
+      "detailUrl": "https://jvlangai.com/station/zen-ai-top",
+      "homeUrl": "https://zen-ai.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 46,
+      "totalQuoteCount": 531,
+      "models": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-flash-preview",
+        "gemini-2.5-pro-preview-tts"
+      ],
+      "referencePrice": {
+        "input": 0.2,
+        "output": 0.8,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 66,
+      "name": "OpenRouter",
+      "host": "openrouter.ai",
+      "slug": "openrouter-ai",
+      "detailUrl": "https://jvlangai.com/station/openrouter-ai",
+      "homeUrl": "https://openrouter.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 45,
+      "totalQuoteCount": 461,
+      "models": [
+        "google/gemini-nano-banana-3",
+        "~google/gemini-hydrogen-latest",
+        "~google/gemini-carbon-latest"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD"
+      }
+    },
+    {
+      "rank": 67,
+      "name": "Yuboar API",
+      "host": "api.yuboar.com",
+      "slug": "api-yuboar-com",
+      "detailUrl": "https://jvlangai.com/station/api-yuboar-com",
+      "homeUrl": "https://api.yuboar.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 45,
+      "totalQuoteCount": 412,
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-image",
+        "gemini-2.5-flash-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 68,
+      "name": "api.tacklekey.com",
+      "host": "api.tacklekey.com",
+      "slug": "api-tacklekey-com",
+      "detailUrl": "https://jvlangai.com/station/api-tacklekey-com",
+      "homeUrl": "https://api.tacklekey.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 44,
+      "totalQuoteCount": 349,
+      "models": [
+        "google/gemini-3.5-flash-lite",
+        "[R2]gemini-4-neon-thinking",
+        "[R1]gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 0.461538461538,
+        "output": 3.84615384615,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 69,
+      "name": "大肘子API",
+      "host": "api.dzzi.ai",
+      "slug": "api-dzzi-ai",
+      "detailUrl": "https://jvlangai.com/station/api-dzzi-ai",
+      "homeUrl": "https://api.dzzi.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 44,
+      "totalQuoteCount": 58,
+      "models": [
+        "[按次]gemini-3.8-flash",
+        "[按次]gemini-3.1-pro-preview",
+        "[按次]gemini-3-flash-preview-128"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 70,
+      "name": "大肘子API",
+      "host": "api.dzzi.org",
+      "slug": "api-dzzi-org",
+      "detailUrl": "https://jvlangai.com/station/api-dzzi-org",
+      "homeUrl": "https://api.dzzi.org",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 44,
+      "totalQuoteCount": 58,
+      "models": [
+        "[按次]gemini-3.8-flash",
+        "[按次]gemini-3.1-pro-preview",
+        "[按次]gemini-3-flash-preview-128"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 71,
+      "name": "ISCL New API",
+      "host": "api.pezayo.com",
+      "slug": "api-pezayo-com",
+      "detailUrl": "https://jvlangai.com/station/api-pezayo-com",
+      "homeUrl": "https://api.pezayo.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 39,
+      "totalQuoteCount": 381,
+      "models": [
+        "gemini-2.0-flash",
+        "gemini-2.5-pro-preview-06-05",
+        "gemini-2.5-flash-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.075,
+        "output": 0.3,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 72,
+      "name": "速通Api",
+      "host": "api.34ku.com",
+      "slug": "api-34ku-com",
+      "detailUrl": "https://jvlangai.com/station/api-34ku-com",
+      "homeUrl": "https://api.34ku.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 37,
+      "totalQuoteCount": 508,
+      "models": [
+        "gemini-flash-lite-latest",
+        "gemini-2.5-flash-preview-tts",
+        "gemini-3.6-flash"
+      ],
+      "referencePrice": {
+        "input": 0.39,
+        "output": 1.56,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 73,
+      "name": "Xistree API",
+      "host": "api.xistree.hk",
+      "slug": "api-xistree-hk",
+      "detailUrl": "https://jvlangai.com/station/api-xistree-hk",
+      "homeUrl": "https://api.xistree.hk",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 37,
+      "totalQuoteCount": 352,
+      "models": [
+        "gemini-2.0-flash-lite",
+        "gemini-1.5-pro",
+        "gemini-2.5-pro-nothinking"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 74,
+      "name": "星火API官",
+      "host": "api.xhuoai.com",
+      "slug": "api-xhuoai-com",
+      "detailUrl": "https://jvlangai.com/station/api-xhuoai-com",
+      "homeUrl": "https://api.xhuoai.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 36,
+      "totalQuoteCount": 420,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-3.1-pro-preview",
+        "gemini-3-pro-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 75,
+      "name": "TokenRouter",
+      "host": "api.tokenrouter.com",
+      "slug": "api-tokenrouter-com",
+      "detailUrl": "https://jvlangai.com/station/api-tokenrouter-com",
+      "homeUrl": "https://api.tokenrouter.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 36,
+      "totalQuoteCount": 348,
+      "models": [
+        "google/gemini-nano-banana-3",
+        "google/gemini-4-hydrogen",
+        "google/gemini-4-carbon"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.15,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 76,
+      "name": "X-LLM",
+      "host": "x-llm.net",
+      "slug": "x-llm-net",
+      "detailUrl": "https://jvlangai.com/station/x-llm-net",
+      "homeUrl": "https://x-llm.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 35,
+      "totalQuoteCount": 204,
+      "models": [
+        "gemini-3.6-flash",
+        "gemini-3-flash",
+        "gemini-4-carbon-high"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.9,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 77,
+      "name": "S3AI API",
+      "host": "api.furry.vg",
+      "slug": "api-furry-vg",
+      "detailUrl": "https://jvlangai.com/station/api-furry-vg",
+      "homeUrl": "https://api.furry.vg",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 35,
+      "totalQuoteCount": 191,
+      "models": [
+        "gemini-4-neon-c",
+        "gemini-4-argon",
+        "gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 0.525,
+        "output": 2.625,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 78,
+      "name": "Youkies API",
+      "host": "newapi.youkies.space",
+      "slug": "newapi-youkies-space",
+      "detailUrl": "https://jvlangai.com/station/newapi-youkies-space",
+      "homeUrl": "https://newapi.youkies.space",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 35,
+      "totalQuoteCount": 172,
+      "models": [
+        "「AIS」gemini-3-pro-image",
+        "[E]gemini-4-neon",
+        "[逆]gemini-3.7-flash"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 79,
+      "name": "PRO AI API",
+      "host": "proaiapi.tech",
+      "slug": "proaiapi-tech",
+      "detailUrl": "https://jvlangai.com/station/proaiapi-tech",
+      "homeUrl": "https://proaiapi.tech",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 34,
+      "totalQuoteCount": 333,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-pro-image",
+        "gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 0.7,
+        "output": 4.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 80,
+      "name": "TianTian API",
+      "host": "tiantianai.pro",
+      "slug": "tiantianai-pro",
+      "detailUrl": "https://jvlangai.com/station/tiantianai-pro",
+      "homeUrl": "https://tiantianai.pro",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 34,
+      "totalQuoteCount": 48,
+      "models": [
+        "gemini-nano-banana-2.1",
+        "gemini-3-pro-image-preview",
+        "gemini-3-pro-image"
+      ],
+      "referencePrice": {
+        "input": 0.36,
+        "output": 3,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 81,
+      "name": "KKSJ AI模型中转API",
+      "host": "cnapi.kksj.org",
+      "slug": "cnapi-kksj-org",
+      "detailUrl": "https://jvlangai.com/station/cnapi-kksj-org",
+      "homeUrl": "https://cnapi.kksj.org",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 32,
+      "totalQuoteCount": 630,
+      "models": [
+        "gemini-2.5-flash-nothinking",
+        "gemini-2.5-flash-lite-preview-09-2025",
+        "gemini-3.7-flash"
+      ],
+      "referencePrice": {
+        "input": 0.18,
+        "output": 0.72,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 82,
+      "name": "Nuwa",
+      "host": "www.nuwaflux.com",
+      "slug": "www-nuwaflux-com",
+      "detailUrl": "https://jvlangai.com/station/www-nuwaflux-com",
+      "homeUrl": "https://www.nuwaflux.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 32,
+      "totalQuoteCount": 266,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-2.5-flash",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 1.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 83,
+      "name": "海域算力",
+      "host": "api.hy88.my",
+      "slug": "api-hy88-my",
+      "detailUrl": "https://jvlangai.com/station/api-hy88-my",
+      "homeUrl": "https://api.hy88.my",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 32,
+      "totalQuoteCount": 193,
+      "models": [
+        "gemini-3.6-flash",
+        "gemini-2.5-flash-image",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.05,
+        "output": 0.3,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 84,
+      "name": "lxooxlAI",
+      "host": "lxooxlai.com",
+      "slug": "lxooxlai-com",
+      "detailUrl": "https://jvlangai.com/station/lxooxlai-com",
+      "homeUrl": "https://lxooxlai.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 32,
+      "totalQuoteCount": 49,
+      "models": [
+        "gemini-3-pro",
+        "gemini-3.1-flash-image",
+        "gemini-4-carbon-low"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 85,
+      "name": "OneToken",
+      "host": "onetoken.one",
+      "slug": "onetoken-one",
+      "detailUrl": "https://jvlangai.com/station/onetoken-one",
+      "homeUrl": "https://onetoken.one",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 30,
+      "totalQuoteCount": 147,
+      "models": [
+        "gemini-3.7-flash",
+        "gemini-3-pro-preview",
+        "gemini-3-flash"
+      ],
+      "referencePrice": {
+        "input": 1.825,
+        "output": 10.95,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 86,
+      "name": "UiUiAPI",
+      "host": "api.uiuihao.com",
+      "slug": "api-uiuihao-com",
+      "detailUrl": "https://jvlangai.com/station/api-uiuihao-com",
+      "homeUrl": "https://api.uiuihao.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 29,
+      "totalQuoteCount": 210,
+      "models": [
+        "gemini-3.7-flash",
+        "gemini-3.5-flash",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 87,
+      "name": "WanAPIs",
+      "host": "api.wanapis.com",
+      "slug": "api-wanapis-com",
+      "detailUrl": "https://jvlangai.com/station/api-wanapis-com",
+      "homeUrl": "https://api.wanapis.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 29,
+      "totalQuoteCount": 159,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-4-argon",
+        "gemini-3.1-pro-v"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 88,
+      "name": "Offices AI",
+      "host": "officesai.top",
+      "slug": "officesai-top",
+      "detailUrl": "https://jvlangai.com/station/officesai-top",
+      "homeUrl": "https://officesai.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 29,
+      "totalQuoteCount": 154,
+      "models": [
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-embedding-001",
+        "gemini-2.5-flash-preview-tts"
+      ],
+      "referencePrice": {
+        "input": 4.2,
+        "output": 16.8,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 89,
+      "name": "聚光AI",
+      "host": "ai.juguang.chat",
+      "slug": "ai-juguang-chat",
+      "detailUrl": "https://jvlangai.com/station/ai-juguang-chat",
+      "homeUrl": "https://ai.juguang.chat",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 29,
+      "totalQuoteCount": 78,
+      "models": [
+        "[1刀/次]gemini-3.1-pro-preview",
+        "[酒馆专用0.9刀/次-ais]gemini-2.5-pro-latest",
+        "[0.4刀/次]gemini-3.5-flash"
+      ],
+      "referencePrice": {
+        "input": 5,
+        "output": 30,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 90,
+      "name": "8YES",
+      "host": "8yes.cc",
+      "slug": "8yes-cc",
+      "detailUrl": "https://jvlangai.com/station/8yes-cc",
+      "homeUrl": "https://8yes.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 28,
+      "totalQuoteCount": 171,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3.5-flash",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 0.2625,
+        "output": 1.3125,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 91,
+      "name": "小马API",
+      "host": "xiaoma.best",
+      "slug": "xiaoma-best",
+      "detailUrl": "https://jvlangai.com/station/xiaoma-best",
+      "homeUrl": "https://xiaoma.best",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 27,
+      "totalQuoteCount": 647,
+      "models": [
+        "gemini-2.5-flash-preview-09-2025",
+        "gemini-flash-experimental",
+        "gemini-3-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 0.2,
+        "output": 1.2,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 92,
+      "name": "爱中转",
+      "host": "aizhongzhuan.com",
+      "slug": "aizhongzhuan-com",
+      "detailUrl": "https://jvlangai.com/station/aizhongzhuan-com",
+      "homeUrl": "https://aizhongzhuan.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 27,
+      "totalQuoteCount": 84,
+      "models": [
+        "gemini-3-flash-agent",
+        "gemini-2.5-flash",
+        "gemini-3-flash"
+      ],
+      "referencePrice": {
+        "input": 0.75,
+        "output": 4.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 93,
+      "name": "LinksAPI",
+      "host": "linksapi.cn",
+      "slug": "linksapi-cn",
+      "detailUrl": "https://jvlangai.com/station/linksapi-cn",
+      "homeUrl": "https://linksapi.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 26,
+      "totalQuoteCount": 302,
+      "models": [
+        "gemini-4-neon-low",
+        "gemini-3-pro-image",
+        "gemini-4-argon-low"
+      ],
+      "referencePrice": {
+        "input": 0.375,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 94,
+      "name": "Moyuu AI",
+      "host": "moyuu.cc",
+      "slug": "moyuu-cc",
+      "detailUrl": "https://jvlangai.com/station/moyuu-cc",
+      "homeUrl": "https://moyuu.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 25,
+      "totalQuoteCount": 126,
+      "models": [
+        "gemini-4-neon_as",
+        "gemini-3.8-flash_as",
+        "gemini-4-carbon_as"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 95,
+      "name": "WolfAI - 全球AI聚合平台",
+      "host": "wolfai.top",
+      "slug": "wolfai-top",
+      "detailUrl": "https://jvlangai.com/station/wolfai-top",
+      "homeUrl": "https://wolfai.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 24,
+      "totalQuoteCount": 96,
+      "models": [
+        "gemini-3.1-pro",
+        "gemini-2.5-flash-image",
+        "gemini-3-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 0.075,
+        "output": 0.45,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 96,
+      "name": "嘀嘀嘀 AI",
+      "host": "dddai.dev",
+      "slug": "dddai-dev",
+      "detailUrl": "https://jvlangai.com/station/dddai-dev",
+      "homeUrl": "https://dddai.dev",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 24,
+      "totalQuoteCount": 80,
+      "models": [
+        "gemini-3.6-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 30,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 97,
+      "name": "嘀嘀嘀 AI",
+      "host": "api.dddai.dev",
+      "slug": "api-dddai-dev",
+      "detailUrl": "https://jvlangai.com/station/api-dddai-dev",
+      "homeUrl": "https://api.dddai.dev",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 24,
+      "totalQuoteCount": 80,
+      "models": [
+        "gemini-3.6-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-3-pro-image"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 30,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 98,
+      "name": "良心api",
+      "host": "liangxinapi.top",
+      "slug": "liangxinapi-top",
+      "detailUrl": "https://jvlangai.com/station/liangxinapi-top",
+      "homeUrl": "https://liangxinapi.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 23,
+      "totalQuoteCount": 43,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash-low",
+        "gemini-4-hydrogen-low"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 99,
+      "name": "世界树-艾朵",
+      "host": "api.eido.top",
+      "slug": "api-eido-top",
+      "detailUrl": "https://jvlangai.com/station/api-eido-top",
+      "homeUrl": "https://api.eido.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 21,
+      "totalQuoteCount": 1298,
+      "models": [
+        "gemini-3-pro-image",
+        "gemini-3.1-flash-lite-image",
+        "gemini-3.1-pro"
+      ],
+      "referencePrice": {
+        "input": 0.195,
+        "output": 2.27565,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 100,
+      "name": "即刻AI - 即刻拥抱最新AI技术",
+      "host": "magic666.top",
+      "slug": "magic666-top",
+      "detailUrl": "https://jvlangai.com/station/magic666-top",
+      "homeUrl": "https://magic666.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 21,
+      "totalQuoteCount": 800,
+      "models": [
+        "gemini-3.7-flash",
+        "gemini-2.5-flash-image-c",
+        "gemini-3-pro-image-preview-c"
+      ],
+      "referencePrice": {
+        "input": 1.25,
+        "output": 7.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 101,
+      "name": "AruHub",
+      "host": "aruhub.com",
+      "slug": "aruhub-com",
+      "detailUrl": "https://jvlangai.com/station/aruhub-com",
+      "homeUrl": "https://aruhub.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 21,
+      "totalQuoteCount": 71,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-3-pro-image",
+        "gemini-2.5-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 30,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 102,
+      "name": "Getezo中转",
+      "host": "1.cnmz.de",
+      "slug": "1-cnmz-de",
+      "detailUrl": "https://jvlangai.com/station/1-cnmz-de",
+      "homeUrl": "https://1.cnmz.de",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 21,
+      "totalQuoteCount": 64,
+      "models": [
+        "gemini-3.1-pro-preview",
+        "gemini-4-hydrogen-high",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 0.225,
+        "output": 1.35,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 103,
+      "name": "HE BOX",
+      "host": "ai.hebox.net",
+      "slug": "ai-hebox-net",
+      "detailUrl": "https://jvlangai.com/station/ai-hebox-net",
+      "homeUrl": "https://ai.hebox.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 20,
+      "totalQuoteCount": 149,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-embedding-001",
+        "gemini-3.1-pro-preview-customtools"
+      ],
+      "referencePrice": {
+        "input": 0.0000075,
+        "output": 0.0000075,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 104,
+      "name": "Ls. API",
+      "host": "callxyq.xyz",
+      "slug": "callxyq-xyz",
+      "detailUrl": "https://jvlangai.com/station/callxyq-xyz",
+      "homeUrl": "https://callxyq.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 19,
+      "totalQuoteCount": 529,
+      "models": [
+        "gemini-3.5-flash-high",
+        "gemini-3.1-pro-preview-low",
+        "gemini-flash-lite-latest"
+      ],
+      "referencePrice": {
+        "input": 75,
+        "output": 300,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 105,
+      "name": "SynthAPI",
+      "host": "synthapi.asia",
+      "slug": "synthapi-asia",
+      "detailUrl": "https://jvlangai.com/station/synthapi-asia",
+      "homeUrl": "https://synthapi.asia",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 19,
+      "totalQuoteCount": 432,
+      "models": [
+        "gemini-omni-flash-preview",
+        "gemini-3-pro-image-preview",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 0.08625,
+        "output": 0.43125,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 106,
+      "name": "DragonAPI",
+      "host": "newapi.dragon3api.com",
+      "slug": "newapi-dragon3api-com",
+      "detailUrl": "https://jvlangai.com/station/newapi-dragon3api-com",
+      "homeUrl": "https://newapi.dragon3api.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 18,
+      "totalQuoteCount": 119,
+      "models": [
+        "gemini-3.8-flash-t",
+        "gemini-4-argon-t",
+        "gemini-3.1-pro-preview-t"
+      ],
+      "referencePrice": {
+        "input": 0.175,
+        "output": 1.05,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 107,
+      "name": "chatapi",
+      "host": "chatapi.nloli.xyz",
+      "slug": "chatapi-nloli-xyz",
+      "detailUrl": "https://jvlangai.com/station/chatapi-nloli-xyz",
+      "homeUrl": "https://chatapi.nloli.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 18,
+      "totalQuoteCount": 81,
+      "models": [
+        "gemini-4-argon",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.7-flash"
+      ],
+      "referencePrice": {
+        "input": 0.285,
+        "output": 4.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 108,
+      "name": "otter Link",
+      "host": "otterl.com",
+      "slug": "otterl-com",
+      "detailUrl": "https://jvlangai.com/station/otterl-com",
+      "homeUrl": "https://otterl.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 18,
+      "totalQuoteCount": 59,
+      "models": [
+        "gemini-3.1-pro-high",
+        "gemini-3.7-flash-low",
+        "gemini-3-pro-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 109,
+      "name": "AiSKT API",
+      "host": "api.aiskt.com",
+      "slug": "api-aiskt-com",
+      "detailUrl": "https://jvlangai.com/station/api-aiskt-com",
+      "homeUrl": "https://api.aiskt.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 17,
+      "totalQuoteCount": 607,
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-free",
+        "gemini-2.5-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 110,
+      "name": "QUNL API",
+      "host": "cn.chrouter.com",
+      "slug": "cn-chrouter-com",
+      "detailUrl": "https://jvlangai.com/station/cn-chrouter-com",
+      "homeUrl": "https://cn.chrouter.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 17,
+      "totalQuoteCount": 122,
+      "models": [
+        "gemini-3.1-flash-image-preview",
+        "gemini-nano-banana-2.1-preview",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 111,
+      "name": "4Router",
+      "host": "4router.net",
+      "slug": "4router-net",
+      "detailUrl": "https://jvlangai.com/station/4router-net",
+      "homeUrl": "https://4router.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 17,
+      "totalQuoteCount": 95,
+      "models": [
+        "gemini-4-argon",
+        "gemini-3.8-flash",
+        "gemini-4-carbon"
+      ],
+      "referencePrice": {
+        "input": 0.675,
+        "output": 3.375,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 112,
+      "name": "NovaAPI",
+      "host": "novaapi.ai",
+      "slug": "novaapi-ai",
+      "detailUrl": "https://jvlangai.com/station/novaapi-ai",
+      "homeUrl": "https://novaapi.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 16,
+      "totalQuoteCount": 156,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-3.5-flash",
+        "gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 0.75,
+        "output": 3.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 113,
+      "name": "NowCoding - 即刻编码",
+      "host": "nowcoding.ai",
+      "slug": "nowcoding-ai",
+      "detailUrl": "https://jvlangai.com/station/nowcoding-ai",
+      "homeUrl": "https://nowcoding.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 16,
+      "totalQuoteCount": 106,
+      "models": [
+        "gemini-4-carbon-high",
+        "gemini-4-neon-medium",
+        "gemini-4-neon-xhigh"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 1.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 114,
+      "name": "DeepRouter",
+      "host": "deeprouter.top",
+      "slug": "deeprouter-top",
+      "detailUrl": "https://jvlangai.com/station/deeprouter-top",
+      "homeUrl": "https://deeprouter.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 16,
+      "totalQuoteCount": 55,
+      "models": [
+        "gemini-nano-banana-3",
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 115,
+      "name": "Coder API",
+      "host": "api.qlhazycoder.top",
+      "slug": "api-qlhazycoder-top",
+      "detailUrl": "https://jvlangai.com/station/api-qlhazycoder-top",
+      "homeUrl": "https://api.qlhazycoder.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 15,
+      "totalQuoteCount": 247,
+      "models": [
+        "gemini-4-carbon-high",
+        "gemini-3-pro-image-preview",
+        "gemini-4-hydrogen-medium"
+      ],
+      "referencePrice": {
+        "input": 51.75,
+        "output": 207,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 116,
+      "name": "词元神 - 全球AI聚合平台",
+      "host": "api.ciyuanshen.top",
+      "slug": "api-ciyuanshen-top",
+      "detailUrl": "https://jvlangai.com/station/api-ciyuanshen-top",
+      "homeUrl": "https://api.ciyuanshen.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 15,
+      "totalQuoteCount": 148,
+      "models": [
+        "gemini-3-flash",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash"
+      ],
+      "referencePrice": {
+        "input": 0.0025,
+        "output": 0.015,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 117,
+      "name": "QweApi",
+      "host": "qweapi.com",
+      "slug": "qweapi-com",
+      "detailUrl": "https://jvlangai.com/station/qweapi-com",
+      "homeUrl": "https://qweapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 15,
+      "totalQuoteCount": 143,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-4-carbon",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 1.5,
+        "output": 7.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 118,
+      "name": "佛爷API",
+      "host": "988665.xyz",
+      "slug": "988665-xyz",
+      "detailUrl": "https://jvlangai.com/station/988665-xyz",
+      "homeUrl": "https://988665.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 15,
+      "totalQuoteCount": 85,
+      "models": [
+        "gemini-3.1-flash-image",
+        "gemini-nano-banana-3",
+        "gemini-nano-banana-3-8k"
+      ],
+      "referencePrice": {
+        "input": 0.3375,
+        "output": 1.6875,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 119,
+      "name": "Constreet",
+      "host": "constreet.cc",
+      "slug": "constreet-cc",
+      "detailUrl": "https://jvlangai.com/station/constreet-cc",
+      "homeUrl": "https://constreet.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 14,
+      "totalQuoteCount": 56,
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-4-argon",
+        "gemini-2.5-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.18,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 120,
+      "name": "TokensMind",
+      "host": "tokensmind.ai",
+      "slug": "tokensmind-ai",
+      "detailUrl": "https://jvlangai.com/station/tokensmind-ai",
+      "homeUrl": "https://tokensmind.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 13,
+      "totalQuoteCount": 57,
+      "models": [
+        "gemini-3.1-flash-image-preview",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 121,
+      "name": "贵州大模型云算力 Token",
+      "host": "gpt-agent.cc",
+      "slug": "gpt-agent-cc",
+      "detailUrl": "https://jvlangai.com/station/gpt-agent-cc",
+      "homeUrl": "https://gpt-agent.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 12,
+      "totalQuoteCount": 229,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 6,
+        "output": 30,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 122,
+      "name": "Xcode",
+      "host": "xcode.best",
+      "slug": "xcode-best",
+      "detailUrl": "https://jvlangai.com/station/xcode-best",
+      "homeUrl": "https://xcode.best",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 12,
+      "totalQuoteCount": 76,
+      "models": [
+        "gemini-3-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-3.8-flash-tiered"
+      ],
+      "referencePrice": {
+        "input": 0.18,
+        "output": 1.49999999999,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 123,
+      "name": "airouter",
+      "host": "airouter.mxyhi.com",
+      "slug": "airouter-mxyhi-com",
+      "detailUrl": "https://jvlangai.com/station/airouter-mxyhi-com",
+      "homeUrl": "https://airouter.mxyhi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 12,
+      "totalQuoteCount": 63,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-3.1-pro-low",
+        "gemini-2.5-pro"
+      ],
+      "referencePrice": {
+        "input": 0.0341,
+        "output": 0.1364,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 124,
+      "name": "CCAPI",
+      "host": "ccapi.us",
+      "slug": "ccapi-us",
+      "detailUrl": "https://jvlangai.com/station/ccapi-us",
+      "homeUrl": "https://ccapi.us",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 149,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-4-carbon"
+      ],
+      "referencePrice": {
+        "input": 0.75,
+        "output": 3.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 125,
+      "name": "MountainSea",
+      "host": "api.mountainsea.ai",
+      "slug": "api-mountainsea-ai",
+      "detailUrl": "https://jvlangai.com/station/api-mountainsea-ai",
+      "homeUrl": "https://api.mountainsea.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 144,
+      "models": [
+        "gemini-2.5-flash-image",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 0.25,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 126,
+      "name": "RootFlow AI",
+      "host": "hk.rootflowai.com",
+      "slug": "hk-rootflowai-com",
+      "detailUrl": "https://jvlangai.com/station/hk-rootflowai-com",
+      "homeUrl": "https://hk.rootflowai.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 135,
+      "models": [
+        "gemini-3.1-flash-image-hd-count",
+        "gemini-3.5-flash",
+        "gemini-3-pro-image-hd-count"
+      ],
+      "referencePrice": {
+        "input": 0.4,
+        "output": 2.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 127,
+      "name": "RootFlow AI",
+      "host": "api.rootflowai.com",
+      "slug": "api-rootflowai-com",
+      "detailUrl": "https://jvlangai.com/station/api-rootflowai-com",
+      "homeUrl": "https://api.rootflowai.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 135,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-3-pro-image-count",
+        "gemini-3-pro-image-4k-count"
+      ],
+      "referencePrice": {
+        "input": 0.4,
+        "output": 2.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 128,
+      "name": "新世界API",
+      "host": "api.novaeworld.top",
+      "slug": "api-novaeworld-top",
+      "detailUrl": "https://jvlangai.com/station/api-novaeworld-top",
+      "homeUrl": "https://api.novaeworld.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 82,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 0.3375,
+        "output": 1.6875,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 129,
+      "name": "API Models",
+      "host": "api-models.com",
+      "slug": "api-models-com",
+      "detailUrl": "https://jvlangai.com/station/api-models-com",
+      "homeUrl": "https://api-models.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 52,
+      "models": [
+        "gemini-3-pro-image-preview",
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.45,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 130,
+      "name": "ccode",
+      "host": "api.ccode.vip",
+      "slug": "api-ccode-vip",
+      "detailUrl": "https://jvlangai.com/station/api-ccode-vip",
+      "homeUrl": "https://api.ccode.vip",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 49,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-2.5-flash-lite",
+        "gemini-3.5-flash"
+      ],
+      "referencePrice": {
+        "input": 0.0825,
+        "output": 0.33,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 131,
+      "name": "RelayBases",
+      "host": "relaybases.com",
+      "slug": "relaybases-com",
+      "detailUrl": "https://jvlangai.com/station/relaybases-com",
+      "homeUrl": "https://relaybases.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 44,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 0.375,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 132,
+      "name": "PulseNeko Bridge",
+      "host": "bridge.pulseneko.com",
+      "slug": "bridge-pulseneko-com",
+      "detailUrl": "https://jvlangai.com/station/bridge-pulseneko-com",
+      "homeUrl": "https://bridge.pulseneko.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 40,
+      "models": [
+        "gemini-3-pro-preview",
+        "gemini-2.0-flash",
+        "gemini-3.1-pro-preview-customtools"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 133,
+      "name": "ccmin",
+      "host": "api.ccmin.ai",
+      "slug": "api-ccmin-ai",
+      "detailUrl": "https://jvlangai.com/station/api-ccmin-ai",
+      "homeUrl": "https://api.ccmin.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 12,
+      "models": [
+        "gemini-3.7-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.165,
+        "output": 1.375,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 134,
+      "name": "汇取云 API源头批发",
+      "host": "api.bjhuiqu.net",
+      "slug": "api-bjhuiqu-net",
+      "detailUrl": "https://jvlangai.com/station/api-bjhuiqu-net",
+      "homeUrl": "https://api.bjhuiqu.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 10,
+      "totalQuoteCount": 446,
+      "models": [
+        "gemini-3.1-pro-preview",
+        "gemini-3.5-flash",
+        "gemini-3.7-flash"
+      ],
+      "referencePrice": {
+        "input": 0.87,
+        "output": 5.22,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 135,
+      "name": "九哥API",
+      "host": "jiugx.com",
+      "slug": "jiugx-com",
+      "detailUrl": "https://jvlangai.com/station/jiugx-com",
+      "homeUrl": "https://jiugx.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 10,
+      "totalQuoteCount": 165,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.6-flash",
+        "gemini-3.1-flash-lite"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 136,
+      "name": "kaopuapi",
+      "host": "api.kaopuapi.xyz",
+      "slug": "api-kaopuapi-xyz",
+      "detailUrl": "https://jvlangai.com/station/api-kaopuapi-xyz",
+      "homeUrl": "https://api.kaopuapi.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 10,
+      "totalQuoteCount": 99,
+      "models": [
+        "gemini-3.1-pro-low",
+        "gemini-3.8-flash-high",
+        "gemini-3.1-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.45,
+        "output": 2.7,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 137,
+      "name": "BiuBiu API",
+      "host": "api.biubiu.best",
+      "slug": "api-biubiu-best",
+      "detailUrl": "https://jvlangai.com/station/api-biubiu-best",
+      "homeUrl": "https://api.biubiu.best",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 10,
+      "totalQuoteCount": 39,
+      "models": [
+        "gemini-3-pro-preview",
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 138,
+      "name": "clauddy.com",
+      "host": "clauddy.com",
+      "slug": "clauddy-com",
+      "detailUrl": "https://jvlangai.com/station/clauddy-com",
+      "homeUrl": "https://clauddy.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 10,
+      "totalQuoteCount": 36,
+      "models": [
+        "gemini-3.6-flash",
+        "gemini-3.8-flash",
+        "gemini-3.5-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.54,
+        "output": 4.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 139,
+      "name": "Husky API",
+      "host": "huskyapi.com",
+      "slug": "huskyapi-com",
+      "detailUrl": "https://jvlangai.com/station/huskyapi-com",
+      "homeUrl": "https://huskyapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 9,
+      "totalQuoteCount": 89,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-4-argon",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 2.5,
+        "output": 15,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 140,
+      "name": "社会牛码",
+      "host": "api.jui87.com",
+      "slug": "api-jui87-com",
+      "detailUrl": "https://jvlangai.com/station/api-jui87-com",
+      "homeUrl": "https://api.jui87.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 9,
+      "totalQuoteCount": 57,
+      "models": [
+        "gemini-nano-banana-2.1",
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image-preview"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 141,
+      "name": "TokenAge",
+      "host": "www.tokenage.ai",
+      "slug": "www-tokenage-ai",
+      "detailUrl": "https://jvlangai.com/station/www-tokenage-ai",
+      "homeUrl": "https://www.tokenage.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 8,
+      "totalQuoteCount": 116,
+      "models": [
+        "gemini-3.1-pro-preview",
+        "gemini-3-flash-preview",
+        "gemini-3-pro-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.49,
+        "output": 2.94,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 142,
+      "name": "zz1cc",
+      "host": "zz1cc.cc.cd",
+      "slug": "zz1cc-cc-cd",
+      "detailUrl": "https://jvlangai.com/station/zz1cc-cc-cd",
+      "homeUrl": "https://zz1cc.cc.cd",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 8,
+      "totalQuoteCount": 39,
+      "models": [
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 1.225,
+        "output": 7.35,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 143,
+      "name": "哈基米AI",
+      "host": "vip.aipro.love",
+      "slug": "vip-aipro-love",
+      "detailUrl": "https://jvlangai.com/station/vip-aipro-love",
+      "homeUrl": "https://vip.aipro.love",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 8,
+      "totalQuoteCount": 28,
+      "models": [
+        "gemini-3.1-pro-high",
+        "gemini-3-flash-agent",
+        "gemini-3.1-pro-preview"
+      ],
+      "referencePrice": {
+        "input": 3,
+        "output": 18,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 144,
+      "name": "bblabu算力中心",
+      "host": "api.bblabu.cn",
+      "slug": "api-bblabu-cn",
+      "detailUrl": "https://jvlangai.com/station/api-bblabu-cn",
+      "homeUrl": "https://api.bblabu.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 7,
+      "totalQuoteCount": 138,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 15,
+        "output": 75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 145,
+      "name": "Crazyrouter",
+      "host": "crazyrouter.com",
+      "slug": "crazyrouter-com",
+      "detailUrl": "https://jvlangai.com/station/crazyrouter-com",
+      "homeUrl": "https://crazyrouter.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 7,
+      "totalQuoteCount": 94,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3-flash",
+        "gemini-3.1-pro"
+      ],
+      "referencePrice": {
+        "input": 0.1,
+        "output": 0.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 146,
+      "name": "tzpp",
+      "host": "tzpp.us.ci",
+      "slug": "tzpp-us-ci",
+      "detailUrl": "https://jvlangai.com/station/tzpp-us-ci",
+      "homeUrl": "https://tzpp.us.ci",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 7,
+      "totalQuoteCount": 11,
+      "models": [
+        "gemini-4-hydrogen-xhigh",
+        "gemini-3-flash",
+        "gemini-3.1-flash-image"
+      ],
+      "referencePrice": {
+        "input": 0.225,
+        "output": 1.874999925,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 147,
+      "name": "三头牛",
+      "host": "36niu.com",
+      "slug": "36niu-com",
+      "detailUrl": "https://jvlangai.com/station/36niu-com",
+      "homeUrl": "https://36niu.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 6,
+      "totalQuoteCount": 77,
+      "models": [
+        "gemini-4-neon",
+        "gemini-4-hydrogen",
+        "gemini-4-carbon"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 1.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 148,
+      "name": "AIMZ",
+      "host": "mzlone.top",
+      "slug": "mzlone-top",
+      "detailUrl": "https://jvlangai.com/station/mzlone-top",
+      "homeUrl": "https://mzlone.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 6,
+      "totalQuoteCount": 55,
+      "models": [
+        "gemini-3.1-pro-high"
+      ],
+      "referencePrice": {
+        "input": 0.6,
+        "output": 2.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 149,
+      "name": "apirouter",
+      "host": "apirouter.chat",
+      "slug": "apirouter-chat",
+      "detailUrl": "https://jvlangai.com/station/apirouter-chat",
+      "homeUrl": "https://apirouter.chat",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 6,
+      "totalQuoteCount": 44,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-3.1-pro",
+        "gemini-3.5-flash-thinking"
+      ],
+      "referencePrice": {
+        "input": 1.125,
+        "output": 6.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 150,
+      "name": "Flu API",
+      "host": "new.fluapi.com",
+      "slug": "new-fluapi-com",
+      "detailUrl": "https://jvlangai.com/station/new-fluapi-com",
+      "homeUrl": "https://new.fluapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 6,
+      "totalQuoteCount": 41,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 30,
+        "output": 150,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 151,
+      "name": "克劳德 AI",
+      "host": "claude.proai.love",
+      "slug": "claude-proai-love",
+      "detailUrl": "https://jvlangai.com/station/claude-proai-love",
+      "homeUrl": "https://claude.proai.love",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 6,
+      "totalQuoteCount": 24,
+      "models": [
+        "gemini-3-flash",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.135,
+        "output": 0.54,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 152,
+      "name": "LQ router",
+      "host": "console.lqapi.xyz",
+      "slug": "console-lqapi-xyz",
+      "detailUrl": "https://jvlangai.com/station/console-lqapi-xyz",
+      "homeUrl": "https://console.lqapi.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 6,
+      "totalQuoteCount": 14,
+      "models": [
+        "gemini-4-neon",
+        "gemini-3.7-flash",
+        "gemini-3.6-flash"
+      ],
+      "referencePrice": {
+        "input": 0.6,
+        "output": 3,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 153,
+      "name": "企业级 AI",
+      "host": "aws.baby",
+      "slug": "aws-baby",
+      "detailUrl": "https://jvlangai.com/station/aws-baby",
+      "homeUrl": "https://aws.baby",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 626,
+      "models": [
+        "gemini-nano-banana-2.1",
+        "gemini-embedding-2-preview"
+      ],
+      "referencePrice": {
+        "input": 0.84,
+        "output": 2.52,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 154,
+      "name": "Neco Api",
+      "host": "fast.sbbbbbbbbb.xyz",
+      "slug": "fast-sbbbbbbbbb-xyz",
+      "detailUrl": "https://jvlangai.com/station/fast-sbbbbbbbbb-xyz",
+      "homeUrl": "https://fast.sbbbbbbbbb.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 67,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-neon",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 14,
+        "output": 42,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 155,
+      "name": "Neco Api",
+      "host": "api.sbbbbbbbbb.xyz",
+      "slug": "api-sbbbbbbbbb-xyz",
+      "detailUrl": "https://jvlangai.com/station/api-sbbbbbbbbb-xyz",
+      "homeUrl": "https://api.sbbbbbbbbb.xyz",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 67,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-neon",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 14,
+        "output": 42,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 156,
+      "name": "BearLab AI",
+      "host": "bearlab.ai",
+      "slug": "bearlab-ai",
+      "detailUrl": "https://jvlangai.com/station/bearlab-ai",
+      "homeUrl": "https://bearlab.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 63,
+      "models": [
+        "gemini-3.1-pro-preview",
+        "gemini-3-flash",
+        "gemini-3.1-pro"
+      ],
+      "referencePrice": {
+        "input": 0.05,
+        "output": 0.3,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 157,
+      "name": "Pipio",
+      "host": "pipio.io",
+      "slug": "pipio-io",
+      "detailUrl": "https://jvlangai.com/station/pipio-io",
+      "homeUrl": "https://pipio.io",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 60,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-image-preview",
+        "gemini-nano-banana-2.1"
+      ],
+      "referencePrice": {
+        "input": 0.12,
+        "output": 0.99999996,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 158,
+      "name": "吱吱鼠AI",
+      "host": "zzshu.cc",
+      "slug": "zzshu-cc",
+      "detailUrl": "https://jvlangai.com/station/zzshu-cc",
+      "homeUrl": "https://zzshu.cc",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 60,
+      "models": [
+        "gemini-3.1-flash-image",
+        "gemini-2.5-flash-thinking",
+        "gemini-2.5-pro"
+      ],
+      "referencePrice": {
+        "input": 0.069,
+        "output": 0.575,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 159,
+      "name": "MaoLao API",
+      "host": "maolaoapi.com",
+      "slug": "maolaoapi-com",
+      "detailUrl": "https://jvlangai.com/station/maolaoapi-com",
+      "homeUrl": "https://maolaoapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 54,
+      "models": [
+        "gemini-3.1-flash-image",
+        "gemini-3-pro-image-preview",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 1.2,
+        "output": 6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 160,
+      "name": "CodeRelay",
+      "host": "coderelay.cn",
+      "slug": "coderelay-cn",
+      "detailUrl": "https://jvlangai.com/station/coderelay-cn",
+      "homeUrl": "https://coderelay.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 52,
+      "models": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.6-flash",
+        "gemini-3-flash"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.9,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 161,
+      "name": "JuAIHub",
+      "host": "api.juaihub.cn",
+      "slug": "api-juaihub-cn",
+      "detailUrl": "https://jvlangai.com/station/api-juaihub-cn",
+      "homeUrl": "https://api.juaihub.cn",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 40,
+      "models": [
+        "gemini-nano-banana-2.1",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3-pro-image-preview"
+      ],
+      "referencePrice": {
+        "input": 1.5,
+        "output": 7.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 162,
+      "name": "Luccc API",
+      "host": "api.luccc.uk",
+      "slug": "api-luccc-uk",
+      "detailUrl": "https://jvlangai.com/station/api-luccc-uk",
+      "homeUrl": "https://api.luccc.uk",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 5,
+      "totalQuoteCount": 11,
+      "models": [
+        "gemini-4-hydrogen-webtask",
+        "gemini-4-neon-webtask",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.6,
+        "output": 3,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 163,
+      "name": "FlashZS API",
+      "host": "zhangsan.yun",
+      "slug": "zhangsan-yun",
+      "detailUrl": "https://jvlangai.com/station/zhangsan-yun",
+      "homeUrl": "https://zhangsan.yun",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 137,
+      "models": [
+        "gemini-4-neon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 0.45,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 164,
+      "name": "AIaimark",
+      "host": "www.aiaimark.com",
+      "slug": "www-aiaimark-com",
+      "detailUrl": "https://jvlangai.com/station/www-aiaimark-com",
+      "homeUrl": "https://www.aiaimark.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 111,
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 3,
+        "output": 15,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 165,
+      "name": "HubAgi",
+      "host": "api.hubagi.ai",
+      "slug": "api-hubagi-ai",
+      "detailUrl": "https://jvlangai.com/station/api-hubagi-ai",
+      "homeUrl": "https://api.hubagi.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 94,
+      "models": [
+        "gemini-2.5-pro",
+        "gemini-3-pro-preview",
+        "gemini-2.5-flash"
+      ],
+      "referencePrice": {
+        "input": 0.864,
+        "output": 7.20576,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 166,
+      "name": "原子流动",
+      "host": "atomflow.vip",
+      "slug": "atomflow-vip",
+      "detailUrl": "https://jvlangai.com/station/atomflow-vip",
+      "homeUrl": "https://atomflow.vip",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 66,
+      "models": [
+        "gemini-4-argon",
+        "gemini-3.8-flash",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 1.275,
+        "output": 6.375,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 167,
+      "name": "零度AI",
+      "host": "www.api000.com",
+      "slug": "www-api000-com",
+      "detailUrl": "https://jvlangai.com/station/www-api000-com",
+      "homeUrl": "https://www.api000.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 56,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-4-carbon",
+        "gemini-3.1-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.45,
+        "output": 2.7,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 168,
+      "name": "蛋挞api",
+      "host": "ai.augmen.net",
+      "slug": "ai-augmen-net",
+      "detailUrl": "https://jvlangai.com/station/ai-augmen-net",
+      "homeUrl": "https://ai.augmen.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 53,
+      "models": [
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image-preview"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 169,
+      "name": "春风API",
+      "host": "chunfeng.mentalout.top",
+      "slug": "chunfeng-mentalout-top",
+      "detailUrl": "https://jvlangai.com/station/chunfeng-mentalout-top",
+      "homeUrl": "https://chunfeng.mentalout.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 46,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-neon",
+        "gemini-4-argon"
+      ],
+      "referencePrice": {
+        "input": 1.2,
+        "output": 6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 170,
+      "name": "TokenMarket",
+      "host": "tokenmarket.cheap",
+      "slug": "tokenmarket-cheap",
+      "detailUrl": "https://jvlangai.com/station/tokenmarket-cheap",
+      "homeUrl": "https://tokenmarket.cheap",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 39,
+      "models": [
+        "gemini-4-hydrogen-search",
+        "gemini-3.8-flash-search",
+        "gemini-4-neon-search"
+      ],
+      "referencePrice": {
+        "input": 45,
+        "output": 180,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 171,
+      "name": "FURRY API",
+      "host": "api.furryforum.com",
+      "slug": "api-furryforum-com",
+      "detailUrl": "https://jvlangai.com/station/api-furryforum-com",
+      "homeUrl": "https://api.furryforum.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 28,
+      "models": [
+        "gemini-3.7-flash",
+        "gemini-3-flash-preview"
+      ],
+      "referencePrice": {
+        "input": 1.2,
+        "output": 6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 172,
+      "name": "凉热葵",
+      "host": "api.liangrekui.com",
+      "slug": "api-liangrekui-com",
+      "detailUrl": "https://jvlangai.com/station/api-liangrekui-com",
+      "homeUrl": "https://api.liangrekui.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 114,
+      "models": [
+        "gemini-3.1-flash-image-preview",
+        "gemini-3-pro-image-preview",
+        "gemini-nano-banana-2.1"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 173,
+      "name": "梯度云 API",
+      "host": "tdyun.ai",
+      "slug": "tdyun-ai",
+      "detailUrl": "https://jvlangai.com/station/tdyun-ai",
+      "homeUrl": "https://tdyun.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 104,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 1.5,
+        "output": 7.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 174,
+      "name": "PPAI Coding",
+      "host": "new.aicode.us.com",
+      "slug": "new-aicode-us-com",
+      "detailUrl": "https://jvlangai.com/station/new-aicode-us-com",
+      "homeUrl": "https://new.aicode.us.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 84,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 7.5,
+        "output": 37.5,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 175,
+      "name": "BeefAPI",
+      "host": "beefapi.com",
+      "slug": "beefapi-com",
+      "detailUrl": "https://jvlangai.com/station/beefapi-com",
+      "homeUrl": "https://beefapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 81,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-neon",
+        "gemini-4-hydrogen"
+      ],
+      "referencePrice": {
+        "input": 1.05,
+        "output": 5.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 176,
+      "name": "星思研",
+      "host": "gzxsy.vip",
+      "slug": "gzxsy-vip",
+      "detailUrl": "https://jvlangai.com/station/gzxsy-vip",
+      "homeUrl": "https://gzxsy.vip",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 67,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-4-argon",
+        "gemini-3-pro-image-preview"
+      ],
+      "referencePrice": {
+        "input": 0.375,
+        "output": 1.875,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 177,
+      "name": "API BEST",
+      "host": "apibest.ai",
+      "slug": "apibest-ai",
+      "detailUrl": "https://jvlangai.com/station/apibest-ai",
+      "homeUrl": "https://apibest.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 59,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 0.45,
+        "output": 2.25,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 178,
+      "name": "Tkbotai",
+      "host": "tkbot.ai",
+      "slug": "tkbot-ai",
+      "detailUrl": "https://jvlangai.com/station/tkbot-ai",
+      "homeUrl": "https://tkbot.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 40,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3.7-flash",
+        "gemini-3.6-flash"
+      ],
+      "referencePrice": {
+        "input": 2,
+        "output": 6,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 179,
+      "name": "kivocat API",
+      "host": "kivocat.com",
+      "slug": "kivocat-com",
+      "detailUrl": "https://jvlangai.com/station/kivocat-com",
+      "homeUrl": "https://kivocat.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 25,
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-4-neon",
+        "gemini-nano-banana-2.1"
+      ],
+      "referencePrice": {
+        "input": 1.905904,
+        "output": 4.83517552918,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 180,
+      "name": "tonbirds",
+      "host": "us1.tonbirds.com",
+      "slug": "us1-tonbirds-com",
+      "detailUrl": "https://jvlangai.com/station/us1-tonbirds-com",
+      "homeUrl": "https://us1.tonbirds.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 152,
+      "models": [
+        "gemini-3.1-flash-image-preview"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 181,
+      "name": "卡皮巴拉API",
+      "host": "kapibala.asia",
+      "slug": "kapibala-asia",
+      "detailUrl": "https://jvlangai.com/station/kapibala-asia",
+      "homeUrl": "https://kapibala.asia",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 96,
+      "models": [
+        "gemini-3.8-flash-high",
+        "gemini-3.7-flash-high"
+      ],
+      "referencePrice": {
+        "input": 90,
+        "output": 450,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 182,
+      "name": "刀刀中转API",
+      "host": "api.chatgptid.net",
+      "slug": "api-chatgptid-net",
+      "detailUrl": "https://jvlangai.com/station/api-chatgptid-net",
+      "homeUrl": "https://api.chatgptid.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 67,
+      "models": [
+        "gemini-1.5-flash-latest",
+        "gemini-1.5-pro-latest"
+      ],
+      "referencePrice": {
+        "input": 4,
+        "output": 16,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 183,
+      "name": "GuaiHub",
+      "host": "guaihub.com",
+      "slug": "guaihub-com",
+      "detailUrl": "https://jvlangai.com/station/guaihub-com",
+      "homeUrl": "https://guaihub.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 46,
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "referencePrice": {
+        "input": 1.35,
+        "output": 6.75,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 184,
+      "name": "MoleAPI",
+      "host": "home.moleapi.com",
+      "slug": "home-moleapi-com",
+      "detailUrl": "https://jvlangai.com/station/home-moleapi-com",
+      "homeUrl": "https://home.moleapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 31,
+      "models": [
+        "gemini-3.8-flash-medium"
+      ],
+      "referencePrice": {
+        "input": 60,
+        "output": 240,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 185,
+      "name": "模型岛中转站",
+      "host": "mxdapi.com",
+      "slug": "mxdapi-com",
+      "detailUrl": "https://jvlangai.com/station/mxdapi-com",
+      "homeUrl": "https://mxdapi.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 23,
+      "models": [
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
+      ],
+      "referencePrice": {
+        "input": 3.6,
+        "output": 14.4,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 186,
+      "name": "PQH中转站",
+      "host": "pqh.ai",
+      "slug": "pqh-ai",
+      "detailUrl": "https://jvlangai.com/station/pqh-ai",
+      "homeUrl": "https://pqh.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 1,
+      "totalQuoteCount": 182,
+      "models": [
+        "gemini-nano-banana-3-per-call"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 187,
+      "name": "Last API",
+      "host": "www.last-api.ai",
+      "slug": "www-last-api-ai",
+      "detailUrl": "https://jvlangai.com/station/www-last-api-ai",
+      "homeUrl": "https://www.last-api.ai",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 1,
+      "totalQuoteCount": 85,
+      "models": [
+        "gemini-nano-banana-2.1"
+      ],
+      "referencePrice": {
+        "input": 6,
+        "output": 30,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 188,
+      "name": "JOJO Code",
+      "host": "jojocode.com",
+      "slug": "jojocode-com",
+      "detailUrl": "https://jvlangai.com/station/jojocode-com",
+      "homeUrl": "https://jojocode.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 1,
+      "totalQuoteCount": 46,
+      "models": [
+        "gemini-3.1-flash-image"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 189,
+      "name": "空悲切 API",
+      "host": "api.kbq.de5.net",
+      "slug": "api-kbq-de5-net",
+      "detailUrl": "https://jvlangai.com/station/api-kbq-de5-net",
+      "homeUrl": "https://api.kbq.de5.net",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 1,
+      "totalQuoteCount": 44,
+      "models": [
+        "[ais]gemini-3.1-pro-preview"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 190,
+      "name": "8sToken",
+      "host": "8stoken.com",
+      "slug": "8stoken-com",
+      "detailUrl": "https://jvlangai.com/station/8stoken-com",
+      "homeUrl": "https://8stoken.com",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 1,
+      "totalQuoteCount": 30,
+      "models": [
+        "gemini-3-flash"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 1.8,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 191,
+      "name": "SkyHope AI - US 1",
+      "host": "us-ai.twskyhope.top",
+      "slug": "us-ai-twskyhope-top",
+      "detailUrl": "https://jvlangai.com/station/us-ai-twskyhope-top",
+      "homeUrl": "https://us-ai.twskyhope.top",
+      "streakDays": 9,
+      "observedDays": 9,
+      "uptimePct": 100,
+      "geminiQuoteCount": 1,
+      "totalQuoteCount": 11,
+      "models": [
+        "gemini-3.1-flash"
+      ],
+      "referencePrice": {
+        "input": 37.5,
+        "output": 150,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 192,
+      "name": "CICI",
+      "host": "ciciapi.com",
+      "slug": "ciciapi-com",
+      "detailUrl": "https://jvlangai.com/station/ciciapi-com",
+      "homeUrl": "https://ciciapi.com",
+      "streakDays": 8,
+      "observedDays": 9,
+      "uptimePct": 89,
+      "geminiQuoteCount": 9,
+      "totalQuoteCount": 44,
+      "models": [
+        "gemini-4-neon",
+        "gemini-3.6-flash",
+        "gemini-3.1-pro-preview"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 193,
+      "name": "TokenDos",
+      "host": "tokendos.com",
+      "slug": "tokendos-com",
+      "detailUrl": "https://jvlangai.com/station/tokendos-com",
+      "homeUrl": "https://tokendos.com",
+      "streakDays": 7,
+      "observedDays": 7,
+      "uptimePct": 100,
+      "geminiQuoteCount": 8,
+      "totalQuoteCount": 101,
+      "models": [
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-nano-banana-3"
+      ],
+      "referencePrice": {
+        "input": 0.0449279,
+        "output": 0.224639679712,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 194,
+      "name": "吨吨DunDunToken",
+      "host": "dunduntoken.com",
+      "slug": "dunduntoken-com",
+      "detailUrl": "https://jvlangai.com/station/dunduntoken-com",
+      "homeUrl": "https://dunduntoken.com",
+      "streakDays": 5,
+      "observedDays": 5,
+      "uptimePct": 100,
+      "geminiQuoteCount": 3,
+      "totalQuoteCount": 37,
+      "models": [
+        "gemini-nano-banana-2.1-image",
+        "gemini-nano-banana-3-8k",
+        "gemini-nano-banana-3-svg"
+      ],
+      "referencePrice": {
+        "input": 75,
+        "output": 300,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 195,
+      "name": "尚AI",
+      "host": "up8ai.com",
+      "slug": "up8ai-com",
+      "detailUrl": "https://jvlangai.com/station/up8ai-com",
+      "homeUrl": "https://up8ai.com",
+      "streakDays": 3,
+      "observedDays": 3,
+      "uptimePct": 75,
+      "geminiQuoteCount": 11,
+      "totalQuoteCount": 89,
+      "models": [
+        "gemini-3.1-flash-image-preview",
+        "gemini-nano-banana-3",
+        "gemini-3.1-flash-lite"
+      ],
+      "referencePrice": {
+        "input": 0.15,
+        "output": 0.9,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 196,
+      "name": "小波 API",
+      "host": "iai.iisbo.com",
+      "slug": "iai-iisbo-com",
+      "detailUrl": "https://jvlangai.com/station/iai-iisbo-com",
+      "homeUrl": "https://iai.iisbo.com",
+      "streakDays": 2,
+      "observedDays": 9,
+      "uptimePct": 89,
+      "geminiQuoteCount": 190,
+      "totalQuoteCount": 352,
+      "models": [
+        "[bo+pp]gemini-4-carbon-4.5",
+        "[OO]gemini-3-pro-preview",
+        "[bo+p]gemini-4-hydrogen-2"
+      ],
+      "referencePrice": {
+        "input": 0.5418,
+        "output": 3.7926,
+        "currency": "USD_CREDIT"
+      }
+    },
+    {
+      "rank": 197,
+      "name": "沐风API",
+      "host": "api.xkj666.top",
+      "slug": "api-xkj666-top",
+      "detailUrl": "https://jvlangai.com/station/api-xkj666-top",
+      "homeUrl": "https://api.xkj666.top",
+      "streakDays": 1,
+      "observedDays": 9,
+      "uptimePct": 89,
+      "geminiQuoteCount": 4,
+      "totalQuoteCount": 128,
+      "models": [
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-image"
+      ],
+      "referencePrice": null
+    },
+    {
+      "rank": 198,
+      "name": "BossAPI",
+      "host": "123api.co",
+      "slug": "123api-co",
+      "detailUrl": "https://jvlangai.com/station/123api-co",
+      "homeUrl": "https://123api.co",
+      "streakDays": 1,
+      "observedDays": 9,
+      "uptimePct": 89,
+      "geminiQuoteCount": 2,
+      "totalQuoteCount": 214,
+      "models": [
+        "gemini-3-flash"
+      ],
+      "referencePrice": {
+        "input": 0.3,
+        "output": 1.8,
+        "currency": "USD_CREDIT"
+      }
+    }
+  ]
+}

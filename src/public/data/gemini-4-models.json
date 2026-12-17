@@ -1,0 +1,376 @@
+{
+  "generatedAt": "2026-12-17T13:16:40.713Z",
+  "scope": "76 家（Jvlang 稳定榜前 3 个公开模型中含 Gemini 4 系列）逐站详情中实际有 token 报价的 Gemini 4 模型；用于补足榜单只展示前 3 个模型的筛选盲区。",
+  "count": 71,
+  "modelsBySlug": {
+    "deepkey-top": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "us-pomoai-xyz": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "4zapi-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "dawnnode-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "makerend-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "sucloud-vip": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "apistudio-vip": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "anyaigc-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "lanbuff-app": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-openlux-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "ciyuan-today": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-antmoo-cc": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "infai-cc": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "xiguapi-icu": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "wellapi-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "aiwuje-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "linoroute-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-videocaptioner-cn": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "codelypixverse-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "newapi-aiopus-org": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "api-xgapi-top": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "apipaths-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "paw-v1chat-cc": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "us1-beehears-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "api-xhuoai-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "api-furry-vg": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "proaiapi-tech": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "api-hy88-my": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "lxooxlai-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-wanapis-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "linksapi-cn": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "moyuu-cc": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "liangxinapi-top": [
+      "gemini-4-hydrogen"
+    ],
+    "aruhub-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "1-cnmz-de": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "synthapi-asia": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "newapi-dragon3api-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "chatapi-nloli-xyz": [
+      "gemini-4-argon"
+    ],
+    "cn-chrouter-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "4router-net": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "novaapi-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "nowcoding-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "qweapi-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "constreet-cc": [
+      "gemini-4-argon"
+    ],
+    "gpt-agent-cc": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "ccapi-us": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "api-novaeworld-top": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-models-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "relaybases-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "api-ccmin-ai": [
+      "gemini-4-neon"
+    ],
+    "huskyapi-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon"
+    ],
+    "api-bblabu-cn": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "36niu-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "new-fluapi-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "console-lqapi-xyz": [
+      "gemini-4-neon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "fast-sbbbbbbbbb-xyz": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-sbbbbbbbbb-xyz": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "maolaoapi-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "api-luccc-uk": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "zhangsan-yun": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "atomflow-vip": [
+      "gemini-4-neon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "www-api000-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "chunfeng-mentalout-top": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ],
+    "tdyun-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "new-aicode-us-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "beefapi-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "gzxsy-vip": [
+      "gemini-4-argon"
+    ],
+    "apibest-ai": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen"
+    ],
+    "kivocat-com": [
+      "gemini-4-neon"
+    ],
+    "guaihub-com": [
+      "gemini-4-neon",
+      "gemini-4-hydrogen"
+    ],
+    "tokendos-com": [
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-hydrogen"
+    ]
+  }
+}

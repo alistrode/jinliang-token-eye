@@ -1,0 +1,93 @@
+{
+  "source": "web_search",
+  "queries": [
+    "site:xiaohongshu.com API中转 推荐",
+    "site:xiaohongshu.com Claude Code 便宜",
+    "site:xiaohongshu.com 免费 AI 额度",
+    "site:douyin.com Claude Code 免费",
+    "site:douyin.com API中转",
+    "site:douyin.com Token 代理 副业",
+    "site:douyin.com 降智 拼车",
+    "视频号 API中转 Token 代理",
+    "API中转 招聘 token 销售",
+    "Token 代理 55% 提成"
+  ],
+  "note": "定时巡检",
+  "candidates": [
+    {
+      "title": "个人体感还不错的api站子推荐，主Claude",
+      "url": "https://www.xiaohongshu.com/discovery/item/69e605a2000000002301df15",
+      "description": "以上所有中转站都可以常换着吃，基本都有会没脑子的时候，掺水比例的话仁者见仁……我排名也有参考我体感上的掺水比例和性价比。",
+      "query": "site:xiaohongshu.com API中转 推荐"
+    },
+    {
+      "title": "3大开源AI中转站选择。总有适合你的",
+      "url": "https://www.xiaohongshu.com/discovery/item/69f31c21000000003601d312",
+      "description": "我把这3个热门开源中转站认真对比了一遍（功能、部署、资源占用、适用场景）：①想低成本共享 GPT / Claude 订阅选 sub2api；②想做收费站 / 长期运营选 new-api。",
+      "query": "site:xiaohongshu.com API中转 推荐"
+    },
+    {
+      "title": "性价比超高的Claude省钱指南",
+      "url": "https://www.xiaohongshu.com/discovery/item/69fc9fe20000000022024d11",
+      "description": "Claude省钱指南丨国内code plan和claude pro无缝切换，20美金用出200美金的效果；双持Claude Pro和Kimi Code，通过环境变量切换模型。",
+      "query": "site:xiaohongshu.com Claude Code 便宜"
+    },
+    {
+      "title": "免费Claude Code，免费模型有满血版几成功力？",
+      "url": "https://www.douyin.com/shipin/7564577282900265000",
+      "description": "Claude Code虽好，价格受不了。本期介绍几种免费方案：魔搭社区的Qwen3 Coder，Gemini 的免费 API，还有最新国产模型 GLM4.5。",
+      "publishedAt": "2025-08-05",
+      "query": "site:douyin.com Claude Code 免费"
+    },
+    {
+      "title": "Claude Code搭配OpenRouter白嫖算力",
+      "url": "https://www.douyin.com/shipin/7622468513340639275",
+      "description": "不用高配电脑，也能玩转 AI 编程！本地不用装任何东西，直接云端跑模型，还能白嫖超强算力～我手把手教你用 Claude Code 搭配 OpenRouter。",
+      "publishedAt": "2026-03-27",
+      "query": "site:douyin.com Claude Code 免费"
+    },
+    {
+      "title": "AI 大模型 Token怎么卖",
+      "url": "https://m.douyin.com/shipin/7628075646158030894",
+      "description": "普通人如何卖Token？通过代理 ai 产品的 token，成为这个产品的渠道商，然后来赚取佣金，就像卖保险一样，把 ai 产品推广出去。",
+      "query": "site:douyin.com Token 代理 副业"
+    },
+    {
+      "title": "搭建中转站需要服务器，域名，api 对接……普通人做代理，月入几千到几万是正常水平",
+      "url": "https://www.douyin.com/shipin/7645465075779864611",
+      "description": "搭建中转站需要服务器、域名、api 对接，运营成本像引流、客服、售后这些都要人，合规成本需icp备案、edi许可证等保三级，普通人做代理月入几千到几万是正常水平。",
+      "query": "site:douyin.com Token 代理 副业"
+    },
+    {
+      "title": "token 到底是怎么从中国卖到海外去的",
+      "url": "https://www.douyin.com/shipin/7642535871660591131",
+      "description": "第一条路就是通过 token 聚合平台卖出去。什么是 token 聚合平台？就像 token 世界的淘宝，把全球的各家模型的 api 放在一个平台上面，开发者注册一个账号就能够调用所有的模型。",
+      "query": "site:douyin.com API中转"
+    },
+    {
+      "title": "“普通人0门槛副业”？“提成”高达55%，海外大模型Token代理乱象大调查",
+      "url": "https://news.ifeng.com/c/8v7YSVyaqBH?ch=ttsearch",
+      "description": "所谓Token代理，即从大模型厂商处获得Token，再加价转售给普通用户或中小企业的中间商，赚取差价与服务费。上游对接官方API批量获取低价Token，中游部署中转站，下游将Token销售给终端用户。",
+      "publishedAt": "07-28",
+      "query": "Token 代理 55% 提成"
+    },
+    {
+      "title": "25块建站，55%提成，每天两小时——Token代理这门副业有多轻",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzY5NjM5NDY4NA==&mid=2247483702&idx=1&sn=eb6de35faf3b5afab479b8f376ee1a6a",
+      "description": "报道里的数字让我停了一下：部分代理的提成高达 55%。你充一百块进中转站，五十五块进了拉你注册那个人的口袋。这是一个公开的、有培训体系的、有分销层级的“正规生意”。",
+      "query": "Token 代理 55% 提成"
+    },
+    {
+      "title": "API线上token销售员（直播/网销方向）",
+      "url": "https://www.yupao.com/zhaogong/419147057.html",
+      "description": "6千-1.1万/月。负责AI大模型API中转站的销售与推广，在抖音、视频号、小红书、知乎等平台，自主策划并制作短视频、图文、使用教程、行业测评等内容，精准吸引目标客户。",
+      "query": "API中转 招聘 token 销售"
+    },
+    {
+      "title": "【上海 海外API BD（Token商务方向）招聘】-上海寰宇元心科技有限公司",
+      "url": "https://www.liepin.com/job/1987018481.shtml",
+      "description": "24-35k。开拓高消耗B端客户，设计预付费与后付费方案，推动预充值锁定优惠、年度框架协议和批量Token包采购，建立客户密钥台账，管理信用额度。",
+      "query": "API中转 招聘 token 销售"
+    }
+  ]
+}

@@ -1,0 +1,4992 @@
+{
+  "meta": {
+    "app": {
+      "name": "津梁",
+      "fullName": "津梁token经济眼",
+      "english": "JINLIANG · THE TOKEN ECONOMY EYE",
+      "subtitle": "中国 AI API 中转产业的宏观观测",
+      "tagline": "津梁之上，观词元之潮。",
+      "taglineSource": "本刊题记",
+      "epigraph": "观水有术，必观其澜。",
+      "epigraphSource": "《孟子·尽心上》",
+      "issue": "丙午年冬 · 试刊号",
+      "disclaimer": "本刊是一份研究性观测工具，不构成投资建议。所有推算与情景区间均已标注，不应当被当作行业统计事实。"
+    },
+    "generatedAt": "2026-12-17T13:00:32.579Z",
+    "today": "2026-12-17",
+    "failures": [],
+    "sourcesCount": 20,
+    "coreIssues": [],
+    "recovery": {
+      "performedAt": "2026-12-17T13:06:30.473Z",
+      "companyDataFrom": "2026-12-17T12:56:29.275Z",
+      "note": "SEC、Yahoo、Nasdaq 在本轮刷新时临时不可达；公司账本由本地 SEC XBRL 缓存与上一份成功快照的收盘价/β 恢复。市场、目录等其余部分为该轮成功抓取的当前数据。"
+    }
+  },
+  "sources": [
+    {
+      "id": "src-nda-tokens-2025",
+      "title": "2025年我国词元调用量约21100万亿",
+      "publisher": "国家数据局 · 人民日报客户端",
+      "date": "2026-04-29",
+      "category": "词元",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/0430/20260430105026067104305_pc.html",
+      "note": "全国数据资源调查报告（2025年）发布信息：日均从年初超万亿到年末 100 万亿；全年累计约 21,100 万亿。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-caict-2026",
+      "title": "《大模型词元服务性能监测报告（2026年）》发布",
+      "publisher": "中国信息通信研究院人工智能研究所",
+      "date": "2026-10-23",
+      "category": "词元",
+      "url": "https://aihub.caict.ac.cn/docs/G9Ti6B1CNd3C",
+      "note": "2026 年 6 月国内词元日均消耗量约 500 万亿，为 2025 年 12 月的近 4 倍；报告同时给出 2026 年归一化均价。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-gmw-tokens",
+      "title": "夯实词元经济的制度基础",
+      "publisher": "光明日报",
+      "date": "2026-12-08",
+      "category": "词元",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32367.html",
+      "note": "交叉印证：2024 年初约 1000 亿、2025 年末 100 万亿、2026 年 3 月突破 140 万亿、6 月突破 500 万亿。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-paper-price",
+      "title": "中国日均500万亿token｜其实是账单在涨，不是单价在涨",
+      "publisher": "澎湃号 · 湃客（一刻talks）",
+      "date": "2026-10-28",
+      "category": "词元",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34346599",
+      "note": "转引信通院报告：国内归一化均价从 2025 年下半年的 6.8 元升至 13.46 元，国外典型模型 117.8 元；并对比 Silicon Data 全球实际支付均价 0.97 美元。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-profit-report",
+      "title": "月入500万、毛利50%，揭秘AI圈的Token二道贩子",
+      "publisher": "中国企业家杂志（新浪财经转载）",
+      "date": "2026-05-07",
+      "category": "利润",
+      "url": "https://finance.sina.com.cn/wm/2026-05-07/doc-inhwzmmn7855181.shtml",
+      "note": "投资人口径：某中转站项目月流水约 500 万元，毛利率近 50%；行业中大量站点处于账号池/渠道套利层，按官方价 2—5 折出售。均为个案，不是行业普查。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-folkbench",
+      "title": "Folkbench 中转站列表",
+      "publisher": "Folkbench",
+      "date": "live",
+      "category": "中转",
+      "url": "https://folkbench.com/stations",
+      "note": "自动抓取：站数、已入驻/仅收录、近 24h 可用率、首字延迟、API 倍率、数据安全等级。站点排序含有合作档位与运营加权，不等同于随机样本。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z",
+      "status": "ok"
+    },
+    {
+      "id": "src-folkbench-method",
+      "title": "Folkbench 评测方法与证据",
+      "publisher": "Folkbench",
+      "date": "live",
+      "category": "方法",
+      "url": "https://folkbench.com/methodology",
+      "note": "用于理解可用率、延迟、倍率与数据安全等级的测量窗口与限制。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z"
+    },
+    {
+      "id": "src-folkbench-history",
+      "title": "AI API 中转站推荐与选站指南 · 公开快照",
+      "publisher": "Folkbench 公开快照",
+      "date": "2026-12-05",
+      "category": "中转",
+      "url": "https://raw.githubusercontent.com/magnus-minor/relay-api-recommend/main/README.md",
+      "note": "历史对照：2026-12-05 为 127 家（已入驻 63，仅收录 64）。与本次实时抓取比较只能说明“目录在扩张”，不是同一口径的时间序列。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-jvlang",
+      "title": "Jvlang AI Relay Monitor · alive.json",
+      "publisher": "巨浪 AI",
+      "date": "live",
+      "category": "中转",
+      "url": "https://jvlangai.com/assets/v2/data/alive.json",
+      "note": "每日自动探测的站点可达状态；稳定等于本轮探测通过。官网可达不等于 API 可调用、计费一致或资金安全。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z",
+      "status": "ok"
+    },
+    {
+      "id": "src-jvlang-history",
+      "title": "Jvlang AI Relay Monitor · 公开说明",
+      "publisher": "巨浪 AI（历史）",
+      "date": "2026-12-12",
+      "category": "中转",
+      "url": "https://github.com/2EU55/remote-mcp-llm-relay-uptime",
+      "note": "历史对照：2026-12-12 自动探测覆盖 776 家，其中 356 家稳定在线。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-lmspeed",
+      "title": "LMSpeed · 大模型中转站分类",
+      "publisher": "LMSpeed",
+      "date": "live",
+      "category": "中转",
+      "url": "https://lmspeed.net/zh/provider/category/relay",
+      "note": "按平台自动统计的“已发布模型信息的中转服务商”数量；包含官方平台、推理云之外的中转站，与 Folkbench/Jvlang 的覆盖口径不同。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z",
+      "status": "ok"
+    },
+    {
+      "id": "src-aitrust",
+      "title": "大模型中转站研究与测评报告（2026）",
+      "publisher": "AITrustTools",
+      "date": "2026-09",
+      "category": "中转",
+      "url": "https://github.com/AITrustTools/llm-relay-assessment",
+      "note": "对 100 个中转站、849 个模型—站点组合的黑盒实测。849 个组合中 135 个不可用、296 个存在至少一项模型真实性异常证据；样本与统计窗口固定。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-nbs-census",
+      "title": "第五次全国经济普查公报（第四号）",
+      "publisher": "国家统计局（经济普查）",
+      "date": "2024-12-26",
+      "category": "劳动",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202412/t20241226_1957894.html",
+      "note": "2023 年末全国信息传输、软件和信息技术服务业企业法人单位 169.1 万个、从业人员 1506.7 万人，较 2018 年末分别增长 85.2%、51.4%。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-nbs-wage",
+      "title": "2025年城镇单位就业人员年平均工资情况",
+      "publisher": "国家统计局（工资统计）",
+      "date": "2026-05-15",
+      "category": "劳动",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+      "note": "2025 年信息传输、软件和信息技术服务业：城镇非私营单位年平均工资 248,752 元（名义 +4.1%），城镇私营单位 128,166 元（+4.0%）。",
+      "retrievedAt": null
+    },
+    {
+      "id": "src-yahoo",
+      "title": "Yahoo Finance Chart API",
+      "publisher": "Yahoo Finance",
+      "date": "live",
+      "category": "行情",
+      "url": "https://finance.yahoo.com/",
+      "note": "用于纳指/ETF/公司日线与当前报价；与 Nasdaq 官方行情交叉校验。",
+      "retrievedAt": "2026-12-17T12:56:29.275Z",
+      "status": "cached"
+    },
+    {
+      "id": "src-nasdaq-quote",
+      "title": "Nasdaq 官方历史行情 API",
+      "publisher": "Nasdaq（历史行情）",
+      "date": "live",
+      "category": "行情",
+      "url": "https://www.nasdaq.com/market-activity",
+      "note": "NDX、QQQ、AIQ 与公司收盘价的官方口径；用于市场数据交叉验证。",
+      "retrievedAt": "2026-12-17T12:56:29.275Z",
+      "status": "cached"
+    },
+    {
+      "id": "src-nqintel-official",
+      "title": "Nasdaq CTA Artificial Intelligence Index (NQINTEL)",
+      "publisher": "Nasdaq Global Indexes",
+      "date": "live",
+      "category": "行情",
+      "url": "https://indexes.nasdaq.com/Index/Overview/NQINTEL",
+      "note": "“AI 纳指”的历史点位来自 Nasdaq 官方指数接口（HistoryChartData）。Yahoo 仅能提供当前/5 日快照，因此不足以做逐日双源校验；该序列在验证簿中标记为“单一来源”。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z",
+      "status": "ok"
+    },
+    {
+      "id": "src-sec",
+      "title": "SEC EDGAR Company Facts (XBRL)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "date": "live",
+      "category": "公司",
+      "url": "https://data.sec.gov/",
+      "note": "最新 10-K 年度财务数据；收入、毛利、资本开支、研发、经营现金流、债务、现金、摊薄股本等。不同公司财年截止日不同。",
+      "retrievedAt": "2026-12-17T12:56:29.275Z",
+      "status": "cached"
+    },
+    {
+      "id": "src-treasury",
+      "title": "Daily Treasury Par Yield Curve Rates",
+      "publisher": "U.S. Department of the Treasury",
+      "date": "live",
+      "category": "行情",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "10 年期用于贴现率/因子回归；3 个月期作为短期无风险利率代理。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z",
+      "status": "ok"
+    },
+    {
+      "id": "src-bls",
+      "title": "Current Employment Statistics (CES)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "date": "live",
+      "category": "劳动",
+      "url": "https://www.bls.gov/ces/",
+      "note": "季调后非农就业：信息业（CES5000000001）、计算机系统设计及相关服务（CES6054150001）、总私营部门（CES0500000001）。",
+      "retrievedAt": "2026-12-17T13:00:32.579Z",
+      "status": "ok"
+    }
+  ],
+  "editorial": {
+    "lede": "津梁，渡口也。词元之流从算力出发，经过纳指与巨头账本，穿过成千上万个自建的中转河道，最终抵达每一张模型账单。本刊不预言潮向，只记录潮位，并把每一处不确定放在明面上。",
+    "epigraph": "观水有术，必观其澜。",
+    "epigraphSource": "《孟子·尽心上》",
+    "takeaways": [
+      {
+        "kicker": "上游",
+        "text": "纳斯达克 CTA 人工智能指数（NQINTEL）最新收于 3,953，近一年 +15.8%，一年最大回撤 -32.0%。在控制 10 年期利率日变动后，其日收益对纳指100 的 β 为 1.36，R² 为 0.86。这是同向暴露，不是因果结论。"
+      },
+      {
+        "kicker": "词元",
+        "text": "2026 年 6 月国内日均词元调用量约 500万亿，是 2025 年末的 5 倍；2025 年全年累计约 21,100 万亿。量的增长远快于可核验的行业收入。"
+      },
+      {
+        "kicker": "中转",
+        "text": "Jvlang 当日监测到 785 家中转站，其中 357 家稳定在线（45.5%，95% Wilson 区间 42.0%–49.0%）。这是可观测下界；Folkbench 收录 155 家，LMSpeed 中转分类 87 家，口径不同。"
+      },
+      {
+        "kicker": "利润",
+        "text": "Folkbench 样本的 API 中位倍率为 0.12× 官方价；若正规批发成本为 50%–70%，按中位售价理论上毛利为 -483.3% 至 -316.7%。若这两个口径都成立，高毛利只能依赖远低于正规批发的上游成本；否则二者至少有一个不是行业常态。"
+      },
+      {
+        "kicker": "巨头",
+        "text": "八家样本公司最新财年资本开支合计 4,735 亿美元，市值 CR4 为 72.6%、HHI 1568。投资与集中度都在少数资产负债表上。"
+      }
+    ]
+  },
+  "market": {
+    "asOf": "2026-12-16",
+    "ndx": {
+      "label": "纳斯达克100",
+      "symbol": "^NDX",
+      "latest": 26252.68,
+      "latestDate": "2026-12-16",
+      "change1d": 0.0203743089370223,
+      "return1m": -0.03472680041842624,
+      "return3m": -0.09301690858474643,
+      "return1y": 0.04455268663355749,
+      "ytd": 0.039716275542231116,
+      "vol20": 0.4147402899534836,
+      "vol1y": 0.23918648451433053,
+      "maxDrawdown1y": -0.1984234271020785,
+      "maxDrawdown1yPeak": "2026-10-06",
+      "maxDrawdown1yTrough": "2026-11-20",
+      "var95_1y": 0.02088937995822665,
+      "es95_1y": 0.03393472068582403,
+      "cagr3y": 0.16233675808334835,
+      "sharpe3y": 0.5369498768242745,
+      "sortino3y": 0.5107485598726759,
+      "maxDrawdown3y": -0.2293151030862749,
+      "calmar3y": 0.7079200449447616,
+      "cagr5y": 0.10958645649894327,
+      "vol3y": 0.2205732102665305,
+      "n5y": 1253,
+      "sample": {
+        "daily1y": 252,
+        "daily3y": 752
+      }
+    },
+    "nqintel": {
+      "label": "纳斯达克 CTA 人工智能指数",
+      "symbol": "NQINTEL",
+      "latest": 3953.27186148221,
+      "latestDate": "2026-12-16",
+      "change1d": 0.026805987257919606,
+      "return1m": -0.015617529952412501,
+      "return3m": -0.16091597439302308,
+      "return1y": 0.15793774435057162,
+      "ytd": 0.1298196592369958,
+      "vol20": 0.498798785958254,
+      "vol1y": 0.3519205227996624,
+      "maxDrawdown1y": -0.3197367329512326,
+      "maxDrawdown1yPeak": "2026-06-02",
+      "maxDrawdown1yTrough": "2026-11-20",
+      "var95_1y": 0.03531127256738309,
+      "es95_1y": 0.04844139540207894,
+      "cagr3y": 0.16148744812929006,
+      "sharpe3y": 0.3968144601205753,
+      "sortino3y": 0.37314028911804487,
+      "maxDrawdown3y": -0.3197367329512326,
+      "calmar3y": 0.50506379620111,
+      "cagr5y": 0.07678066689989671,
+      "vol3y": 0.2963285362472934,
+      "n5y": 1256,
+      "sample": {
+        "daily1y": 252,
+        "daily3y": 753
+      }
+    },
+    "qqq": {
+      "label": "纳指100 ETF",
+      "symbol": "QQQ",
+      "latest": 638.94,
+      "latestDate": "2026-12-16",
+      "change1d": 0.019807511212551754,
+      "return1m": -0.03446921042689832,
+      "return3m": -0.0933420365535248,
+      "return1y": 0.044446260727421416,
+      "ytd": 0.04009376373492235,
+      "vol20": 0.4185699372199693,
+      "vol1y": 0.24067815558373604,
+      "maxDrawdown1y": -0.19904957480978325,
+      "maxDrawdown1yPeak": "2026-10-06",
+      "maxDrawdown1yTrough": "2026-11-20",
+      "var95_1y": 0.020808770344221905,
+      "es95_1y": 0.03409807199388396,
+      "cagr3y": 0.16242380759311326,
+      "sharpe3y": 0.5382495196160648,
+      "sortino3y": 0.5131200467781964,
+      "maxDrawdown3y": -0.22883303677342826,
+      "calmar3y": 0.7097917760621777,
+      "cagr5y": 0.10938588722986675,
+      "vol3y": 0.22020234718956494,
+      "n5y": 1253,
+      "sample": {
+        "daily1y": 252,
+        "daily3y": 752
+      }
+    },
+    "aiq": {
+      "label": "AI 主题 ETF",
+      "symbol": "AIQ",
+      "latest": 55.75,
+      "latestDate": "2026-12-16",
+      "change1d": 0.01938197110989215,
+      "return1m": -0.01900404715819104,
+      "return3m": -0.11521980637993967,
+      "return1y": 0.11790655704832576,
+      "ytd": 0.09614628391663382,
+      "vol20": 0.4625340122561489,
+      "vol1y": 0.3238059813443969,
+      "maxDrawdown1y": -0.27259766181921863,
+      "maxDrawdown1yPeak": "2026-06-02",
+      "maxDrawdown1yTrough": "2026-11-20",
+      "var95_1y": 0.029885062172774812,
+      "es95_1y": 0.04313505307894006,
+      "cagr3y": 0.21908912526800361,
+      "sharpe3y": 0.6566145902194706,
+      "sortino3y": 0.6282007712053215,
+      "maxDrawdown3y": -0.27259766181921863,
+      "calmar3y": 0.8037087471913064,
+      "cagr5y": 0.1285992532734359,
+      "vol3y": 0.26680662884668377,
+      "n5y": 1253,
+      "sample": {
+        "daily1y": 252,
+        "daily3y": 752
+      }
+    },
+    "chart": {
+      "ndx": {
+        "label": "纳指100",
+        "symbol": "NDX",
+        "daily": [
+          {
+            "date": "2025-12-16",
+            "close": 25132.94,
+            "volume": null
+          },
+          {
+            "date": "2025-12-17",
+            "close": 24647.61,
+            "volume": null
+          },
+          {
+            "date": "2025-12-18",
+            "close": 25019.37,
+            "volume": null
+          },
+          {
+            "date": "2025-12-19",
+            "close": 25346.18,
+            "volume": null
+          },
+          {
+            "date": "2025-12-22",
+            "close": 25461.7,
+            "volume": null
+          },
+          {
+            "date": "2025-12-23",
+            "close": 25587.83,
+            "volume": null
+          },
+          {
+            "date": "2025-12-24",
+            "close": 25656.15,
+            "volume": null
+          },
+          {
+            "date": "2025-12-26",
+            "close": 25644.39,
+            "volume": null
+          },
+          {
+            "date": "2025-12-29",
+            "close": 25525.56,
+            "volume": null
+          },
+          {
+            "date": "2025-12-30",
+            "close": 25462.56,
+            "volume": null
+          },
+          {
+            "date": "2025-12-31",
+            "close": 25249.85,
+            "volume": null
+          },
+          {
+            "date": "2026-01-02",
+            "close": 25206.17,
+            "volume": null
+          },
+          {
+            "date": "2026-01-05",
+            "close": 25401.32,
+            "volume": null
+          },
+          {
+            "date": "2026-01-06",
+            "close": 25639.71,
+            "volume": null
+          },
+          {
+            "date": "2026-01-07",
+            "close": 25653.9,
+            "volume": null
+          },
+          {
+            "date": "2026-01-08",
+            "close": 25507.1,
+            "volume": null
+          },
+          {
+            "date": "2026-01-09",
+            "close": 25766.26,
+            "volume": null
+          },
+          {
+            "date": "2026-01-12",
+            "close": 25787.66,
+            "volume": null
+          },
+          {
+            "date": "2026-01-13",
+            "close": 25741.95,
+            "volume": null
+          },
+          {
+            "date": "2026-01-14",
+            "close": 25465.94,
+            "volume": null
+          },
+          {
+            "date": "2026-01-15",
+            "close": 25547.08,
+            "volume": null
+          },
+          {
+            "date": "2026-01-16",
+            "close": 25529.26,
+            "volume": null
+          },
+          {
+            "date": "2026-01-20",
+            "close": 24987.57,
+            "volume": null
+          },
+          {
+            "date": "2026-01-21",
+            "close": 25326.58,
+            "volume": null
+          },
+          {
+            "date": "2026-01-22",
+            "close": 25518.35,
+            "volume": null
+          },
+          {
+            "date": "2026-01-23",
+            "close": 25605.47,
+            "volume": null
+          },
+          {
+            "date": "2026-01-26",
+            "close": 25713.21,
+            "volume": null
+          },
+          {
+            "date": "2026-01-27",
+            "close": 25939.74,
+            "volume": null
+          },
+          {
+            "date": "2026-01-28",
+            "close": 26022.79,
+            "volume": null
+          },
+          {
+            "date": "2026-01-29",
+            "close": 25884.3,
+            "volume": null
+          },
+          {
+            "date": "2026-01-30",
+            "close": 25552.39,
+            "volume": null
+          },
+          {
+            "date": "2026-02-02",
+            "close": 25738.61,
+            "volume": null
+          },
+          {
+            "date": "2026-02-03",
+            "close": 25338.62,
+            "volume": null
+          },
+          {
+            "date": "2026-02-04",
+            "close": 24891.24,
+            "volume": null
+          },
+          {
+            "date": "2026-02-05",
+            "close": 24548.69,
+            "volume": null
+          },
+          {
+            "date": "2026-02-06",
+            "close": 25075.77,
+            "volume": null
+          },
+          {
+            "date": "2026-02-09",
+            "close": 25268.14,
+            "volume": null
+          },
+          {
+            "date": "2026-02-10",
+            "close": 25127.64,
+            "volume": null
+          },
+          {
+            "date": "2026-02-11",
+            "close": 25201.26,
+            "volume": null
+          },
+          {
+            "date": "2026-02-12",
+            "close": 24687.61,
+            "volume": null
+          },
+          {
+            "date": "2026-02-13",
+            "close": 24732.73,
+            "volume": null
+          },
+          {
+            "date": "2026-02-17",
+            "close": 24701.6,
+            "volume": null
+          },
+          {
+            "date": "2026-02-18",
+            "close": 24898.87,
+            "volume": null
+          },
+          {
+            "date": "2026-02-19",
+            "close": 24797.34,
+            "volume": null
+          },
+          {
+            "date": "2026-02-20",
+            "close": 25012.62,
+            "volume": null
+          },
+          {
+            "date": "2026-02-23",
+            "close": 24708.94,
+            "volume": null
+          },
+          {
+            "date": "2026-02-24",
+            "close": 24977.04,
+            "volume": null
+          },
+          {
+            "date": "2026-02-25",
+            "close": 25329.04,
+            "volume": null
+          },
+          {
+            "date": "2026-02-26",
+            "close": 25034.37,
+            "volume": null
+          },
+          {
+            "date": "2026-02-27",
+            "close": 24960.04,
+            "volume": null
+          },
+          {
+            "date": "2026-03-02",
+            "close": 24992.6,
+            "volume": null
+          },
+          {
+            "date": "2026-03-03",
+            "close": 24720.08,
+            "volume": null
+          },
+          {
+            "date": "2026-03-04",
+            "close": 25093.68,
+            "volume": null
+          },
+          {
+            "date": "2026-03-05",
+            "close": 25020.41,
+            "volume": null
+          },
+          {
+            "date": "2026-03-06",
+            "close": 24643.01,
+            "volume": null
+          },
+          {
+            "date": "2026-03-09",
+            "close": 24967.25,
+            "volume": null
+          },
+          {
+            "date": "2026-03-10",
+            "close": 24956.47,
+            "volume": null
+          },
+          {
+            "date": "2026-03-11",
+            "close": 24965.01,
+            "volume": null
+          },
+          {
+            "date": "2026-03-12",
+            "close": 24533.58,
+            "volume": null
+          },
+          {
+            "date": "2026-03-13",
+            "close": 24380.73,
+            "volume": null
+          },
+          {
+            "date": "2026-03-16",
+            "close": 24655.34,
+            "volume": null
+          },
+          {
+            "date": "2026-03-17",
+            "close": 24780.42,
+            "volume": null
+          },
+          {
+            "date": "2026-03-18",
+            "close": 24425.09,
+            "volume": null
+          },
+          {
+            "date": "2026-03-19",
+            "close": 24355.28,
+            "volume": null
+          },
+          {
+            "date": "2026-03-20",
+            "close": 23898.15,
+            "volume": null
+          },
+          {
+            "date": "2026-03-23",
+            "close": 24188.59,
+            "volume": null
+          },
+          {
+            "date": "2026-03-24",
+            "close": 24002.45,
+            "volume": null
+          },
+          {
+            "date": "2026-03-25",
+            "close": 24162.98,
+            "volume": null
+          },
+          {
+            "date": "2026-03-26",
+            "close": 23586.99,
+            "volume": null
+          },
+          {
+            "date": "2026-03-27",
+            "close": 23132.77,
+            "volume": null
+          },
+          {
+            "date": "2026-03-30",
+            "close": 22953.38,
+            "volume": null
+          },
+          {
+            "date": "2026-03-31",
+            "close": 23740.19,
+            "volume": null
+          },
+          {
+            "date": "2026-04-01",
+            "close": 24019.99,
+            "volume": null
+          },
+          {
+            "date": "2026-04-02",
+            "close": 24045.53,
+            "volume": null
+          },
+          {
+            "date": "2026-04-06",
+            "close": 24192.17,
+            "volume": null
+          },
+          {
+            "date": "2026-04-07",
+            "close": 24202.37,
+            "volume": null
+          },
+          {
+            "date": "2026-04-08",
+            "close": 24903.17,
+            "volume": null
+          },
+          {
+            "date": "2026-04-09",
+            "close": 25082.09,
+            "volume": null
+          },
+          {
+            "date": "2026-04-10",
+            "close": 25116.34,
+            "volume": null
+          },
+          {
+            "date": "2026-04-13",
+            "close": 25383.72,
+            "volume": null
+          },
+          {
+            "date": "2026-04-14",
+            "close": 25842,
+            "volume": null
+          },
+          {
+            "date": "2026-04-15",
+            "close": 26204.58,
+            "volume": null
+          },
+          {
+            "date": "2026-04-16",
+            "close": 26333,
+            "volume": null
+          },
+          {
+            "date": "2026-04-17",
+            "close": 26672.43,
+            "volume": null
+          },
+          {
+            "date": "2026-04-20",
+            "close": 26590.34,
+            "volume": null
+          },
+          {
+            "date": "2026-04-21",
+            "close": 26479.47,
+            "volume": null
+          },
+          {
+            "date": "2026-04-22",
+            "close": 26937.27,
+            "volume": null
+          },
+          {
+            "date": "2026-04-23",
+            "close": 26782.62,
+            "volume": null
+          },
+          {
+            "date": "2026-04-24",
+            "close": 27303.67,
+            "volume": null
+          },
+          {
+            "date": "2026-04-27",
+            "close": 27305.68,
+            "volume": null
+          },
+          {
+            "date": "2026-04-28",
+            "close": 27029.01,
+            "volume": null
+          },
+          {
+            "date": "2026-04-29",
+            "close": 27186.99,
+            "volume": null
+          },
+          {
+            "date": "2026-04-30",
+            "close": 27452.12,
+            "volume": null
+          },
+          {
+            "date": "2026-05-01",
+            "close": 27710.36,
+            "volume": null
+          },
+          {
+            "date": "2026-05-04",
+            "close": 27651.82,
+            "volume": null
+          },
+          {
+            "date": "2026-05-05",
+            "close": 28015.06,
+            "volume": null
+          },
+          {
+            "date": "2026-05-06",
+            "close": 28599.17,
+            "volume": null
+          },
+          {
+            "date": "2026-05-07",
+            "close": 28563.95,
+            "volume": null
+          },
+          {
+            "date": "2026-05-08",
+            "close": 29234.99,
+            "volume": null
+          },
+          {
+            "date": "2026-05-11",
+            "close": 29320.66,
+            "volume": null
+          },
+          {
+            "date": "2026-05-12",
+            "close": 29064.8,
+            "volume": null
+          },
+          {
+            "date": "2026-05-13",
+            "close": 29366.94,
+            "volume": null
+          },
+          {
+            "date": "2026-05-14",
+            "close": 29580.3,
+            "volume": null
+          },
+          {
+            "date": "2026-05-15",
+            "close": 29125.2,
+            "volume": null
+          },
+          {
+            "date": "2026-05-18",
+            "close": 28994.37,
+            "volume": null
+          },
+          {
+            "date": "2026-05-19",
+            "close": 28818.84,
+            "volume": null
+          },
+          {
+            "date": "2026-05-20",
+            "close": 29297.7,
+            "volume": null
+          },
+          {
+            "date": "2026-05-21",
+            "close": 29357.27,
+            "volume": null
+          },
+          {
+            "date": "2026-05-22",
+            "close": 29481.64,
+            "volume": null
+          },
+          {
+            "date": "2026-05-26",
+            "close": 30001.32,
+            "volume": null
+          },
+          {
+            "date": "2026-05-27",
+            "close": 29973.57,
+            "volume": null
+          },
+          {
+            "date": "2026-05-28",
+            "close": 30223.89,
+            "volume": null
+          },
+          {
+            "date": "2026-05-29",
+            "close": 30333.18,
+            "volume": null
+          },
+          {
+            "date": "2026-06-01",
+            "close": 30513.86,
+            "volume": null
+          },
+          {
+            "date": "2026-06-02",
+            "close": 30660.6,
+            "volume": null
+          },
+          {
+            "date": "2026-06-03",
+            "close": 30571.24,
+            "volume": null
+          },
+          {
+            "date": "2026-06-04",
+            "close": 30407.81,
+            "volume": null
+          },
+          {
+            "date": "2026-06-05",
+            "close": 28957.6,
+            "volume": null
+          },
+          {
+            "date": "2026-06-08",
+            "close": 29414.26,
+            "volume": null
+          },
+          {
+            "date": "2026-06-09",
+            "close": 29084.5,
+            "volume": null
+          },
+          {
+            "date": "2026-06-10",
+            "close": 28508.03,
+            "volume": null
+          },
+          {
+            "date": "2026-06-11",
+            "close": 29446.18,
+            "volume": null
+          },
+          {
+            "date": "2026-06-12",
+            "close": 29635.95,
+            "volume": null
+          },
+          {
+            "date": "2026-06-15",
+            "close": 30543.92,
+            "volume": null
+          },
+          {
+            "date": "2026-06-16",
+            "close": 29968.13,
+            "volume": null
+          },
+          {
+            "date": "2026-06-17",
+            "close": 29670.95,
+            "volume": null
+          },
+          {
+            "date": "2026-06-18",
+            "close": 30406.19,
+            "volume": null
+          },
+          {
+            "date": "2026-06-22",
+            "close": 30347.08,
+            "volume": null
+          },
+          {
+            "date": "2026-06-23",
+            "close": 29347.27,
+            "volume": null
+          },
+          {
+            "date": "2026-06-24",
+            "close": 29220.06,
+            "volume": null
+          },
+          {
+            "date": "2026-06-25",
+            "close": 29440.32,
+            "volume": null
+          },
+          {
+            "date": "2026-06-26",
+            "close": 29118.24,
+            "volume": null
+          },
+          {
+            "date": "2026-06-29",
+            "close": 29774.75,
+            "volume": null
+          },
+          {
+            "date": "2026-06-30",
+            "close": 30276.35,
+            "volume": null
+          },
+          {
+            "date": "2026-07-01",
+            "close": 29809.13,
+            "volume": null
+          },
+          {
+            "date": "2026-07-02",
+            "close": 29329.21,
+            "volume": null
+          },
+          {
+            "date": "2026-07-06",
+            "close": 29697.87,
+            "volume": null
+          },
+          {
+            "date": "2026-07-07",
+            "close": 29173.02,
+            "volume": null
+          },
+          {
+            "date": "2026-07-08",
+            "close": 29252.56,
+            "volume": null
+          },
+          {
+            "date": "2026-07-09",
+            "close": 29727.1,
+            "volume": null
+          },
+          {
+            "date": "2026-07-10",
+            "close": 29825.11,
+            "volume": null
+          },
+          {
+            "date": "2026-07-13",
+            "close": 29264.1,
+            "volume": null
+          },
+          {
+            "date": "2026-07-14",
+            "close": 29586.29,
+            "volume": null
+          },
+          {
+            "date": "2026-07-15",
+            "close": 29502.6,
+            "volume": null
+          },
+          {
+            "date": "2026-07-16",
+            "close": 29025.77,
+            "volume": null
+          },
+          {
+            "date": "2026-07-17",
+            "close": 28592.66,
+            "volume": null
+          },
+          {
+            "date": "2026-07-20",
+            "close": 28604.23,
+            "volume": null
+          },
+          {
+            "date": "2026-07-21",
+            "close": 29155.18,
+            "volume": null
+          },
+          {
+            "date": "2026-07-22",
+            "close": 28998.1,
+            "volume": null
+          },
+          {
+            "date": "2026-07-23",
+            "close": 28454.81,
+            "volume": null
+          },
+          {
+            "date": "2026-07-24",
+            "close": 28128.34,
+            "volume": null
+          },
+          {
+            "date": "2026-07-27",
+            "close": 28039.21,
+            "volume": null
+          },
+          {
+            "date": "2026-07-28",
+            "close": 27763.13,
+            "volume": null
+          },
+          {
+            "date": "2026-07-29",
+            "close": 27192.31,
+            "volume": null
+          },
+          {
+            "date": "2026-07-30",
+            "close": 28106.35,
+            "volume": null
+          },
+          {
+            "date": "2026-07-31",
+            "close": 28274.19,
+            "volume": null
+          },
+          {
+            "date": "2026-08-03",
+            "close": 28776.8,
+            "volume": null
+          },
+          {
+            "date": "2026-08-04",
+            "close": 29733.16,
+            "volume": null
+          },
+          {
+            "date": "2026-08-05",
+            "close": 29487.79,
+            "volume": null
+          },
+          {
+            "date": "2026-08-06",
+            "close": 29373.33,
+            "volume": null
+          },
+          {
+            "date": "2026-08-07",
+            "close": 29722.3,
+            "volume": null
+          },
+          {
+            "date": "2026-08-10",
+            "close": 29621.8,
+            "volume": null
+          },
+          {
+            "date": "2026-08-11",
+            "close": 29525.48,
+            "volume": null
+          },
+          {
+            "date": "2026-08-12",
+            "close": 29742.6,
+            "volume": null
+          },
+          {
+            "date": "2026-08-13",
+            "close": 30084.5,
+            "volume": null
+          },
+          {
+            "date": "2026-08-14",
+            "close": 30046.14,
+            "volume": null
+          },
+          {
+            "date": "2026-08-17",
+            "close": 29995.38,
+            "volume": null
+          },
+          {
+            "date": "2026-08-18",
+            "close": 29490.96,
+            "volume": null
+          },
+          {
+            "date": "2026-08-19",
+            "close": 29426.02,
+            "volume": null
+          },
+          {
+            "date": "2026-08-20",
+            "close": 29213.16,
+            "volume": null
+          },
+          {
+            "date": "2026-08-21",
+            "close": 29308.86,
+            "volume": null
+          },
+          {
+            "date": "2026-08-24",
+            "close": 29023.18,
+            "volume": null
+          },
+          {
+            "date": "2026-08-25",
+            "close": 29209.23,
+            "volume": null
+          },
+          {
+            "date": "2026-08-26",
+            "close": 29224.52,
+            "volume": null
+          },
+          {
+            "date": "2026-08-27",
+            "close": 29641.56,
+            "volume": null
+          },
+          {
+            "date": "2026-08-28",
+            "close": 29433.43,
+            "volume": null
+          },
+          {
+            "date": "2026-08-31",
+            "close": 29456.97,
+            "volume": null
+          },
+          {
+            "date": "2026-09-01",
+            "close": 29077.22,
+            "volume": null
+          },
+          {
+            "date": "2026-09-02",
+            "close": 29143.33,
+            "volume": null
+          },
+          {
+            "date": "2026-09-03",
+            "close": 29482.32,
+            "volume": null
+          },
+          {
+            "date": "2026-09-04",
+            "close": 29544.16,
+            "volume": null
+          },
+          {
+            "date": "2026-09-08",
+            "close": 29507.7,
+            "volume": null
+          },
+          {
+            "date": "2026-09-09",
+            "close": 29421.55,
+            "volume": null
+          },
+          {
+            "date": "2026-09-10",
+            "close": 29103.51,
+            "volume": null
+          },
+          {
+            "date": "2026-09-11",
+            "close": 29368.44,
+            "volume": null
+          },
+          {
+            "date": "2026-09-14",
+            "close": 29127.16,
+            "volume": null
+          },
+          {
+            "date": "2026-09-15",
+            "close": 28937.84,
+            "volume": null
+          },
+          {
+            "date": "2026-09-16",
+            "close": 28945.06,
+            "volume": null
+          },
+          {
+            "date": "2026-09-17",
+            "close": 29446.98,
+            "volume": null
+          },
+          {
+            "date": "2026-09-18",
+            "close": 29644.17,
+            "volume": null
+          },
+          {
+            "date": "2026-09-21",
+            "close": 30482.35,
+            "volume": null
+          },
+          {
+            "date": "2026-09-22",
+            "close": 30732.4,
+            "volume": null
+          },
+          {
+            "date": "2026-09-23",
+            "close": 30470.29,
+            "volume": null
+          },
+          {
+            "date": "2026-09-24",
+            "close": 30478.86,
+            "volume": null
+          },
+          {
+            "date": "2026-09-25",
+            "close": 30608.13,
+            "volume": null
+          },
+          {
+            "date": "2026-09-28",
+            "close": 30276.81,
+            "volume": null
+          },
+          {
+            "date": "2026-09-29",
+            "close": 30339.33,
+            "volume": null
+          },
+          {
+            "date": "2026-09-30",
+            "close": 30408.5,
+            "volume": null
+          },
+          {
+            "date": "2026-10-01",
+            "close": 30501.56,
+            "volume": null
+          },
+          {
+            "date": "2026-10-02",
+            "close": 30807.93,
+            "volume": null
+          },
+          {
+            "date": "2026-10-05",
+            "close": 31076.44,
+            "volume": null
+          },
+          {
+            "date": "2026-10-06",
+            "close": 31224.69,
+            "volume": null
+          },
+          {
+            "date": "2026-10-07",
+            "close": 31160.08,
+            "volume": null
+          },
+          {
+            "date": "2026-10-08",
+            "close": 30725.81,
+            "volume": null
+          },
+          {
+            "date": "2026-10-09",
+            "close": 30883.15,
+            "volume": null
+          },
+          {
+            "date": "2026-10-12",
+            "close": 30664.7,
+            "volume": null
+          },
+          {
+            "date": "2026-10-13",
+            "close": 30569.48,
+            "volume": null
+          },
+          {
+            "date": "2026-10-14",
+            "close": 29950.82,
+            "volume": null
+          },
+          {
+            "date": "2026-10-15",
+            "close": 29935.59,
+            "volume": null
+          },
+          {
+            "date": "2026-10-16",
+            "close": 29187.55,
+            "volume": null
+          },
+          {
+            "date": "2026-10-19",
+            "close": 29529.34,
+            "volume": null
+          },
+          {
+            "date": "2026-10-20",
+            "close": 29490.28,
+            "volume": null
+          },
+          {
+            "date": "2026-10-21",
+            "close": 29822.52,
+            "volume": null
+          },
+          {
+            "date": "2026-10-22",
+            "close": 28958.69,
+            "volume": null
+          },
+          {
+            "date": "2026-10-23",
+            "close": 28957.53,
+            "volume": null
+          },
+          {
+            "date": "2026-10-26",
+            "close": 29273.4,
+            "volume": null
+          },
+          {
+            "date": "2026-10-27",
+            "close": 29651.44,
+            "volume": null
+          },
+          {
+            "date": "2026-10-28",
+            "close": 29813.16,
+            "volume": null
+          },
+          {
+            "date": "2026-10-29",
+            "close": 29402.51,
+            "volume": null
+          },
+          {
+            "date": "2026-10-30",
+            "close": 28384.85,
+            "volume": null
+          },
+          {
+            "date": "2026-11-02",
+            "close": 27989.82,
+            "volume": null
+          },
+          {
+            "date": "2026-11-03",
+            "close": 28180.26,
+            "volume": null
+          },
+          {
+            "date": "2026-11-04",
+            "close": 28437.17,
+            "volume": null
+          },
+          {
+            "date": "2026-11-05",
+            "close": 26629.81,
+            "volume": null
+          },
+          {
+            "date": "2026-11-06",
+            "close": 26989.99,
+            "volume": null
+          },
+          {
+            "date": "2026-11-09",
+            "close": 27907.62,
+            "volume": null
+          },
+          {
+            "date": "2026-11-10",
+            "close": 27740.8,
+            "volume": null
+          },
+          {
+            "date": "2026-11-11",
+            "close": 28374.25,
+            "volume": null
+          },
+          {
+            "date": "2026-11-12",
+            "close": 28289.19,
+            "volume": null
+          },
+          {
+            "date": "2026-11-13",
+            "close": 27943.74,
+            "volume": null
+          },
+          {
+            "date": "2026-11-16",
+            "close": 27197.15,
+            "volume": null
+          },
+          {
+            "date": "2026-11-17",
+            "close": 27001.78,
+            "volume": null
+          },
+          {
+            "date": "2026-11-18",
+            "close": 27116.26,
+            "volume": null
+          },
+          {
+            "date": "2026-11-19",
+            "close": 26517.05,
+            "volume": null
+          },
+          {
+            "date": "2026-11-20",
+            "close": 25028.98,
+            "volume": null
+          },
+          {
+            "date": "2026-11-23",
+            "close": 26746.1,
+            "volume": null
+          },
+          {
+            "date": "2026-11-24",
+            "close": 26214.17,
+            "volume": null
+          },
+          {
+            "date": "2026-11-25",
+            "close": 26046.9,
+            "volume": null
+          },
+          {
+            "date": "2026-11-27",
+            "close": 26726.39,
+            "volume": null
+          },
+          {
+            "date": "2026-11-30",
+            "close": 27065.43,
+            "volume": null
+          },
+          {
+            "date": "2026-12-01",
+            "close": 27523.77,
+            "volume": null
+          },
+          {
+            "date": "2026-12-02",
+            "close": 27367.56,
+            "volume": null
+          },
+          {
+            "date": "2026-12-03",
+            "close": 27610.99,
+            "volume": null
+          },
+          {
+            "date": "2026-12-04",
+            "close": 26895.39,
+            "volume": null
+          },
+          {
+            "date": "2026-12-07",
+            "close": 26454.18,
+            "volume": null
+          },
+          {
+            "date": "2026-12-08",
+            "close": 26691.38,
+            "volume": null
+          },
+          {
+            "date": "2026-12-09",
+            "close": 26852.44,
+            "volume": null
+          },
+          {
+            "date": "2026-12-10",
+            "close": 25980.12,
+            "volume": null
+          },
+          {
+            "date": "2026-12-11",
+            "close": 26312.85,
+            "volume": null
+          },
+          {
+            "date": "2026-12-14",
+            "close": 25951.63,
+            "volume": null
+          },
+          {
+            "date": "2026-12-15",
+            "close": 25728.48,
+            "volume": null
+          },
+          {
+            "date": "2026-12-16",
+            "close": 26252.68,
+            "volume": null
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2022-01-31",
+            "close": 14930.05,
+            "volume": null
+          },
+          {
+            "date": "2022-02-28",
+            "close": 14237.81,
+            "volume": null
+          },
+          {
+            "date": "2022-03-31",
+            "close": 14838.49,
+            "volume": null
+          },
+          {
+            "date": "2022-04-29",
+            "close": 12854.8,
+            "volume": null
+          },
+          {
+            "date": "2022-05-31",
+            "close": 12642.1,
+            "volume": null
+          },
+          {
+            "date": "2022-06-30",
+            "close": 11503.72,
+            "volume": null
+          },
+          {
+            "date": "2022-07-29",
+            "close": 12947.97,
+            "volume": null
+          },
+          {
+            "date": "2022-08-31",
+            "close": 12272.03,
+            "volume": null
+          },
+          {
+            "date": "2022-09-30",
+            "close": 10971.22,
+            "volume": null
+          },
+          {
+            "date": "2022-10-31",
+            "close": 11405.57,
+            "volume": null
+          },
+          {
+            "date": "2022-11-30",
+            "close": 12030.06,
+            "volume": null
+          },
+          {
+            "date": "2022-12-30",
+            "close": 10939.76,
+            "volume": null
+          },
+          {
+            "date": "2023-01-31",
+            "close": 12101.93,
+            "volume": null
+          },
+          {
+            "date": "2023-02-28",
+            "close": 12042.12,
+            "volume": null
+          },
+          {
+            "date": "2023-03-31",
+            "close": 13181.35,
+            "volume": null
+          },
+          {
+            "date": "2023-04-28",
+            "close": 13245.99,
+            "volume": null
+          },
+          {
+            "date": "2023-05-31",
+            "close": 14254.09,
+            "volume": null
+          },
+          {
+            "date": "2023-06-30",
+            "close": 15179.21,
+            "volume": null
+          },
+          {
+            "date": "2023-07-31",
+            "close": 15757,
+            "volume": null
+          },
+          {
+            "date": "2023-08-31",
+            "close": 15501.07,
+            "volume": null
+          },
+          {
+            "date": "2023-09-29",
+            "close": 14715.24,
+            "volume": null
+          },
+          {
+            "date": "2023-10-31",
+            "close": 14409.78,
+            "volume": null
+          },
+          {
+            "date": "2023-11-30",
+            "close": 15947.87,
+            "volume": null
+          },
+          {
+            "date": "2023-12-29",
+            "close": 16825.93,
+            "volume": null
+          },
+          {
+            "date": "2024-01-31",
+            "close": 17137.24,
+            "volume": null
+          },
+          {
+            "date": "2024-02-29",
+            "close": 18043.85,
+            "volume": null
+          },
+          {
+            "date": "2024-03-28",
+            "close": 18254.69,
+            "volume": null
+          },
+          {
+            "date": "2024-04-30",
+            "close": 17440.69,
+            "volume": null
+          },
+          {
+            "date": "2024-05-31",
+            "close": 18536.65,
+            "volume": null
+          },
+          {
+            "date": "2024-06-28",
+            "close": 19682.87,
+            "volume": null
+          },
+          {
+            "date": "2024-07-31",
+            "close": 19362.43,
+            "volume": null
+          },
+          {
+            "date": "2024-08-30",
+            "close": 19574.64,
+            "volume": null
+          },
+          {
+            "date": "2024-09-30",
+            "close": 20060.69,
+            "volume": null
+          },
+          {
+            "date": "2024-10-31",
+            "close": 19890.42,
+            "volume": null
+          },
+          {
+            "date": "2024-11-29",
+            "close": 20930.37,
+            "volume": null
+          },
+          {
+            "date": "2024-12-31",
+            "close": 21012.17,
+            "volume": null
+          },
+          {
+            "date": "2025-01-31",
+            "close": 21478.05,
+            "volume": null
+          },
+          {
+            "date": "2025-02-28",
+            "close": 20884.41,
+            "volume": null
+          },
+          {
+            "date": "2025-03-31",
+            "close": 19278.45,
+            "volume": null
+          },
+          {
+            "date": "2025-04-30",
+            "close": 19571.02,
+            "volume": null
+          },
+          {
+            "date": "2025-05-30",
+            "close": 21340.99,
+            "volume": null
+          },
+          {
+            "date": "2025-06-30",
+            "close": 22679.01,
+            "volume": null
+          },
+          {
+            "date": "2025-07-31",
+            "close": 23218.12,
+            "volume": null
+          },
+          {
+            "date": "2025-08-29",
+            "close": 23415.42,
+            "volume": null
+          },
+          {
+            "date": "2025-09-30",
+            "close": 24679.99,
+            "volume": null
+          },
+          {
+            "date": "2025-10-31",
+            "close": 25858.13,
+            "volume": null
+          },
+          {
+            "date": "2025-11-28",
+            "close": 25434.89,
+            "volume": null
+          },
+          {
+            "date": "2025-12-31",
+            "close": 25249.85,
+            "volume": null
+          },
+          {
+            "date": "2026-01-30",
+            "close": 25552.39,
+            "volume": null
+          },
+          {
+            "date": "2026-02-27",
+            "close": 24960.04,
+            "volume": null
+          },
+          {
+            "date": "2026-03-31",
+            "close": 23740.19,
+            "volume": null
+          },
+          {
+            "date": "2026-04-30",
+            "close": 27452.12,
+            "volume": null
+          },
+          {
+            "date": "2026-05-29",
+            "close": 30333.18,
+            "volume": null
+          },
+          {
+            "date": "2026-06-30",
+            "close": 30276.35,
+            "volume": null
+          },
+          {
+            "date": "2026-07-31",
+            "close": 28274.19,
+            "volume": null
+          },
+          {
+            "date": "2026-08-31",
+            "close": 29456.97,
+            "volume": null
+          },
+          {
+            "date": "2026-09-30",
+            "close": 30408.5,
+            "volume": null
+          },
+          {
+            "date": "2026-10-30",
+            "close": 28384.85,
+            "volume": null
+          },
+          {
+            "date": "2026-11-30",
+            "close": 27065.43,
+            "volume": null
+          },
+          {
+            "date": "2026-12-16",
+            "close": 26252.68,
+            "volume": null
+          }
+        ]
+      },
+      "nqintel": {
+        "label": "AI 纳指 · NQINTEL",
+        "symbol": "NQINTEL",
+        "daily": [
+          {
+            "date": "2025-12-16",
+            "close": 3414.0625269102,
+            "volume": null
+          },
+          {
+            "date": "2025-12-17",
+            "close": 3339.93782485347,
+            "volume": null
+          },
+          {
+            "date": "2025-12-18",
+            "close": 3393.27116572125,
+            "volume": null
+          },
+          {
+            "date": "2025-12-19",
+            "close": 3479.3975463092,
+            "volume": null
+          },
+          {
+            "date": "2025-12-22",
+            "close": 3538.18389818658,
+            "volume": null
+          },
+          {
+            "date": "2025-12-23",
+            "close": 3527.4211218569,
+            "volume": null
+          },
+          {
+            "date": "2025-12-24",
+            "close": 3546.49369594777,
+            "volume": null
+          },
+          {
+            "date": "2025-12-26",
+            "close": 3541.55990507199,
+            "volume": null
+          },
+          {
+            "date": "2025-12-29",
+            "close": 3547.87614266258,
+            "volume": null
+          },
+          {
+            "date": "2025-12-30",
+            "close": 3535.89680489495,
+            "volume": null
+          },
+          {
+            "date": "2025-12-31",
+            "close": 3499.02909651261,
+            "volume": null
+          },
+          {
+            "date": "2026-01-02",
+            "close": 3586.26671007635,
+            "volume": null
+          },
+          {
+            "date": "2026-01-05",
+            "close": 3651.45853778271,
+            "volume": null
+          },
+          {
+            "date": "2026-01-06",
+            "close": 3762.19294283895,
+            "volume": null
+          },
+          {
+            "date": "2026-01-07",
+            "close": 3747.25428221832,
+            "volume": null
+          },
+          {
+            "date": "2026-01-08",
+            "close": 3700.03616661401,
+            "volume": null
+          },
+          {
+            "date": "2026-01-09",
+            "close": 3740.5398398147,
+            "volume": null
+          },
+          {
+            "date": "2026-01-12",
+            "close": 3779.50726300898,
+            "volume": null
+          },
+          {
+            "date": "2026-01-13",
+            "close": 3749.76423007449,
+            "volume": null
+          },
+          {
+            "date": "2026-01-14",
+            "close": 3717.02124651875,
+            "volume": null
+          },
+          {
+            "date": "2026-01-15",
+            "close": 3724.15115939324,
+            "volume": null
+          },
+          {
+            "date": "2026-01-16",
+            "close": 3750.42435027621,
+            "volume": null
+          },
+          {
+            "date": "2026-01-20",
+            "close": 3667.46926048702,
+            "volume": null
+          },
+          {
+            "date": "2026-01-21",
+            "close": 3720.49799217357,
+            "volume": null
+          },
+          {
+            "date": "2026-01-22",
+            "close": 3768.68852759753,
+            "volume": null
+          },
+          {
+            "date": "2026-01-23",
+            "close": 3748.755588855,
+            "volume": null
+          },
+          {
+            "date": "2026-01-26",
+            "close": 3751.69721354244,
+            "volume": null
+          },
+          {
+            "date": "2026-01-27",
+            "close": 3828.23592819105,
+            "volume": null
+          },
+          {
+            "date": "2026-01-28",
+            "close": 3869.68657988823,
+            "volume": null
+          },
+          {
+            "date": "2026-01-29",
+            "close": 3816.26672680889,
+            "volume": null
+          },
+          {
+            "date": "2026-01-30",
+            "close": 3707.81637982416,
+            "volume": null
+          },
+          {
+            "date": "2026-02-02",
+            "close": 3694.17870003671,
+            "volume": null
+          },
+          {
+            "date": "2026-02-03",
+            "close": 3671.91814991469,
+            "volume": null
+          },
+          {
+            "date": "2026-02-04",
+            "close": 3561.40864538208,
+            "volume": null
+          },
+          {
+            "date": "2026-02-05",
+            "close": 3472.7763136428,
+            "volume": null
+          },
+          {
+            "date": "2026-02-06",
+            "close": 3616.698935074,
+            "volume": null
+          },
+          {
+            "date": "2026-02-09",
+            "close": 3699.27250267626,
+            "volume": null
+          },
+          {
+            "date": "2026-02-10",
+            "close": 3686.86725714115,
+            "volume": null
+          },
+          {
+            "date": "2026-02-11",
+            "close": 3675.46739453312,
+            "volume": null
+          },
+          {
+            "date": "2026-02-12",
+            "close": 3622.19790095077,
+            "volume": null
+          },
+          {
+            "date": "2026-02-13",
+            "close": 3640.33940648209,
+            "volume": null
+          },
+          {
+            "date": "2026-02-17",
+            "close": 3603.54815914476,
+            "volume": null
+          },
+          {
+            "date": "2026-02-18",
+            "close": 3651.71818129063,
+            "volume": null
+          },
+          {
+            "date": "2026-02-19",
+            "close": 3669.63539706523,
+            "volume": null
+          },
+          {
+            "date": "2026-02-20",
+            "close": 3669.64822710524,
+            "volume": null
+          },
+          {
+            "date": "2026-02-23",
+            "close": 3617.04404329751,
+            "volume": null
+          },
+          {
+            "date": "2026-02-24",
+            "close": 3685.31478973176,
+            "volume": null
+          },
+          {
+            "date": "2026-02-25",
+            "close": 3744.61168654395,
+            "volume": null
+          },
+          {
+            "date": "2026-02-26",
+            "close": 3743.81456292199,
+            "volume": null
+          },
+          {
+            "date": "2026-02-27",
+            "close": 3658.97219996629,
+            "volume": null
+          },
+          {
+            "date": "2026-03-02",
+            "close": 3656.2575248482,
+            "volume": null
+          },
+          {
+            "date": "2026-03-03",
+            "close": 3514.97304015816,
+            "volume": null
+          },
+          {
+            "date": "2026-03-04",
+            "close": 3531.32281670571,
+            "volume": null
+          },
+          {
+            "date": "2026-03-05",
+            "close": 3563.49442361351,
+            "volume": null
+          },
+          {
+            "date": "2026-03-06",
+            "close": 3486.15428527959,
+            "volume": null
+          },
+          {
+            "date": "2026-03-09",
+            "close": 3502.19725999382,
+            "volume": null
+          },
+          {
+            "date": "2026-03-10",
+            "close": 3554.47531882074,
+            "volume": null
+          },
+          {
+            "date": "2026-03-11",
+            "close": 3607.26658282647,
+            "volume": null
+          },
+          {
+            "date": "2026-03-12",
+            "close": 3509.80519110599,
+            "volume": null
+          },
+          {
+            "date": "2026-03-13",
+            "close": 3497.44760589726,
+            "volume": null
+          },
+          {
+            "date": "2026-03-16",
+            "close": 3576.86995431855,
+            "volume": null
+          },
+          {
+            "date": "2026-03-17",
+            "close": 3601.52006622196,
+            "volume": null
+          },
+          {
+            "date": "2026-03-18",
+            "close": 3618.77500495735,
+            "volume": null
+          },
+          {
+            "date": "2026-03-19",
+            "close": 3590.31692121339,
+            "volume": null
+          },
+          {
+            "date": "2026-03-20",
+            "close": 3512.54796067449,
+            "volume": null
+          },
+          {
+            "date": "2026-03-23",
+            "close": 3546.66108627591,
+            "volume": null
+          },
+          {
+            "date": "2026-03-24",
+            "close": 3500.05603949475,
+            "volume": null
+          },
+          {
+            "date": "2026-03-25",
+            "close": 3523.5202330572,
+            "volume": null
+          },
+          {
+            "date": "2026-03-26",
+            "close": 3424.60596417068,
+            "volume": null
+          },
+          {
+            "date": "2026-03-27",
+            "close": 3331.38866564828,
+            "volume": null
+          },
+          {
+            "date": "2026-03-30",
+            "close": 3259.58423397564,
+            "volume": null
+          },
+          {
+            "date": "2026-03-31",
+            "close": 3397.0216741983,
+            "volume": null
+          },
+          {
+            "date": "2026-04-01",
+            "close": 3467.62233891291,
+            "volume": null
+          },
+          {
+            "date": "2026-04-02",
+            "close": 3477.60381559629,
+            "volume": null
+          },
+          {
+            "date": "2026-04-06",
+            "close": 3500.2090010752,
+            "volume": null
+          },
+          {
+            "date": "2026-04-07",
+            "close": 3518.30948727553,
+            "volume": null
+          },
+          {
+            "date": "2026-04-08",
+            "close": 3643.01382879345,
+            "volume": null
+          },
+          {
+            "date": "2026-04-09",
+            "close": 3623.15444830687,
+            "volume": null
+          },
+          {
+            "date": "2026-04-10",
+            "close": 3632.37663846961,
+            "volume": null
+          },
+          {
+            "date": "2026-04-13",
+            "close": 3742.93239158693,
+            "volume": null
+          },
+          {
+            "date": "2026-04-14",
+            "close": 3838.61935250105,
+            "volume": null
+          },
+          {
+            "date": "2026-04-15",
+            "close": 3936.4067111318,
+            "volume": null
+          },
+          {
+            "date": "2026-04-16",
+            "close": 3973.78215945323,
+            "volume": null
+          },
+          {
+            "date": "2026-04-17",
+            "close": 4018.99050560756,
+            "volume": null
+          },
+          {
+            "date": "2026-04-20",
+            "close": 4049.66302292032,
+            "volume": null
+          },
+          {
+            "date": "2026-04-21",
+            "close": 4069.29373114885,
+            "volume": null
+          },
+          {
+            "date": "2026-04-22",
+            "close": 4143.20117786257,
+            "volume": null
+          },
+          {
+            "date": "2026-04-23",
+            "close": 4083.52658460462,
+            "volume": null
+          },
+          {
+            "date": "2026-04-24",
+            "close": 4195.58549993757,
+            "volume": null
+          },
+          {
+            "date": "2026-04-27",
+            "close": 4175.2613263192,
+            "volume": null
+          },
+          {
+            "date": "2026-04-28",
+            "close": 4090.8259797254,
+            "volume": null
+          },
+          {
+            "date": "2026-04-29",
+            "close": 4133.75282162902,
+            "volume": null
+          },
+          {
+            "date": "2026-04-30",
+            "close": 4196.64169825128,
+            "volume": null
+          },
+          {
+            "date": "2026-05-01",
+            "close": 4288.57681227693,
+            "volume": null
+          },
+          {
+            "date": "2026-05-04",
+            "close": 4335.63800600026,
+            "volume": null
+          },
+          {
+            "date": "2026-05-05",
+            "close": 4428.55136679403,
+            "volume": null
+          },
+          {
+            "date": "2026-05-06",
+            "close": 4544.37208317472,
+            "volume": null
+          },
+          {
+            "date": "2026-05-07",
+            "close": 4508.65764973158,
+            "volume": null
+          },
+          {
+            "date": "2026-05-08",
+            "close": 4587.10333578014,
+            "volume": null
+          },
+          {
+            "date": "2026-05-11",
+            "close": 4638.15966617882,
+            "volume": null
+          },
+          {
+            "date": "2026-05-12",
+            "close": 4515.65048491886,
+            "volume": null
+          },
+          {
+            "date": "2026-05-13",
+            "close": 4597.71399245456,
+            "volume": null
+          },
+          {
+            "date": "2026-05-14",
+            "close": 4658.12483541671,
+            "volume": null
+          },
+          {
+            "date": "2026-05-15",
+            "close": 4551.15342975122,
+            "volume": null
+          },
+          {
+            "date": "2026-05-18",
+            "close": 4494.45195321537,
+            "volume": null
+          },
+          {
+            "date": "2026-05-19",
+            "close": 4470.3055757514,
+            "volume": null
+          },
+          {
+            "date": "2026-05-20",
+            "close": 4609.61983303066,
+            "volume": null
+          },
+          {
+            "date": "2026-05-21",
+            "close": 4705.07053305728,
+            "volume": null
+          },
+          {
+            "date": "2026-05-22",
+            "close": 4797.44201622621,
+            "volume": null
+          },
+          {
+            "date": "2026-05-26",
+            "close": 4940.90326048002,
+            "volume": null
+          },
+          {
+            "date": "2026-05-27",
+            "close": 4914.26623531227,
+            "volume": null
+          },
+          {
+            "date": "2026-05-28",
+            "close": 5011.41642754471,
+            "volume": null
+          },
+          {
+            "date": "2026-05-29",
+            "close": 5086.27902351705,
+            "volume": null
+          },
+          {
+            "date": "2026-06-01",
+            "close": 5229.85613047377,
+            "volume": null
+          },
+          {
+            "date": "2026-06-02",
+            "close": 5343.18863115851,
+            "volume": null
+          },
+          {
+            "date": "2026-06-03",
+            "close": 5295.80808883417,
+            "volume": null
+          },
+          {
+            "date": "2026-06-04",
+            "close": 5263.45642380648,
+            "volume": null
+          },
+          {
+            "date": "2026-06-05",
+            "close": 4859.64850162034,
+            "volume": null
+          },
+          {
+            "date": "2026-06-08",
+            "close": 4956.08886340316,
+            "volume": null
+          },
+          {
+            "date": "2026-06-09",
+            "close": 4895.85378438931,
+            "volume": null
+          },
+          {
+            "date": "2026-06-10",
+            "close": 4748.80101711659,
+            "volume": null
+          },
+          {
+            "date": "2026-06-11",
+            "close": 4940.06086120033,
+            "volume": null
+          },
+          {
+            "date": "2026-06-12",
+            "close": 4985.71724647555,
+            "volume": null
+          },
+          {
+            "date": "2026-06-15",
+            "close": 5194.39988260685,
+            "volume": null
+          },
+          {
+            "date": "2026-06-16",
+            "close": 5049.9724812118,
+            "volume": null
+          },
+          {
+            "date": "2026-06-17",
+            "close": 5045.57193028896,
+            "volume": null
+          },
+          {
+            "date": "2026-06-18",
+            "close": 5219.31325961224,
+            "volume": null
+          },
+          {
+            "date": "2026-06-22",
+            "close": 5254.42747587948,
+            "volume": null
+          },
+          {
+            "date": "2026-06-23",
+            "close": 4986.0582957472,
+            "volume": null
+          },
+          {
+            "date": "2026-06-24",
+            "close": 4951.98048570916,
+            "volume": null
+          },
+          {
+            "date": "2026-06-25",
+            "close": 5039.46286013517,
+            "volume": null
+          },
+          {
+            "date": "2026-06-26",
+            "close": 4939.57235187504,
+            "volume": null
+          },
+          {
+            "date": "2026-06-29",
+            "close": 5095.70009108529,
+            "volume": null
+          },
+          {
+            "date": "2026-06-30",
+            "close": 5262.59070930411,
+            "volume": null
+          },
+          {
+            "date": "2026-07-01",
+            "close": 5105.24299026817,
+            "volume": null
+          },
+          {
+            "date": "2026-07-02",
+            "close": 4910.72629568187,
+            "volume": null
+          },
+          {
+            "date": "2026-07-06",
+            "close": 5030.83030277575,
+            "volume": null
+          },
+          {
+            "date": "2026-07-07",
+            "close": 4845.85717629407,
+            "volume": null
+          },
+          {
+            "date": "2026-07-08",
+            "close": 4867.93209104291,
+            "volume": null
+          },
+          {
+            "date": "2026-07-09",
+            "close": 4998.69885970012,
+            "volume": null
+          },
+          {
+            "date": "2026-07-10",
+            "close": 4982.11991063981,
+            "volume": null
+          },
+          {
+            "date": "2026-07-13",
+            "close": 4817.22161001329,
+            "volume": null
+          },
+          {
+            "date": "2026-07-14",
+            "close": 4852.9762943199,
+            "volume": null
+          },
+          {
+            "date": "2026-07-15",
+            "close": 4800.37324435434,
+            "volume": null
+          },
+          {
+            "date": "2026-07-16",
+            "close": 4613.3851103377,
+            "volume": null
+          },
+          {
+            "date": "2026-07-17",
+            "close": 4536.26108217247,
+            "volume": null
+          },
+          {
+            "date": "2026-07-20",
+            "close": 4554.42638917805,
+            "volume": null
+          },
+          {
+            "date": "2026-07-21",
+            "close": 4712.08435345225,
+            "volume": null
+          },
+          {
+            "date": "2026-07-22",
+            "close": 4670.42035928612,
+            "volume": null
+          },
+          {
+            "date": "2026-07-23",
+            "close": 4604.69751498743,
+            "volume": null
+          },
+          {
+            "date": "2026-07-24",
+            "close": 4463.56904524338,
+            "volume": null
+          },
+          {
+            "date": "2026-07-27",
+            "close": 4464.09862451238,
+            "volume": null
+          },
+          {
+            "date": "2026-07-28",
+            "close": 4334.04006518204,
+            "volume": null
+          },
+          {
+            "date": "2026-07-29",
+            "close": 4186.65385654821,
+            "volume": null
+          },
+          {
+            "date": "2026-07-30",
+            "close": 4417.72839027286,
+            "volume": null
+          },
+          {
+            "date": "2026-07-31",
+            "close": 4530.52509153078,
+            "volume": null
+          },
+          {
+            "date": "2026-08-03",
+            "close": 4634.68016604186,
+            "volume": null
+          },
+          {
+            "date": "2026-08-04",
+            "close": 4864.16625191574,
+            "volume": null
+          },
+          {
+            "date": "2026-08-05",
+            "close": 4790.258720744,
+            "volume": null
+          },
+          {
+            "date": "2026-08-06",
+            "close": 4739.89823442156,
+            "volume": null
+          },
+          {
+            "date": "2026-08-07",
+            "close": 4848.76404059092,
+            "volume": null
+          },
+          {
+            "date": "2026-08-10",
+            "close": 4812.09274918798,
+            "volume": null
+          },
+          {
+            "date": "2026-08-11",
+            "close": 4833.74502053475,
+            "volume": null
+          },
+          {
+            "date": "2026-08-12",
+            "close": 4930.6362508435,
+            "volume": null
+          },
+          {
+            "date": "2026-08-13",
+            "close": 5008.40263362486,
+            "volume": null
+          },
+          {
+            "date": "2026-08-14",
+            "close": 4992.42846768807,
+            "volume": null
+          },
+          {
+            "date": "2026-08-17",
+            "close": 4988.70678385389,
+            "volume": null
+          },
+          {
+            "date": "2026-08-18",
+            "close": 4835.81801491732,
+            "volume": null
+          },
+          {
+            "date": "2026-08-19",
+            "close": 4801.75559201168,
+            "volume": null
+          },
+          {
+            "date": "2026-08-20",
+            "close": 4818.48734462406,
+            "volume": null
+          },
+          {
+            "date": "2026-08-21",
+            "close": 4842.05918894195,
+            "volume": null
+          },
+          {
+            "date": "2026-08-24",
+            "close": 4741.47368979447,
+            "volume": null
+          },
+          {
+            "date": "2026-08-25",
+            "close": 4795.84987679172,
+            "volume": null
+          },
+          {
+            "date": "2026-08-26",
+            "close": 4804.35729235899,
+            "volume": null
+          },
+          {
+            "date": "2026-08-27",
+            "close": 4939.22582492799,
+            "volume": null
+          },
+          {
+            "date": "2026-08-28",
+            "close": 4846.3592134841,
+            "volume": null
+          },
+          {
+            "date": "2026-08-31",
+            "close": 4856.15578121264,
+            "volume": null
+          },
+          {
+            "date": "2026-09-01",
+            "close": 4733.34198137888,
+            "volume": null
+          },
+          {
+            "date": "2026-09-02",
+            "close": 4683.47830320783,
+            "volume": null
+          },
+          {
+            "date": "2026-09-03",
+            "close": 4745.35921031379,
+            "volume": null
+          },
+          {
+            "date": "2026-09-04",
+            "close": 4800.42212706487,
+            "volume": null
+          },
+          {
+            "date": "2026-09-08",
+            "close": 4824.08443998263,
+            "volume": null
+          },
+          {
+            "date": "2026-09-09",
+            "close": 4839.05229986233,
+            "volume": null
+          },
+          {
+            "date": "2026-09-10",
+            "close": 4753.02611933884,
+            "volume": null
+          },
+          {
+            "date": "2026-09-11",
+            "close": 4788.23603468965,
+            "volume": null
+          },
+          {
+            "date": "2026-09-14",
+            "close": 4705.62877500893,
+            "volume": null
+          },
+          {
+            "date": "2026-09-15",
+            "close": 4695.88402149266,
+            "volume": null
+          },
+          {
+            "date": "2026-09-16",
+            "close": 4711.41356626649,
+            "volume": null
+          },
+          {
+            "date": "2026-09-17",
+            "close": 4833.3739930133,
+            "volume": null
+          },
+          {
+            "date": "2026-09-18",
+            "close": 4869.27362761524,
+            "volume": null
+          },
+          {
+            "date": "2026-09-21",
+            "close": 5042.38338368392,
+            "volume": null
+          },
+          {
+            "date": "2026-09-22",
+            "close": 5101.14835432337,
+            "volume": null
+          },
+          {
+            "date": "2026-09-23",
+            "close": 5065.77860884745,
+            "volume": null
+          },
+          {
+            "date": "2026-09-24",
+            "close": 5077.60294277891,
+            "volume": null
+          },
+          {
+            "date": "2026-09-25",
+            "close": 5076.36795181834,
+            "volume": null
+          },
+          {
+            "date": "2026-09-28",
+            "close": 4983.0343576863,
+            "volume": null
+          },
+          {
+            "date": "2026-09-29",
+            "close": 5005.28160251372,
+            "volume": null
+          },
+          {
+            "date": "2026-09-30",
+            "close": 5041.53535103955,
+            "volume": null
+          },
+          {
+            "date": "2026-10-01",
+            "close": 5122.70263854947,
+            "volume": null
+          },
+          {
+            "date": "2026-10-02",
+            "close": 5157.21504880405,
+            "volume": null
+          },
+          {
+            "date": "2026-10-05",
+            "close": 5209.49031689857,
+            "volume": null
+          },
+          {
+            "date": "2026-10-06",
+            "close": 5223.80037287816,
+            "volume": null
+          },
+          {
+            "date": "2026-10-07",
+            "close": 5150.87800989619,
+            "volume": null
+          },
+          {
+            "date": "2026-10-08",
+            "close": 5031.78623147767,
+            "volume": null
+          },
+          {
+            "date": "2026-10-09",
+            "close": 5089.69325212436,
+            "volume": null
+          },
+          {
+            "date": "2026-10-12",
+            "close": 4982.30442164631,
+            "volume": null
+          },
+          {
+            "date": "2026-10-13",
+            "close": 4920.24935840891,
+            "volume": null
+          },
+          {
+            "date": "2026-10-14",
+            "close": 4753.94300631709,
+            "volume": null
+          },
+          {
+            "date": "2026-10-15",
+            "close": 4742.03734589561,
+            "volume": null
+          },
+          {
+            "date": "2026-10-16",
+            "close": 4567.86254988804,
+            "volume": null
+          },
+          {
+            "date": "2026-10-19",
+            "close": 4629.81568079787,
+            "volume": null
+          },
+          {
+            "date": "2026-10-20",
+            "close": 4620.660100523,
+            "volume": null
+          },
+          {
+            "date": "2026-10-21",
+            "close": 4703.52502897549,
+            "volume": null
+          },
+          {
+            "date": "2026-10-22",
+            "close": 4529.59445927863,
+            "volume": null
+          },
+          {
+            "date": "2026-10-23",
+            "close": 4581.33046396696,
+            "volume": null
+          },
+          {
+            "date": "2026-10-26",
+            "close": 4634.33656611428,
+            "volume": null
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4721.52829689795,
+            "volume": null
+          },
+          {
+            "date": "2026-10-28",
+            "close": 4797.01177120726,
+            "volume": null
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4685.98614464049,
+            "volume": null
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4458.67417757354,
+            "volume": null
+          },
+          {
+            "date": "2026-11-02",
+            "close": 4353.19298677846,
+            "volume": null
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4362.69057989354,
+            "volume": null
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4344.4524624256,
+            "volume": null
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4015.88003716786,
+            "volume": null
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4058.82247951189,
+            "volume": null
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4229.70431089743,
+            "volume": null
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4227.60819225147,
+            "volume": null
+          },
+          {
+            "date": "2026-11-11",
+            "close": 4351.97962255493,
+            "volume": null
+          },
+          {
+            "date": "2026-11-12",
+            "close": 4288.232806011,
+            "volume": null
+          },
+          {
+            "date": "2026-11-13",
+            "close": 4198.336078582,
+            "volume": null
+          },
+          {
+            "date": "2026-11-16",
+            "close": 4015.9917326556,
+            "volume": null
+          },
+          {
+            "date": "2026-11-17",
+            "close": 3940.37703214872,
+            "volume": null
+          },
+          {
+            "date": "2026-11-18",
+            "close": 3982.4638219009,
+            "volume": null
+          },
+          {
+            "date": "2026-11-19",
+            "close": 3915.02759250057,
+            "volume": null
+          },
+          {
+            "date": "2026-11-20",
+            "close": 3634.77495468972,
+            "volume": null
+          },
+          {
+            "date": "2026-11-23",
+            "close": 3899.51635101611,
+            "volume": null
+          },
+          {
+            "date": "2026-11-24",
+            "close": 3812.32465465011,
+            "volume": null
+          },
+          {
+            "date": "2026-11-25",
+            "close": 3759.01798302031,
+            "volume": null
+          },
+          {
+            "date": "2026-11-27",
+            "close": 3901.89184836832,
+            "volume": null
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4001.82349279344,
+            "volume": null
+          },
+          {
+            "date": "2026-12-01",
+            "close": 4092.44979930012,
+            "volume": null
+          },
+          {
+            "date": "2026-12-02",
+            "close": 4060.11228640664,
+            "volume": null
+          },
+          {
+            "date": "2026-12-03",
+            "close": 4175.11508517203,
+            "volume": null
+          },
+          {
+            "date": "2026-12-04",
+            "close": 4051.38767695416,
+            "volume": null
+          },
+          {
+            "date": "2026-12-07",
+            "close": 3961.0841818314,
+            "volume": null
+          },
+          {
+            "date": "2026-12-08",
+            "close": 4021.7263638156,
+            "volume": null
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4034.77771030281,
+            "volume": null
+          },
+          {
+            "date": "2026-12-10",
+            "close": 3887.04073609171,
+            "volume": null
+          },
+          {
+            "date": "2026-12-11",
+            "close": 3894.7420005207,
+            "volume": null
+          },
+          {
+            "date": "2026-12-14",
+            "close": 3862.12688239237,
+            "volume": null
+          },
+          {
+            "date": "2026-12-15",
+            "close": 3850.06701415854,
+            "volume": null
+          },
+          {
+            "date": "2026-12-16",
+            "close": 3953.27186148221,
+            "volume": null
+          }
+        ],
+        "monthly": [
+          {
+            "date": "2022-01-31",
+            "close": 2536.08485493868,
+            "volume": null
+          },
+          {
+            "date": "2022-02-28",
+            "close": 2513.19335933618,
+            "volume": null
+          },
+          {
+            "date": "2022-03-31",
+            "close": 2451.24880797186,
+            "volume": null
+          },
+          {
+            "date": "2022-04-29",
+            "close": 2122.29621479534,
+            "volume": null
+          },
+          {
+            "date": "2022-05-31",
+            "close": 2118.00984880247,
+            "volume": null
+          },
+          {
+            "date": "2022-06-30",
+            "close": 1819.644191536,
+            "volume": null
+          },
+          {
+            "date": "2022-07-29",
+            "close": 1971.13436647677,
+            "volume": null
+          },
+          {
+            "date": "2022-08-31",
+            "close": 1844.99711622612,
+            "volume": null
+          },
+          {
+            "date": "2022-09-30",
+            "close": 1590.03845605316,
+            "volume": null
+          },
+          {
+            "date": "2022-10-31",
+            "close": 1677.91102783679,
+            "volume": null
+          },
+          {
+            "date": "2022-11-30",
+            "close": 1780.8747737564,
+            "volume": null
+          },
+          {
+            "date": "2022-12-30",
+            "close": 1646.65384892748,
+            "volume": null
+          },
+          {
+            "date": "2023-01-31",
+            "close": 1944.70323286595,
+            "volume": null
+          },
+          {
+            "date": "2023-02-28",
+            "close": 1970.15415319178,
+            "volume": null
+          },
+          {
+            "date": "2023-03-31",
+            "close": 2090.98126538166,
+            "volume": null
+          },
+          {
+            "date": "2023-04-28",
+            "close": 1885.14531589006,
+            "volume": null
+          },
+          {
+            "date": "2023-05-31",
+            "close": 2180.93598077215,
+            "volume": null
+          },
+          {
+            "date": "2023-06-30",
+            "close": 2257.14779332261,
+            "volume": null
+          },
+          {
+            "date": "2023-07-31",
+            "close": 2482.42024363552,
+            "volume": null
+          },
+          {
+            "date": "2023-08-31",
+            "close": 2280.17772686558,
+            "volume": null
+          },
+          {
+            "date": "2023-09-29",
+            "close": 2160.61164296359,
+            "volume": null
+          },
+          {
+            "date": "2023-10-31",
+            "close": 2016.91064555998,
+            "volume": null
+          },
+          {
+            "date": "2023-11-30",
+            "close": 2342.93730500381,
+            "volume": null
+          },
+          {
+            "date": "2023-12-29",
+            "close": 2546.61554940914,
+            "volume": null
+          },
+          {
+            "date": "2024-01-31",
+            "close": 2483.66038112845,
+            "volume": null
+          },
+          {
+            "date": "2024-02-29",
+            "close": 2663.63452134186,
+            "volume": null
+          },
+          {
+            "date": "2024-03-28",
+            "close": 2658.76448529659,
+            "volume": null
+          },
+          {
+            "date": "2024-04-30",
+            "close": 2471.60635284839,
+            "volume": null
+          },
+          {
+            "date": "2024-05-31",
+            "close": 2538.19265741663,
+            "volume": null
+          },
+          {
+            "date": "2024-06-28",
+            "close": 2606.43944863802,
+            "volume": null
+          },
+          {
+            "date": "2024-07-31",
+            "close": 2514.74224230061,
+            "volume": null
+          },
+          {
+            "date": "2024-08-30",
+            "close": 2564.17367362214,
+            "volume": null
+          },
+          {
+            "date": "2024-09-30",
+            "close": 2563.42159865754,
+            "volume": null
+          },
+          {
+            "date": "2024-10-31",
+            "close": 2578.74071608957,
+            "volume": null
+          },
+          {
+            "date": "2024-11-29",
+            "close": 2817.60736057086,
+            "volume": null
+          },
+          {
+            "date": "2024-12-31",
+            "close": 2831.42750453917,
+            "volume": null
+          },
+          {
+            "date": "2025-01-31",
+            "close": 2865.67308523262,
+            "volume": null
+          },
+          {
+            "date": "2025-02-28",
+            "close": 2629.67942978157,
+            "volume": null
+          },
+          {
+            "date": "2025-03-31",
+            "close": 2363.55717942856,
+            "volume": null
+          },
+          {
+            "date": "2025-04-30",
+            "close": 2415.44027236906,
+            "volume": null
+          },
+          {
+            "date": "2025-05-30",
+            "close": 2651.67023971775,
+            "volume": null
+          },
+          {
+            "date": "2025-06-30",
+            "close": 2975.16175088077,
+            "volume": null
+          },
+          {
+            "date": "2025-07-31",
+            "close": 3112.90336192878,
+            "volume": null
+          },
+          {
+            "date": "2025-08-29",
+            "close": 3141.57874498493,
+            "volume": null
+          },
+          {
+            "date": "2025-09-30",
+            "close": 3416.02284052077,
+            "volume": null
+          },
+          {
+            "date": "2025-10-31",
+            "close": 3748.10190870908,
+            "volume": null
+          },
+          {
+            "date": "2025-11-28",
+            "close": 3421.85392576427,
+            "volume": null
+          },
+          {
+            "date": "2025-12-31",
+            "close": 3499.02909651261,
+            "volume": null
+          },
+          {
+            "date": "2026-01-30",
+            "close": 3707.81637982416,
+            "volume": null
+          },
+          {
+            "date": "2026-02-27",
+            "close": 3658.97219996629,
+            "volume": null
+          },
+          {
+            "date": "2026-03-31",
+            "close": 3397.0216741983,
+            "volume": null
+          },
+          {
+            "date": "2026-04-30",
+            "close": 4196.64169825128,
+            "volume": null
+          },
+          {
+            "date": "2026-05-29",
+            "close": 5086.27902351705,
+            "volume": null
+          },
+          {
+            "date": "2026-06-30",
+            "close": 5262.59070930411,
+            "volume": null
+          },
+          {
+            "date": "2026-07-31",
+            "close": 4530.52509153078,
+            "volume": null
+          },
+          {
+            "date": "2026-08-31",
+            "close": 4856.15578121264,
+            "volume": null
+          },
+          {
+            "date": "2026-09-30",
+            "close": 5041.53535103955,
+            "volume": null
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4458.67417757354,
+            "volume": null
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4001.82349279344,
+            "volume": null
+          },
+          {
+            "date": "2026-12-16",
+            "close": 3953.27186148221,
+            "volume": null
+          }
+        ]
+      }
+    },
+    "liquidity": {
+      "asOf": "2026-12-16",
+      "source": "QQQ（IVV 流动性代理不采用，直接用纳指100 ETF）",
+      "avgDollarVolume20d": 35525337329.36,
+      "volumeRatio20to60": 0.17424519312786724,
+      "vol20": 0.4185699372199693,
+      "vol60": 0.3259819284590784,
+      "amihud20": 0.0005068910447608248,
+      "drawdown1y": -0.15891319800963577,
+      "rateShockBps": -9.999999999999964,
+      "stress": 77.30158730158729,
+      "regime": "偏紧",
+      "components": [
+        {
+          "key": "vol",
+          "label": "波动",
+          "percentile": 95.23809523809523,
+          "weight": 0.3,
+          "value": 0.4185699372199693,
+          "unit": "年化"
+        },
+        {
+          "key": "drawdown",
+          "label": "回撤",
+          "percentile": 97.61904761904762,
+          "weight": 0.3,
+          "value": -0.15891319800963577,
+          "unit": "距一年高点"
+        },
+        {
+          "key": "amihud",
+          "label": "非流动性",
+          "percentile": 95.63492063492063,
+          "weight": 0.2,
+          "value": 0.0005068910447608248,
+          "unit": "Amihud"
+        },
+        {
+          "key": "rate",
+          "label": "利率冲击",
+          "percentile": 1.5873015873015872,
+          "weight": 0.2,
+          "value": -9.999999999999964,
+          "unit": "10Y 3个月变动(bp)"
+        }
+      ],
+      "weights": {
+        "vol": 0.3,
+        "drawdown": 0.3,
+        "amihud": 0.2,
+        "rate": 0.2
+      },
+      "note": "津梁上游水位是自建合成分位指标：对 QQQ 的 20 日波动率、一年高点回撤、Amihud 非流动性 20 日中位数与 10 年期收益率约 3 个月变动分别取过去一年分位，再按 3:3:2:2 加权。它不预测收益。"
+    },
+    "rates": {
+      "asOf": "2026-12-16",
+      "tenYear": 4.9,
+      "threeMonth": 4.39,
+      "slope": 0.5100000000000007,
+      "change10y1mBps": -21.999999999999975,
+      "change10y3mBps": -9.999999999999964,
+      "riskFreeRate": 0.043899999999999995,
+      "note": "3 个月期国库券收益率作为短期无风险利率代理；10 年期用于贴现率与利率因子。"
+    },
+    "factors": {
+      "window": "近一年日频交易数据",
+      "model": "r_i = α + β_market · r_NDX + β_rate · Δy10 + ε；Δy10 单位为百分点（1 = 100bp）",
+      "nqintel": {
+        "n": 250,
+        "fromDate": "2025-12-16",
+        "toDate": "2026-12-16",
+        "betaMarket": 1.3621790515353884,
+        "betaRate": 0.012808552611409271,
+        "alphaAnnual": 0.10640815149511251,
+        "r2": 0.8550205581210414,
+        "residualVolDaily": 0.008448613741827055,
+        "rateShock10bp": 0.0012808552611409273,
+        "correlationNdx1y": 0.9244662316169256,
+        "target": "NQINTEL"
+      },
+      "aiBasket": {
+        "n": 248,
+        "fromDate": "2025-12-18",
+        "toDate": "2026-12-16",
+        "betaMarket": 1.250767268540487,
+        "betaRate": 0.022819109797549333,
+        "alphaAnnual": 0.00826848176447332,
+        "r2": 0.8283884255776928,
+        "residualVolDaily": 0.008575333453687065,
+        "rateShock10bp": 0.0022819109797549333,
+        "constituents": [
+          "NVDA",
+          "MSFT",
+          "GOOGL",
+          "AMZN",
+          "META",
+          "AVGO",
+          "ORCL",
+          "AMD"
+        ],
+        "target": "八家公司等权日再平衡篮子",
+        "note": "等权价格为研究代理，不是可投资指数；未扣交易成本。"
+      },
+      "limits": "OLS 提供描述性因子暴露；未做因果识别，也未对样本选择或前视偏差作校正。"
+    },
+    "priceChecks": [
+      {
+        "key": "ndx",
+        "label": "纳指100",
+        "n": 752,
+        "fromDate": "2023-12-18",
+        "toDate": "2026-12-16",
+        "meanAbsDiffPct": 0.00004950653345060106,
+        "maxAbsDiffPct": 0.03341372865015568,
+        "latestDiffPct": 0.0000011903546592861858,
+        "pass": true
+      },
+      {
+        "key": "qqq",
+        "label": "QQQ",
+        "n": 752,
+        "fromDate": "2023-12-18",
+        "toDate": "2026-12-16",
+        "meanAbsDiffPct": 0.000002119783727273576,
+        "maxAbsDiffPct": 0.000005672522129795965,
+        "latestDiffPct": 3.821025718053761e-7,
+        "pass": true
+      },
+      {
+        "key": "aiq",
+        "label": "AIQ",
+        "n": 752,
+        "fromDate": "2023-12-18",
+        "toDate": "2026-12-16",
+        "meanAbsDiffPct": 0.000002224037985012142,
+        "maxAbsDiffPct": 0.000005714010575808004,
+        "latestDiffPct": 0,
+        "pass": true
+      }
+    ],
+    "validation": [
+      {
+        "id": "market-ndx",
+        "section": "行情",
+        "title": "纳指100 日收盘价",
+        "sourceA": "Nasdaq 官方",
+        "sourceB": "Yahoo Finance",
+        "verdict": "pass",
+        "metric": "n=752，最大差异 0.033%，平均差异 0.000%",
+        "detail": "区间 2023-12-18 至 2026-12-16。通过阈值：最大差异 < 0.25%。",
+        "sourceIds": [
+          "src-nasdaq-quote",
+          "src-yahoo"
+        ]
+      },
+      {
+        "id": "market-qqq",
+        "section": "行情",
+        "title": "QQQ 日收盘价",
+        "sourceA": "Nasdaq 官方",
+        "sourceB": "Yahoo Finance",
+        "verdict": "pass",
+        "metric": "n=752，最大差异 0.000%，平均差异 0.000%",
+        "detail": "区间 2023-12-18 至 2026-12-16。通过阈值：最大差异 < 0.25%。",
+        "sourceIds": [
+          "src-nasdaq-quote",
+          "src-yahoo"
+        ]
+      },
+      {
+        "id": "market-aiq",
+        "section": "行情",
+        "title": "AIQ 日收盘价",
+        "sourceA": "Nasdaq 官方",
+        "sourceB": "Yahoo Finance",
+        "verdict": "pass",
+        "metric": "n=752，最大差异 0.000%，平均差异 0.000%",
+        "detail": "区间 2023-12-18 至 2026-12-16。通过阈值：最大差异 < 0.25%。",
+        "sourceIds": [
+          "src-nasdaq-quote",
+          "src-yahoo"
+        ]
+      },
+      {
+        "id": "market-nqintel-single",
+        "section": "行情",
+        "title": "AI 纳指 NQINTEL 历史序列",
+        "sourceA": "Nasdaq 官方指数接口",
+        "sourceB": "暂无稳定可用的独立第二历史源",
+        "verdict": "single",
+        "metric": "官方历史；Yahoo 仅有当前 / 5 日快照",
+        "detail": "NQINTEL 历史点位只从 Nasdaq 官方指数接口取得。Yahoo 对该指数只返回当前与 5 日窗口，无法逐日比对；因此这里不把“当前快照”伪装成历史验证。NQINTEL 在方法上被标记为单一来源官方数据。",
+        "sourceIds": [
+          "src-nqintel-official",
+          "src-yahoo"
+        ]
+      }
+    ]
+  },
+  "companies": {
+    "list": [
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "zh": "谷歌",
+        "role": "模型 / 云 / 平台",
+        "color": "#b2955f",
+        "cik": "0001652044",
+        "periodEnd": "2025-12-31",
+        "fiscalYear": 2025,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-02-05",
+        "revenue": 402836000000,
+        "grossProfit": 240301000000,
+        "grossProfitBasis": "revenue_minus_cost",
+        "costOfRevenue": 162535000000,
+        "operatingIncome": 129039000000,
+        "netIncome": 132170000000,
+        "rnd": 61087000000,
+        "equity": 415265000000,
+        "cash": 30708000000,
+        "shortTermInvestments": 96135000000,
+        "debt": 49085000000,
+        "ocf": 164713000000,
+        "capex": 91447000000,
+        "sharesDiluted": 12230000000,
+        "da": 21136000000,
+        "daBasis": "depreciation_plus_amortization",
+        "ebitda": 150175000000,
+        "netDebt": -77758000000,
+        "freeCashFlow": 73266000000,
+        "grossMargin": 0.5965231508603998,
+        "operatingMargin": 0.32032638592380025,
+        "netMargin": 0.3280987796522654,
+        "rndIntensity": 0.15164235569810047,
+        "capexIntensity": 0.22700801318650765,
+        "capexToOcf": 0.5551899364348898,
+        "netDebtToEbitda": -0.5177825869818545,
+        "debtToEquity": 0.1182016302842763,
+        "fcfMargin": 0.18187550268595656,
+        "price": 266,
+        "priceDate": "2026-12-16",
+        "marketCap": 3253180000000,
+        "betaNdx": 0.7296079934672075,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "zh": "微软",
+        "role": "云 / 平台",
+        "color": "#6e8ba8",
+        "cik": "0000789019",
+        "periodEnd": "2026-06-30",
+        "fiscalYear": 2026,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-07-29",
+        "revenue": 331839000000,
+        "grossProfit": 225465000000,
+        "grossProfitBasis": "reported",
+        "costOfRevenue": 106374000000,
+        "operatingIncome": 155237000000,
+        "netIncome": 133749000000,
+        "rnd": 35562000000,
+        "equity": 442387000000,
+        "cash": 20935000000,
+        "shortTermInvestments": 55908000000,
+        "debt": 40294000000,
+        "ocf": 182935000000,
+        "capex": 115948000000,
+        "sharesDiluted": 7453000000,
+        "da": 39000000000,
+        "daBasis": "depreciation_plus_amortization",
+        "ebitda": 194237000000,
+        "netDebt": -36549000000,
+        "freeCashFlow": 66987000000,
+        "grossMargin": 0.6794409337058032,
+        "operatingMargin": 0.4678081840892722,
+        "netMargin": 0.4030538905915218,
+        "rndIntensity": 0.10716642709265638,
+        "capexIntensity": 0.34941040685392616,
+        "capexToOcf": 0.6338207560062317,
+        "netDebtToEbitda": -0.1881670330575534,
+        "debtToEquity": 0.09108314665666034,
+        "fcfMargin": 0.20186596512164032,
+        "price": 422.2900085449219,
+        "priceDate": "2026-12-16",
+        "marketCap": 3147327433685.3027,
+        "betaNdx": 0.5254775021741451,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "zh": "英伟达",
+        "role": "AI 加速芯片",
+        "color": "#7f9d6a",
+        "cik": "0001045810",
+        "periodEnd": "2026-01-25",
+        "fiscalYear": 2026,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "revenue": 215938000000,
+        "grossProfit": 153463000000,
+        "grossProfitBasis": "reported",
+        "costOfRevenue": 62475000000,
+        "operatingIncome": 130387000000,
+        "netIncome": 120067000000,
+        "rnd": 18497000000,
+        "equity": 157293000000,
+        "cash": 10605000000,
+        "shortTermInvestments": 0,
+        "debt": 8468000000,
+        "ocf": 102718000000,
+        "capex": 6042000000,
+        "sharesDiluted": 24514000000,
+        "da": 2843000000,
+        "daBasis": "reported",
+        "ebitda": 133230000000,
+        "netDebt": -2137000000,
+        "freeCashFlow": 96676000000,
+        "grossMargin": 0.7106808435754708,
+        "operatingMargin": 0.6038168363141272,
+        "netMargin": 0.5560253406070261,
+        "rndIntensity": 0.08565884652076058,
+        "capexIntensity": 0.027980253591308617,
+        "capexToOcf": 0.05882123873128371,
+        "netDebtToEbitda": -0.016039930946483524,
+        "debtToEquity": 0.05383583503398117,
+        "fcfMargin": 0.44770258129648327,
+        "price": 123.27999877929688,
+        "priceDate": "2026-12-16",
+        "marketCap": 3022085890075.6836,
+        "betaNdx": 1.6298374266798308,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "zh": "亚马逊",
+        "role": "云 / 基础设施",
+        "color": "#c3855f",
+        "cik": "0001018724",
+        "periodEnd": "2025-12-31",
+        "fiscalYear": 2025,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-02-06",
+        "revenue": 716924000000,
+        "grossProfit": 360510000000,
+        "grossProfitBasis": "revenue_minus_cost",
+        "costOfRevenue": 356414000000,
+        "operatingIncome": 79975000000,
+        "netIncome": 77670000000,
+        "rnd": null,
+        "equity": 411065000000,
+        "cash": 86810000000,
+        "shortTermInvestments": 36219000000,
+        "debt": 68836000000,
+        "ocf": 139514000000,
+        "capex": 131819000000,
+        "sharesDiluted": 10827000000,
+        "da": 65756000000,
+        "daBasis": "reported",
+        "ebitda": 145731000000,
+        "netDebt": -54193000000,
+        "freeCashFlow": 7695000000,
+        "grossMargin": 0.5028566486824266,
+        "operatingMargin": 0.11155296795755199,
+        "netMargin": 0.10833784334183261,
+        "rndIntensity": null,
+        "capexIntensity": 0.18386746712343288,
+        "capexToOcf": 0.9448442450220049,
+        "netDebtToEbitda": -0.3718700894113126,
+        "debtToEquity": 0.16745770133677157,
+        "fcfMargin": 0.010733355278941701,
+        "price": 250.2899932861328,
+        "priceDate": "2026-12-16",
+        "marketCap": 2709889757308.96,
+        "betaNdx": 0.7230198587684447,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "zh": "博通",
+        "role": "网络 / 定制芯片",
+        "color": "#b36b74",
+        "cik": "0001730168",
+        "periodEnd": "2026-11-01",
+        "fiscalYear": 2026,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-12-16",
+        "revenue": 106531000000,
+        "grossProfit": 73013000000,
+        "grossProfitBasis": "reported",
+        "costOfRevenue": 33518000000,
+        "operatingIncome": 54742000000,
+        "netIncome": null,
+        "rnd": 11826000000,
+        "equity": null,
+        "cash": 28624000000,
+        "shortTermInvestments": 0,
+        "debt": 58827000000,
+        "ocf": 47239000000,
+        "capex": 1958000000,
+        "sharesDiluted": 4883000000,
+        "da": 8617000000,
+        "daBasis": "depreciation_plus_amortization",
+        "ebitda": 63359000000,
+        "netDebt": 30203000000,
+        "freeCashFlow": 45281000000,
+        "grossMargin": 0.6853685781603477,
+        "operatingMargin": 0.513859815452779,
+        "netMargin": null,
+        "rndIntensity": 0.11100994076841483,
+        "capexIntensity": 0.01837962658756606,
+        "capexToOcf": 0.041448802895912275,
+        "netDebtToEbitda": 0.4766962862418914,
+        "debtToEquity": null,
+        "fcfMargin": 0.4250499854502445,
+        "price": 360.67999267578125,
+        "priceDate": "2026-12-16",
+        "marketCap": 1761200404235.8398,
+        "betaNdx": 1.4662972320245984,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "zh": "Meta",
+        "role": "模型 / 应用",
+        "color": "#8f7ca8",
+        "cik": "0001326801",
+        "periodEnd": "2025-12-31",
+        "fiscalYear": 2025,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-01-29",
+        "revenue": 200966000000,
+        "grossProfit": 164791000000,
+        "grossProfitBasis": "revenue_minus_cost",
+        "costOfRevenue": 36175000000,
+        "operatingIncome": 83276000000,
+        "netIncome": 60458000000,
+        "rnd": 57372000000,
+        "equity": 217243000000,
+        "cash": 35873000000,
+        "shortTermInvestments": 45719000000,
+        "debt": 58744000000,
+        "ocf": 115800000000,
+        "capex": 69691000000,
+        "sharesDiluted": 2574000000,
+        "da": 18616000000,
+        "daBasis": "reported",
+        "ebitda": 101892000000,
+        "netDebt": -22848000000,
+        "freeCashFlow": 46109000000,
+        "grossMargin": 0.8199944269179861,
+        "operatingMargin": 0.41437855159579234,
+        "netMargin": 0.3008369574952977,
+        "rndIntensity": 0.2854811261606441,
+        "capexIntensity": 0.3467800523471632,
+        "capexToOcf": 0.6018221070811745,
+        "netDebtToEbitda": -0.22423742786479803,
+        "debtToEquity": 0.27040687156778354,
+        "fcfMargin": 0.2294368201586338,
+        "price": 677.9099731445312,
+        "priceDate": "2026-12-16",
+        "marketCap": 1744940270874.0234,
+        "betaNdx": 0.794512977365405,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "zh": "超威半导体",
+        "role": "AI 加速芯片 / CPU",
+        "color": "#5f8c82",
+        "cik": "0000002488",
+        "periodEnd": "2025-12-27",
+        "fiscalYear": 2025,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "revenue": 34639000000,
+        "grossProfit": 17152000000,
+        "grossProfitBasis": "reported",
+        "costOfRevenue": 17487000000,
+        "operatingIncome": 3694000000,
+        "netIncome": 4335000000,
+        "rnd": 8091000000,
+        "equity": 62999000000,
+        "cash": 5539000000,
+        "shortTermInvestments": 5013000000,
+        "debt": 3222000000,
+        "ocf": 7709000000,
+        "capex": 974000000,
+        "sharesDiluted": 1636000000,
+        "da": 2821000000,
+        "daBasis": "depreciation_plus_amortization",
+        "ebitda": 6515000000,
+        "netDebt": -7330000000,
+        "freeCashFlow": 6735000000,
+        "grossMargin": 0.4951644100580271,
+        "operatingMargin": 0.10664280146655504,
+        "netMargin": 0.12514795461762754,
+        "rndIntensity": 0.23358064609255463,
+        "capexIntensity": 0.02811859464765149,
+        "capexToOcf": 0.12634582954987678,
+        "netDebtToEbitda": -1.1250959324635457,
+        "debtToEquity": 0.051143668947126145,
+        "fcfMargin": 0.19443401945783653,
+        "price": 454.45001220703125,
+        "priceDate": "2026-12-16",
+        "marketCap": 743480219970.7031,
+        "betaNdx": 2.5577689930079854,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "zh": "甲骨文",
+        "role": "云 / 数据库",
+        "color": "#a7614a",
+        "cik": "0001341439",
+        "periodEnd": "2026-05-31",
+        "fiscalYear": 2026,
+        "fiscalPeriod": "FY",
+        "form": "10-K",
+        "filed": "2026-06-22",
+        "revenue": 67357000000,
+        "grossProfit": null,
+        "grossProfitBasis": "reported",
+        "costOfRevenue": null,
+        "operatingIncome": 20606000000,
+        "netIncome": 17087000000,
+        "rnd": 10272000000,
+        "equity": 42508000000,
+        "cash": 31289000000,
+        "shortTermInvestments": 605000000,
+        "debt": 129541000000,
+        "ocf": 31977000000,
+        "capex": 55663000000,
+        "sharesDiluted": 2914000000,
+        "da": 9294000000,
+        "daBasis": "depreciation_plus_amortization",
+        "ebitda": 29900000000,
+        "netDebt": 97647000000,
+        "freeCashFlow": -23686000000,
+        "grossMargin": null,
+        "operatingMargin": 0.30592217586887777,
+        "netMargin": 0.2536781626260077,
+        "rndIntensity": 0.1525008536603471,
+        "capexIntensity": 0.8263877547990558,
+        "capexToOcf": 1.7407198924226788,
+        "netDebtToEbitda": 3.2657859531772577,
+        "debtToEquity": 3.047449891785076,
+        "fcfMargin": -0.351648677939932,
+        "price": 112.41999816894531,
+        "priceDate": "2026-12-16",
+        "marketCap": 327591874664.30664,
+        "betaNdx": 1.525809115527249,
+        "betaR2": null,
+        "annualizedAlpha": null,
+        "price1yReturn": null,
+        "annualizedVol1y": null
+      }
+    ],
+    "aggregate": {
+      "count": 8,
+      "periodLabel": "各公司最新财年（财年截止日不一）",
+      "totalMarketCap": 16709695850814.818,
+      "totalRevenue": 2077030000000,
+      "totalCapex": 473542000000,
+      "totalRnd": 202707000000,
+      "totalRndDisclosedCount": 7,
+      "totalDebt": 417017000000,
+      "totalCash": 489982000000,
+      "totalNetDebt": -72965000000,
+      "totalOcf": 792605000000,
+      "totalFcf": 319063000000,
+      "totalEbitda": 825039000000,
+      "totalGrossProfit": 1234695000000,
+      "grossMarginDisclosedCount": 7,
+      "aggregateGrossMargin": 0.6143760701367834,
+      "capexIntensity": 0.22798996644246833,
+      "hhiMarketCap": 1567.6896044147497,
+      "hhiCapex": 2103.9425757620047,
+      "hhiRevenue": 2064.128769772288,
+      "cr4MarketCap": 0.7260744414135059,
+      "cr4Capex": 0.8635031317179891,
+      "cr4Revenue": 0.8028468534397674,
+      "top4": [
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "AMZN"
+      ],
+      "priceToSales": 8.044994945096999,
+      "evToEbitda": 20.1647811204256,
+      "netDebtToEbitda": -0.08843824352545758,
+      "capexToOcf": 0.5974501801023209,
+      "riskFreeRate": 0.043899999999999995
+    },
+    "priceValidation": {
+      "details": [],
+      "n": 2008,
+      "meanAbsDiffPct": 0,
+      "maxAbsDiffPct": 0.002,
+      "pass": true,
+      "note": "最近一次成功刷新（2026-12-17T12:56Z）时对 8 家公司的逐日收盘价完成过双源比对；本次恢复未重新下载逐日行情，因此不保留逐行明细。"
+    }
+  },
+  "tokens": {
+    "calls": [
+      {
+        "date": "2024-01",
+        "chartDate": "2024-01-01",
+        "label": "2024 年初",
+        "daily": 100000000000,
+        "exact": false,
+        "note": "约 1000 亿 / 日",
+        "source": "src-nda-tokens-2025"
+      },
+      {
+        "date": "2025-01",
+        "chartDate": "2025-01-01",
+        "label": "2025 年初",
+        "daily": 1000000000000,
+        "exact": false,
+        "note": "超 1 万亿 / 日",
+        "source": "src-nda-tokens-2025"
+      },
+      {
+        "date": "2025-12",
+        "chartDate": "2025-12-31",
+        "label": "2025 年末",
+        "daily": 100000000000000,
+        "exact": false,
+        "note": "约 100 万亿 / 日",
+        "source": "src-nda-tokens-2025"
+      },
+      {
+        "date": "2026-03",
+        "chartDate": "2026-03-31",
+        "label": "2026 年 3 月",
+        "daily": 140000000000000,
+        "exact": false,
+        "note": "超 140 万亿 / 日",
+        "source": "src-gmw-tokens"
+      },
+      {
+        "date": "2026-06",
+        "chartDate": "2026-06-30",
+        "label": "2026 年 6 月",
+        "daily": 500000000000000,
+        "exact": false,
+        "note": "约 500 万亿 / 日",
+        "source": "src-caict-2026"
+      }
+    ],
+    "annual2025": {
+      "tokens": 21100000000000000,
+      "label": "21,100 万亿",
+      "source": "src-nda-tokens-2025",
+      "avgDaily": 57808219178082.195,
+      "days": 365,
+      "check": {
+        "pass": true,
+        "detail": "年度累计 21,100 万亿 ÷ 365 = 57.8 万亿/日，位于年初与年末公开点位之间。"
+      }
+    },
+    "growth": {
+      "from2024To2026": 5000,
+      "from2024ToEnd2025": 1000,
+      "from2025EndTo2026Jun": 5,
+      "from2026MarTo2026Jun": 3.5714285714285716,
+      "years": 1.9520876112251881
+    },
+    "prices": {
+      "domestic2025H2Cny": 6.8,
+      "domestic2026Cny": 13.46,
+      "foreign2026Cny": 117.8,
+      "globalActualMayUsd": 2.04,
+      "globalActualSepUsd": 0.97,
+      "note": "信通院口径为“归一化均价”，面向当期模型；Silicon Data 口径为按真实用量加权的实际支付价。两者不是同一把尺子。",
+      "sources": [
+        "src-caict-2026",
+        "src-paper-price"
+      ],
+      "domesticChange": 0.9794117647058824,
+      "foreignDomesticRatio": 8.7518573551263,
+      "globalActualChange": -0.5245098039215687
+    },
+    "priceNote": "信通院口径为“归一化均价”，面向当期模型；Silicon Data 口径为按真实用量加权的实际支付价。两者不是同一把尺子。"
+  },
+  "relay": {
+    "jvlang": {
+      "day": "2026-12-17",
+      "total": 785,
+      "counts": {
+        "stable": 357,
+        "recentDown": 6,
+        "suspectedRunaway": 415,
+        "insufficientEvidence": 7
+      },
+      "stableShare": 0.4547770700636943,
+      "stableWilson": {
+        "p": 0.4547770700636943,
+        "low": 0.42024718894989865,
+        "high": 0.4897474157971128
+      },
+      "priorTotal": 776,
+      "growthSincePrior": 9,
+      "source": "src-jvlang",
+      "historySource": "src-jvlang-history"
+    },
+    "folkbench": {
+      "total": 155,
+      "joined": 91,
+      "listedOnly": 64,
+      "listedOnlyPct": 0.4129032258064516,
+      "availabilityMedian": 97.6,
+      "availabilityMean": 92.77714285714285,
+      "latencyMedianSec": 5.305,
+      "multiplierMedian": 0.12,
+      "multiplierQ1": 0.0725,
+      "multiplierQ3": 0.21,
+      "multiplierMin": 0.014,
+      "multiplierMax": 14.9,
+      "multiplierN": 82,
+      "multiplierBootstrapCI": {
+        "low": 0.0875,
+        "high": 0.15,
+        "reps": 2000,
+        "n": 82
+      },
+      "multiplierHistogram": [
+        {
+          "label": "<0.1×",
+          "min": 0,
+          "max": 0.1,
+          "count": 35
+        },
+        {
+          "label": "0.1–0.2×",
+          "min": 0.1,
+          "max": 0.2,
+          "count": 23
+        },
+        {
+          "label": "0.2–0.5×",
+          "min": 0.2,
+          "max": 0.5,
+          "count": 16
+        },
+        {
+          "label": "0.5–1×",
+          "min": 0.5,
+          "max": 1,
+          "count": 5
+        },
+        {
+          "label": "1–2×",
+          "min": 1,
+          "max": 2,
+          "count": 2
+        },
+        {
+          "label": "≥2×",
+          "min": 2,
+          "max": null,
+          "count": 1
+        }
+      ],
+      "securityHistogram": {
+        "0": 86,
+        "1": 0,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "unknown": 64
+      },
+      "securityKnown": 91,
+      "priorTotal": 127,
+      "growthSincePrior": 28,
+      "source": "src-folkbench",
+      "historySource": "src-folkbench-history"
+    },
+    "lmspeed": {
+      "url": "https://lmspeed.net/zh/provider/category/relay",
+      "count": 87,
+      "categoryLabel": "API 中转站",
+      "hasErrorField": false,
+      "note": "LMSpeed 的中转分类；包含已发布模型信息的中转服务商，与 Jvlang 的“被监测存量”不是同一口径。",
+      "source": "src-lmspeed"
+    },
+    "aitrust": {
+      "date": "2026-09",
+      "sitesTested": 100,
+      "modelSiteCombos": 849,
+      "unavailableCombos": 135,
+      "sitesWithUnavailable": 45,
+      "authenticityAnomalyCombos": 296,
+      "sitesWithAuthenticityAnomaly": 75,
+      "hiddenInjectionCombos": 110,
+      "latencyAnomalyCombos": 239,
+      "source": "src-aitrust",
+      "unavailableCombosPct": 0.15901060070671377,
+      "authenticityAnomalyCombosPct": 0.3486454652532391,
+      "hiddenInjectionPct": 0.12956419316843346,
+      "latencyAnomalyPct": 0.28150765606595995
+    },
+    "ladder": [
+      {
+        "key": "jvlang",
+        "label": "Jvlang 每日探测",
+        "count": 785,
+        "scope": "第三方中转站 · 被监测存量",
+        "note": "站点可达性，不等于 API 可用或资金安全",
+        "source": "src-jvlang"
+      },
+      {
+        "key": "jvlang-stable",
+        "label": "其中稳定在线",
+        "count": 357,
+        "scope": "本轮探测通过",
+        "note": "45.5% 左右；会随探测窗口变化",
+        "source": "src-jvlang"
+      },
+      {
+        "key": "folkbench",
+        "label": "Folkbench 收录",
+        "count": 155,
+        "scope": "中转站目录（含仅收录）",
+        "note": "已入驻 91 / 仅收录 64",
+        "source": "src-folkbench"
+      },
+      {
+        "key": "lmspeed",
+        "label": "LMSpeed 中转分类",
+        "count": 87,
+        "scope": "已发布模型信息的中转服务商",
+        "note": "与其他目录的收录规则不同",
+        "source": "src-lmspeed"
+      },
+      {
+        "key": "aitrust",
+        "label": "AITrustTools 黑盒实测",
+        "count": 100,
+        "scope": "2026-09 固定样本",
+        "note": "不是当前站数",
+        "source": "src-aitrust"
+      }
+    ],
+    "note": "中国 AI 中转站没有工商注册意义上的全量名录；785 是 Jvlang 的监测名单，不是行业总数。不同目录的差值主要是覆盖规则差异，不应相加或简单取平均。",
+    "failures": []
+  },
+  "margins": {
+    "reported": {
+      "monthlyGmvCny": 5000000,
+      "grossMargin": 0.5,
+      "source": "src-profit-report"
+    },
+    "medianMultiplier": 0.12,
+    "impliedCostCeiling": 0.06,
+    "wholesaleScenario": {
+      "lowCost": 0.5,
+      "highCost": 0.7,
+      "marginAtLowCost": -3.166666666666667,
+      "marginAtHighCost": -4.833333333333333
+    },
+    "priceWar": {
+      "low": 0.2,
+      "high": 0.5,
+      "note": "报道中大量站点按官方价 2—5 折出售，第二档常通过账号池与渠道价套利，而不是正规批发价差。"
+    },
+    "note": "月流水 500 万元、毛利率近 50% 是投资人对单个项目的观察，不是行业普查；2—5 折出售与账号池拆分的描述来自同一篇调查报道。",
+    "interpretation": "若样本中位售价为 x× 官方价，而正规批发成本为 w× 官方价，则毛利率 = 1 − w/x。把 50% 的个案毛利率与样本中位倍率放在同一张表上，隐含的上游成本必须低到远低于正规批发；这并不能证明全部站点造假，但说明“50% 毛利”与“2—5 折售价”更可能共存于非标渠道，而非可持续的透明批发。",
+    "sources": [
+      "src-profit-report",
+      "src-folkbench"
+    ]
+  },
+  "labor": {
+    "asOf": "2026-11",
+    "bls": {
+      "series": [
+        {
+          "id": "CES5000000001",
+          "label": "信息业",
+          "latestDate": "2026-11",
+          "latestThousands": 2739,
+          "yoy": -0.038272471910112404,
+          "changeThousands": -109,
+          "latestFootnotes": "preliminary",
+          "history": [
+            {
+              "date": "2024-12",
+              "value": 2895
+            },
+            {
+              "date": "2025-01",
+              "value": 2877
+            },
+            {
+              "date": "2025-02",
+              "value": 2876
+            },
+            {
+              "date": "2025-03",
+              "value": 2867
+            },
+            {
+              "date": "2025-04",
+              "value": 2865
+            },
+            {
+              "date": "2025-05",
+              "value": 2864
+            },
+            {
+              "date": "2025-06",
+              "value": 2863
+            },
+            {
+              "date": "2025-07",
+              "value": 2861
+            },
+            {
+              "date": "2025-08",
+              "value": 2860
+            },
+            {
+              "date": "2025-09",
+              "value": 2859
+            },
+            {
+              "date": "2025-10",
+              "value": 2853
+            },
+            {
+              "date": "2025-11",
+              "value": 2848
+            },
+            {
+              "date": "2025-12",
+              "value": 2842
+            },
+            {
+              "date": "2026-01",
+              "value": 2815
+            },
+            {
+              "date": "2026-02",
+              "value": 2792
+            },
+            {
+              "date": "2026-03",
+              "value": 2793
+            },
+            {
+              "date": "2026-04",
+              "value": 2787
+            },
+            {
+              "date": "2026-05",
+              "value": 2782
+            },
+            {
+              "date": "2026-06",
+              "value": 2763
+            },
+            {
+              "date": "2026-07",
+              "value": 2767
+            },
+            {
+              "date": "2026-08",
+              "value": 2746
+            },
+            {
+              "date": "2026-09",
+              "value": 2736
+            },
+            {
+              "date": "2026-10",
+              "value": 2738
+            },
+            {
+              "date": "2026-11",
+              "value": 2739
+            }
+          ]
+        },
+        {
+          "id": "CES6054150001",
+          "label": "计算机系统设计及相关服务",
+          "latestDate": "2026-11",
+          "latestThousands": 2351.1,
+          "yoy": -0.01276506403527189,
+          "changeThousands": -30.40000000000009,
+          "latestFootnotes": "preliminary",
+          "history": [
+            {
+              "date": "2024-12",
+              "value": 2431.4
+            },
+            {
+              "date": "2025-01",
+              "value": 2426.3
+            },
+            {
+              "date": "2025-02",
+              "value": 2416.7
+            },
+            {
+              "date": "2025-03",
+              "value": 2408.9
+            },
+            {
+              "date": "2025-04",
+              "value": 2411.3
+            },
+            {
+              "date": "2025-05",
+              "value": 2410.3
+            },
+            {
+              "date": "2025-06",
+              "value": 2399.9
+            },
+            {
+              "date": "2025-07",
+              "value": 2395.7
+            },
+            {
+              "date": "2025-08",
+              "value": 2394
+            },
+            {
+              "date": "2025-09",
+              "value": 2387.6
+            },
+            {
+              "date": "2025-10",
+              "value": 2379.7
+            },
+            {
+              "date": "2025-11",
+              "value": 2381.5
+            },
+            {
+              "date": "2025-12",
+              "value": 2380.6
+            },
+            {
+              "date": "2026-01",
+              "value": 2374.2
+            },
+            {
+              "date": "2026-02",
+              "value": 2379.1
+            },
+            {
+              "date": "2026-03",
+              "value": 2369.6
+            },
+            {
+              "date": "2026-04",
+              "value": 2369.5
+            },
+            {
+              "date": "2026-05",
+              "value": 2370
+            },
+            {
+              "date": "2026-06",
+              "value": 2368.3
+            },
+            {
+              "date": "2026-07",
+              "value": 2362
+            },
+            {
+              "date": "2026-08",
+              "value": 2357.6
+            },
+            {
+              "date": "2026-09",
+              "value": 2350.8
+            },
+            {
+              "date": "2026-10",
+              "value": 2351.1
+            },
+            {
+              "date": "2026-11",
+              "value": 2351.1
+            }
+          ]
+        },
+        {
+          "id": "CES0500000001",
+          "label": "总私营部门",
+          "latestDate": "2026-11",
+          "latestThousands": 135892,
+          "yoy": 0.005936782885483716,
+          "changeThousands": 802,
+          "latestFootnotes": "preliminary",
+          "history": [
+            {
+              "date": "2024-12",
+              "value": 134787
+            },
+            {
+              "date": "2025-01",
+              "value": 134711
+            },
+            {
+              "date": "2025-02",
+              "value": 134751
+            },
+            {
+              "date": "2025-03",
+              "value": 134818
+            },
+            {
+              "date": "2025-04",
+              "value": 134917
+            },
+            {
+              "date": "2025-05",
+              "value": 134937
+            },
+            {
+              "date": "2025-06",
+              "value": 134892
+            },
+            {
+              "date": "2025-07",
+              "value": 134957
+            },
+            {
+              "date": "2025-08",
+              "value": 134937
+            },
+            {
+              "date": "2025-09",
+              "value": 135005
+            },
+            {
+              "date": "2025-10",
+              "value": 135018
+            },
+            {
+              "date": "2025-11",
+              "value": 135090
+            },
+            {
+              "date": "2025-12",
+              "value": 135083
+            },
+            {
+              "date": "2026-01",
+              "value": 135263
+            },
+            {
+              "date": "2026-02",
+              "value": 135115
+            },
+            {
+              "date": "2026-03",
+              "value": 135317
+            },
+            {
+              "date": "2026-04",
+              "value": 135467
+            },
+            {
+              "date": "2026-05",
+              "value": 135528
+            },
+            {
+              "date": "2026-06",
+              "value": 135554
+            },
+            {
+              "date": "2026-07",
+              "value": 135582
+            },
+            {
+              "date": "2026-08",
+              "value": 135724
+            },
+            {
+              "date": "2026-09",
+              "value": 135745
+            },
+            {
+              "date": "2026-10",
+              "value": 135886
+            },
+            {
+              "date": "2026-11",
+              "value": 135892
+            }
+          ]
+        }
+      ],
+      "infoShareOfPrivate": 0.02015571188885291,
+      "computerShareOfPrivate": 0.017301239219380097,
+      "source": "src-bls"
+    },
+    "china": {
+      "censusYear": 2023,
+      "infoSectorEnterprisesWan": 1506.7,
+      "infoSectorGrowth2018Pct": 51.4,
+      "infoSectorLegalEntitiesWan": 169.1,
+      "legalEntityGrowth2018Pct": 85.2,
+      "nonPrivateAvgWage2025Cny": 248752,
+      "nonPrivateAvgWageGrowth2025Pct": 4.1,
+      "privateAvgWage2025Cny": 128166,
+      "privateAvgWageGrowth2025Pct": 4,
+      "source": "src-nbs-census",
+      "wageSource": "src-nbs-wage",
+      "directJobs": {
+        "low": 357,
+        "high": 1785,
+        "perStableMin": 1,
+        "perStableMax": 5,
+        "shareOfCensus": {
+          "low": 0.000023694166058273046,
+          "high": 0.00011847083029136524
+        },
+        "note": "按每个稳定在线中转站 1—5 名直接从业者的情景区间；不是普查，也不包含外包、支付、上游号池与自由职业者。"
+      },
+      "sources": [
+        "src-nbs-census",
+        "src-nbs-wage"
+      ]
+    }
+  },
+  "validation": [
+    {
+      "id": "market-ndx",
+      "section": "行情",
+      "title": "纳指100 日收盘价",
+      "sourceA": "Nasdaq 官方",
+      "sourceB": "Yahoo Finance",
+      "verdict": "pass",
+      "metric": "n=752，最大差异 0.033%，平均差异 0.000%",
+      "detail": "区间 2023-12-18 至 2026-12-16。通过阈值：最大差异 < 0.25%。",
+      "sourceIds": [
+        "src-nasdaq-quote",
+        "src-yahoo"
+      ]
+    },
+    {
+      "id": "market-qqq",
+      "section": "行情",
+      "title": "QQQ 日收盘价",
+      "sourceA": "Nasdaq 官方",
+      "sourceB": "Yahoo Finance",
+      "verdict": "pass",
+      "metric": "n=752，最大差异 0.000%，平均差异 0.000%",
+      "detail": "区间 2023-12-18 至 2026-12-16。通过阈值：最大差异 < 0.25%。",
+      "sourceIds": [
+        "src-nasdaq-quote",
+        "src-yahoo"
+      ]
+    },
+    {
+      "id": "market-aiq",
+      "section": "行情",
+      "title": "AIQ 日收盘价",
+      "sourceA": "Nasdaq 官方",
+      "sourceB": "Yahoo Finance",
+      "verdict": "pass",
+      "metric": "n=752，最大差异 0.000%，平均差异 0.000%",
+      "detail": "区间 2023-12-18 至 2026-12-16。通过阈值：最大差异 < 0.25%。",
+      "sourceIds": [
+        "src-nasdaq-quote",
+        "src-yahoo"
+      ]
+    },
+    {
+      "id": "market-nqintel-single",
+      "section": "行情",
+      "title": "AI 纳指 NQINTEL 历史序列",
+      "sourceA": "Nasdaq 官方指数接口",
+      "sourceB": "暂无稳定可用的独立第二历史源",
+      "verdict": "single",
+      "metric": "官方历史；Yahoo 仅有当前 / 5 日快照",
+      "detail": "NQINTEL 历史点位只从 Nasdaq 官方指数接口取得。Yahoo 对该指数只返回当前与 5 日窗口，无法逐日比对；因此这里不把“当前快照”伪装成历史验证。NQINTEL 在方法上被标记为单一来源官方数据。",
+      "sourceIds": [
+        "src-nqintel-official",
+        "src-yahoo"
+      ]
+    },
+    {
+      "id": "company-prices",
+      "section": "公司",
+      "title": "八家公司收盘价",
+      "sourceA": "Nasdaq 官方",
+      "sourceB": "Yahoo Finance",
+      "verdict": "pass",
+      "metric": "n=2008，最大差异 0.002%，平均差异 0.000%（最近一次成功刷新）",
+      "detail": "逐家公司交叉核对的结果来自最近一次成功刷新。本次因上游行情源临时不可达，未重新下载逐日明细；公司账本使用同一交易日的收盘价、市值与 β 从成功快照恢复。",
+      "sourceIds": [
+        "src-nasdaq-quote",
+        "src-yahoo"
+      ]
+    },
+    {
+      "id": "token-annual",
+      "section": "词元",
+      "title": "2025 年度累计与日均点位",
+      "sourceA": "国家数据局",
+      "sourceB": "内部恒等校验",
+      "verdict": "pass",
+      "metric": "年度累计 21,100 万亿 ÷ 365 = 57.8 万亿/日，位于年初与年末公开点位之间。",
+      "detail": "全年累计除以 365 得到的均值位于公开的年初与年末日均点位之间，时序方向一致。",
+      "sourceIds": [
+        "src-nda-tokens-2025"
+      ]
+    },
+    {
+      "id": "token-cross",
+      "section": "词元",
+      "title": "2026 年 6 月日均 500 万亿",
+      "sourceA": "中国信通院",
+      "sourceB": "光明日报 / 国家数据局公开表述",
+      "verdict": "pass",
+      "metric": "同一口径在多个发布物中出现",
+      "detail": "信通院报告与光明日报均给出 500 万亿量级；3 月的 140 万亿亦获国家数据局公开表述印证。量的口径较一致，但“词元”计量与模型能力不可比。",
+      "sourceIds": [
+        "src-caict-2026",
+        "src-gmw-tokens"
+      ]
+    },
+    {
+      "id": "token-price-definition",
+      "section": "词元价格",
+      "title": "13.46 元 vs 0.97 美元",
+      "sourceA": "信通院归一化标价",
+      "sourceB": "Silicon Data 实际支付价",
+      "verdict": "scope",
+      "metric": "方向相反但定义不同",
+      "detail": "前者衡量当期新模型的归一化标价，后者按真实用量加权。二者可以同时上涨与下跌，不应直接相减。",
+      "sourceIds": [
+        "src-caict-2026",
+        "src-paper-price"
+      ]
+    },
+    {
+      "id": "relay-count-direction",
+      "section": "中转",
+      "title": "目录扩张方向",
+      "sourceA": "Jvlang",
+      "sourceB": "Folkbench",
+      "verdict": "pass",
+      "metric": "Jvlang +9 家；Folkbench +28 家",
+      "detail": "两个独立目录在各自可比的历史快照上均上升，方向一致。但两者覆盖规则不同，不能把差值相加。",
+      "sourceIds": [
+        "src-jvlang-history",
+        "src-folkbench-history"
+      ]
+    },
+    {
+      "id": "relay-count-scope",
+      "section": "中转",
+      "title": "多口径站数",
+      "sourceA": "Jvlang / Folkbench / LMSpeed",
+      "sourceB": "AITrustTools",
+      "verdict": "scope",
+      "metric": "785 / 155 / 87 / 100",
+      "detail": "785 是被监测存量，155 是目录收录，87 是 LMSpeed 中转分类，100 是黑盒实测样本。没有一份工商全量名录，因此不能相加，也不能把 785 当作总体真值。",
+      "sourceIds": [
+        "src-jvlang",
+        "src-folkbench",
+        "src-lmspeed",
+        "src-aitrust"
+      ]
+    },
+    {
+      "id": "relay-risk",
+      "section": "中转",
+      "title": "稳定性与模型真实性风险",
+      "sourceA": "Jvlang 每日可达性",
+      "sourceB": "AITrustTools 黑盒实测",
+      "verdict": "pass",
+      "metric": "稳定在线 357/785；75/100 站点有至少一项真实性异常",
+      "detail": "两个独立方法分别指向高流失与高异质性，风险方向一致。但可达性不等于可用性，异常证据也不等于全部站点造假。",
+      "sourceIds": [
+        "src-jvlang",
+        "src-aitrust"
+      ]
+    },
+    {
+      "id": "relay-margin-tension",
+      "section": "利润",
+      "title": "50% 毛利率 vs 中位 API 倍率",
+      "sourceA": "个案报道",
+      "sourceB": "Folkbench 报价倍率",
+      "verdict": "tension",
+      "metric": "中位 0.12×；隐含上游成本上限 6.0% 官方价",
+      "detail": "若样本中位售价为 x× 官方价，而正规批发成本为 w× 官方价，则毛利率 = 1 − w/x。把 50% 的个案毛利率与样本中位倍率放在同一张表上，隐含的上游成本必须低到远低于正规批发；这并不能证明全部站点造假，但说明“50% 毛利”与“2—5 折售价”更可能共存于非标渠道，而非可持续的透明批发。",
+      "sourceIds": [
+        "src-profit-report",
+        "src-folkbench"
+      ]
+    },
+    {
+      "id": "relay-price-margin",
+      "section": "利润",
+      "title": "正规批发毛利检验",
+      "sourceA": "正规批发 50%–70% 官方价假设",
+      "sourceB": "样本中位售价",
+      "verdict": "tension",
+      "metric": "理论毛利 -483.3% 至 -316.7%",
+      "detail": "在透明正规批发假设下，按样本中位售价出售会得到负毛利。因此报道中的高毛利更可能来自账号池、免费额度或逆向渠道，或口径并不一致。这只是压力测试，不是对任何具体站点的指控。",
+      "sourceIds": [
+        "src-folkbench",
+        "src-profit-report"
+      ]
+    },
+    {
+      "id": "labor-scope",
+      "section": "劳动",
+      "title": "中国信息业普查口径 vs 美国 BLS 口径",
+      "sourceA": "国家统计局第五次经济普查（2023 年末，企业法人单位）",
+      "sourceB": "美国 BLS CES（2026 年，非农就业）",
+      "verdict": "scope",
+      "metric": "中国 1506.7 万；美国信息业 2739 千人",
+      "detail": "统计对象、行业定义、时点与国别均不同，不能直接比较高低。此处只把它们作为两国 AI 相关信息产业的就业背景。",
+      "sourceIds": [
+        "src-nbs-census",
+        "src-bls"
+      ]
+    }
+  ]
+}
