@@ -1,6 +1,6 @@
 {
   "name": "jinliang-token-eye",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "津梁token经济眼 — 中国 AI API 中转行业的宏观数据观测站",

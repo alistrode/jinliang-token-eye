@@ -163,12 +163,12 @@ try {
     }
     contains_credentials = $false
     includes = @(
-      'src（server、前端、公开数据与调研快照、测试、文档、start.cmd）',
+      'src（server、前端、公开数据与调研快照、测试、文档、start.cmd、shortcuts 桌面快捷方式原文件）',
       'runtime/node.exe（Node.js 24 运行时）'
     )
     excludes = @(
-      'node_modules、个人绝对路径、桌面快捷方式、本地定时任务配置',
-      '日志、本机代理/证书、密钥与私密状态'
+      'node_modules、本地定时任务配置',
+      '运行日志、本机代理/证书、密钥与私密状态'
     )
     built_at_utc = [DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ')
     product = 'local web token economy observatory'
@@ -198,7 +198,7 @@ try {
 2. 双击 `start.cmd`，浏览器会打开 `http://127.0.0.1:4173`。
 3. 关闭：在黑色窗口按 `Ctrl+C`，或直接关闭窗口。
 
-分发包不包含 `node_modules`、个人绝对路径、桌面快捷方式、本地定时任务配置、日志或本机私密状态；首次运行后会在 `data/` 下写入公开快照与本地运行数据。主刊入口为 `http://127.0.0.1:4173/`，另有 `/relay-lab.html`、`/intel-radar.html` 与 `/intel-library.html`。
+分发包包含 `shortcuts/` 下的三枚桌面快捷方式原文件（内含本机绝对路径，仅用于恢复原桌面入口）。分发包不包含 `node_modules`、本地定时任务配置、日志或本机私密状态；首次运行后会在 `data/` 下写入公开快照与本地运行数据。主刊入口为 `http://127.0.0.1:4173/`，另有 `/relay-lab.html`、`/intel-radar.html` 与 `/intel-library.html`。
 
 ## 校验
 

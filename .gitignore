@@ -5,6 +5,6 @@ src/.backup-*/
 src/.chrome-*/
 *.log
 *.lnk
-!shortcuts/*.lnk
+!src/shortcuts/*.lnk
 .DS_Store
 Thumbs.db

@@ -40,7 +40,7 @@ npm start
 
 ## 本地启动脚本
 
-`scripts/launch-jinliang.ps1`、`scripts/launch-relay-lab.ps1` 与 `scripts/launch-intel-radar.ps1` 会检查本机服务：若尚未运行，则以隐藏窗口启动 `server.mjs`，等待健康检查通过后打开主刊、倍率台或情报台。脚本使用 PATH 中的 Node.js，适合本机已有 Node.js 环境；自包含分发包请使用根目录的 `start.cmd`。分发包不包含桌面快捷方式（`.lnk`）和个人工作目录；三枚快捷方式原文件保存在仓库根目录 `shortcuts/`。
+`scripts/launch-jinliang.ps1`、`scripts/launch-relay-lab.ps1` 与 `scripts/launch-intel-radar.ps1` 会检查本机服务：若尚未运行，则以隐藏窗口启动 `server.mjs`，等待健康检查通过后打开主刊、倍率台或情报台。脚本使用 PATH 中的 Node.js，适合本机已有 Node.js 环境；自包含分发包请使用根目录的 `start.cmd`。三枚快捷方式原文件保存在仓库的 `src/shortcuts/`，并随分发包提供在 `shortcuts/`；它们内含本机绝对路径，仅用于恢复原桌面入口。
 
 三枚图标世界树版源文件在 [`public/icons/worldtree/`](public/icons/worldtree/)，分别是 `token-eye.svg`、`relay-lab.svg` 与 `intel-radar.svg`，并配有多尺寸 `.ico` 和 256px PNG；网页标签页图标使用新文件。上一版墨底图标归档在 [`public/icons/legacy/`](public/icons/legacy/)，新版预览见 [`screenshots/icon-family.png`](screenshots/icon-family.png)。
 
